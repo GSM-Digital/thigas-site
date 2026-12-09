@@ -1,6 +1,10 @@
 import { RichText } from '@payloadcms/richtext-lexical/react'
+import Image from 'next/image'
+import './blog.css'
 import type { Post } from '@/payload-types'
 import { categoryName, coverAlt, coverURL, formatDate, plainText, type PostCard } from '@/lib/blog'
+import { faqItems } from '@/lib/faq'
+import { sameDay } from '@/lib/revised'
 import { PostCards } from './index'
 
 const safeURL = (value: unknown) => typeof value === 'string' && /^(\/(?!\/)|#|https?:\/\/|mailto:|tel:)/i.test(value) ? value : '#'
@@ -35,22 +39,29 @@ export function ArticleContent({ post }: { post: Post }) {
   const toc = headings(post.content)
   let nextHeading = 0
   const excerpt = post.excerpt?.trim()
+  const published = formatDate(post.publishedAt)
+  const revised = post.dateModified && !sameDay(post.publishedAt, post.dateModified) ? formatDate(post.dateModified) : ''
   return (
     <article id="ed-article">
       <header className="ed-article-hero"><div className="wrap">
         <nav className="ed-breadcrumb" aria-label="Caminho"><a href="/">Início</a><span aria-hidden="true">/</span><a href="/blog">Blog</a><span aria-hidden="true">/</span><span aria-current="page">{post.title}</span></nav>
-        <p className="ed-eyebrow">{categoryName(post)} · {formatDate(post.publishedAt)}</p>
+        <p className="ed-eyebrow">{categoryName(post)} · <time dateTime={post.publishedAt}>{published}</time>{revised && <> · Atualizado em <time dateTime={post.dateModified || undefined}>{revised}</time></>}</p>
         <h1>{post.title}</h1>
         {excerpt && <p className="ed-intro">{excerpt}</p>}
-        <div className="ed-byline"><img src="/img/sobre/thiago-barreto.webp" alt="" width={44} height={44} /><p><b>{post.authorName}</b><span>Desenvolvimento web</span></p></div>
+        <div className="ed-byline"><img src="/img/sobre/thiago-barreto-avatar.webp" alt="" width={44} height={44} /><p><b>{post.authorName}</b><span>Desenvolvimento web</span></p></div>
       </div></header>
       <div className="wrap">
-        {image && <figure className="ed-cover"><img src={image} alt={coverAlt(post)} width={1200} height={675} /></figure>}
+        {image && (
+          <figure className="ed-cover">
+            <Image src={image} alt={coverAlt(post)} fill sizes="(max-width: 70rem) 100vw, 1120px" preload style={{ objectFit: 'contain' }} />
+          </figure>
+        )}
         <div className="ed-article-layout">
           {toc.length > 0 && (
             <nav className="ed-toc" aria-label="Neste artigo"><h2>Neste artigo</h2><ol>{toc.map((item) => <li key={item.id}><a href={`#${item.id}`}>{item.title}</a></li>)}</ol></nav>
           )}
-          <div className="ed-prose">
+          <div className="ed-article-body">
+            <div className="ed-prose">
             {post.content && <RichText data={post.content} converters={({ defaultConverters }) => ({
               ...defaultConverters,
               heading: ({ node, nodesToJSX }) => {
@@ -72,10 +83,44 @@ export function ArticleContent({ post }: { post: Post }) {
               <button className="sil ed-copy" id="ed-copy" type="button">Copiar link</button>
               <span className="ed-copy-status" id="ed-copy-status" role="status" aria-live="polite" />
             </div>
+            </div>
+            <Faq items={faqItems(post.faq)} />
+            <Author />
           </div>
         </div>
       </div>
     </article>
+  )
+}
+
+/** Perguntas do post. Sem itens, não renderiza a seção. */
+function Faq({ items }: { items: { question: string; answer: string }[] }) {
+  if (!items.length) return null
+  return (
+    <section className="ed-faq" aria-labelledby="ed-faq-title">
+      <h2 id="ed-faq-title">Perguntas frequentes</h2>
+      {items.map((item, index) => (
+        <details key={`${item.question}-${index}`}>
+          <summary>{item.question}</summary>
+          <p>{item.answer}</p>
+        </details>
+      ))}
+    </section>
+  )
+}
+
+/** Caixa do autor, com a foto da seção Sobre e o caminho para ela e para o contato. */
+function Author() {
+  return (
+    <aside className="ed-author">
+      <img src="/img/sobre/thiago-barreto-avatar.webp" alt="" width={72} height={72} />
+      <div>
+        <p className="ed-eyebrow">Autor</p>
+        <h2><a href="/#sobre">Thiago Barreto</a></h2>
+        <p>Desenvolvedor de UX e web. Cria sites e landing pages e trabalha com inteligência artificial.</p>
+        <a className="text-link" href="/#contato">Fale comigo<Chevron /></a>
+      </div>
+    </aside>
   )
 }
 
@@ -91,21 +136,13 @@ export function Featured({ post }: { post: PostCard }) {
           {post.excerpt && <p>{post.excerpt}</p>}
           <a className="text-link" href={href}>Ler artigo<Chevron /></a>
         </div>
-        <a className="ed-feature-art" href={href} aria-label={`Ler ${post.title}`}>{post.image && <img src={post.image} alt="" width={800} height={500} />}</a>
+        <a className="ed-feature-art" href={href} aria-label={`Ler ${post.title}`}>{post.image && <Image src={post.image} alt="" fill sizes="(max-width: 45.875em) 100vw, 560px" style={{ objectFit: 'contain' }} />}</a>
       </div>
     </section>
   )
 }
 
-/** Carrossel de "Leia também": primeiro os da mesma categoria, depois os mais recentes. */
+/** Até três outros artigos, na grade que o layout já previa para esta seção. */
 export function Related({ posts }: { posts: PostCard[] }) {
-  return (
-    <div className="blog-carousel">
-      <ul className="blog-track" id="blog-track" role="list" aria-label="Outros artigos"><PostCards posts={posts} /></ul>
-      <div className="blog-controls" id="blog-controls">
-        <button className="blog-arrow" id="blog-prev" type="button" aria-label="Artigos anteriores" aria-controls="blog-track" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m14 5-7 7 7 7" /></svg></button>
-        <button className="blog-arrow" id="blog-next" type="button" aria-label="Próximos artigos" aria-controls="blog-track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m10 5 7 7-7 7" /></svg></button>
-      </div>
-    </div>
-  )
+  return <ul className="ed-grid" role="list" aria-label="Outros artigos"><PostCards posts={posts} /></ul>
 }

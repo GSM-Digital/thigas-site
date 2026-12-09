@@ -15,3 +15,11 @@ export function openGraph(settings: Settings, page: { title?: string; descriptio
     ...rest, ...(image ? { images: [image] } : {}),
   }
 }
+
+/** O cartão do Twitter não herda a imagem do Open Graph sozinho. Usa a mesma foto. */
+export function twitterCard(graph: Metadata['openGraph']): Metadata['twitter'] {
+  const title = graph && 'title' in graph ? graph.title : undefined
+  const description = graph && 'description' in graph ? graph.description : undefined
+  const images = graph && 'images' in graph ? graph.images : undefined
+  return { card: 'summary_large_image', ...(title ? { title } : {}), ...(description ? { description } : {}), ...(images ? { images } : {}) }
+}

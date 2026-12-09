@@ -58,7 +58,7 @@ export async function seedBlog(payload: Payload) {
       collection: 'posts', overrideAccess: true,
       data: {
         title: article.title, slug: article.slug, excerpt: article.excerpt, authorName: article.author,
-        category: categories.get(article.category)!, publishedAt: article.publishedAt,
+        category: categories.get(article.category)!, publishedAt: article.publishedAt, dateModified: article.publishedAt,
         featuredImage: COVER_ALT[article.slug] ? await cover(`img/blog/capas/${article.slug}.webp`, COVER_ALT[article.slug]) : await cover(`img/blog/artigos/${article.slug}.webp`, `Ilustração do artigo ${article.title}`),
         content: article.content as unknown as Lexical, _status: 'published',
       },

@@ -30,7 +30,7 @@ export async function applyArticleCovers(payload: Payload) {
     const original = !post.featuredImage || (current && /^Ilustração do artigo/.test(current.alt || ''))
     if (!original) continue
     const media = await payload.create({ collection: 'media', data: { alt }, filePath, overrideAccess: true })
-    await payload.update({ collection: 'posts', id: post.id, data: { featuredImage: media.id }, overrideAccess: true })
+    await payload.update({ collection: 'posts', id: post.id, data: { featuredImage: media.id }, overrideAccess: true, context: { skipDateModified: true } })
     payload.logger.info(`Capa futurista definida no artigo ${slug}.`)
   }
 }

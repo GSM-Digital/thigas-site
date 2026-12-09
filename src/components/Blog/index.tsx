@@ -1,6 +1,7 @@
 'use client'
 
 import { useMemo, useState } from 'react'
+import Image from 'next/image'
 import type { PostCard } from '@/lib/blog'
 import './blog.css'
 
@@ -16,7 +17,7 @@ export function PostCards({ posts }: { posts: PostCard[] }) {
     <li className="blog-card" key={post.id}>
       <article>
         <a href={`/blog/${encodeURIComponent(post.slug)}`}>
-          <div className="blog-cover">{post.image && <img src={post.image} alt="" width={800} height={500} loading="lazy" decoding="async" />}</div>
+          <div className="blog-cover">{post.image && <Image src={post.image} alt="" fill sizes="(max-width: 45.875em) calc(100vw - 3rem), (max-width: 66.8125em) 45vw, 360px" style={{ objectFit: 'contain' }} />}</div>
           <div className="blog-card-body">
             <p className="blog-date">{post.date}</p>
             <h3>{post.title}</h3>

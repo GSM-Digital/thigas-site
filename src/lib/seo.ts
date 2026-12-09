@@ -1,5 +1,6 @@
 import { DEFAULT_SITE_NAME } from './site-title'
 import type { Content } from './types'
+import { sameAsLinks } from './entity'
 
 /** Endereço público do site, sem barra no fim. */
 export const siteOrigin = () => (process.env.SERVER_URL || 'http://localhost:3000').replace(/\/+$/, '')
@@ -55,6 +56,7 @@ export function structuredData({ siteName, logo, whatsapp, page }: { siteName?: 
       areaServed: { '@type': 'Country', name: 'Brasil' }, availableLanguage: 'pt-BR', founder: { '@id': person },
       knowsAbout: TOPICS, serviceType: SERVICES.map((service) => service.name),
       ...(phone ? { telephone: phone, contactPoint: { '@type': 'ContactPoint', contactType: 'sales', telephone: phone, availableLanguage: ['pt-BR'], url: `https://wa.me/${whatsapp}` } } : {}),
+      ...(sameAsLinks().length ? { sameAs: sameAsLinks() } : {}),
       hasOfferCatalog: {
         '@type': 'OfferCatalog', name: 'Serviços de desenvolvimento web',
         itemListElement: SERVICES.map((service) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: service.name, description: service.description, provider: { '@id': org }, areaServed: 'BR' } })),
@@ -63,6 +65,7 @@ export function structuredData({ siteName, logo, whatsapp, page }: { siteName?: 
     {
       '@type': 'Person', '@id': person, name: 'Thiago Barreto', jobTitle: 'Desenvolvedor web', url: `${origin}/#sobre`,
       image: abs('/img/sobre/thiago-barreto.webp'), worksFor: { '@id': org }, knowsAbout: TOPICS,
+      ...(sameAsLinks().length ? { sameAs: sameAsLinks() } : {}),
     },
     { '@type': 'WebSite', '@id': site, url: origin, name, inLanguage: 'pt-BR', publisher: { '@id': org } },
     {

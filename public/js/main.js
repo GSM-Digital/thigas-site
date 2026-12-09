@@ -48,7 +48,7 @@ Array.prototype.forEach.call(title.childNodes,function(node){visual.appendChild(
 function splitNode(node){if(node.nodeType===3){var frag=d.createDocumentFragment();node.textContent.split(/(\s+)/).forEach(function(part){if(!part)return;if(/^\s+$/.test(part)){frag.appendChild(d.createTextNode(' '));return}var w=d.createElement('span');w.className='w';w.style.setProperty('--i',i++);w.textContent=part;frag.appendChild(w)});return frag}if(node.classList&&node.classList.contains('tone')){var phrase=node.cloneNode(true);phrase.classList.add('w');phrase.style.setProperty('--i',i++);return phrase}var clone=node.cloneNode(false);Array.prototype.forEach.call(node.childNodes,function(c){clone.appendChild(splitNode(c))});return clone}
 var sr=d.createElement('span');sr.className='sr-only';sr.textContent=full;title.textContent='';title.appendChild(sr);title.appendChild(visual);title.dataset.split='1'}
 /* dois frames garantem que o estado inicial foi pintado; o timeout cobre abas em segundo plano (rAF pausado) */
-function heroIn(){hero.classList.add('is-in')}
+function heroIn(){if(hero)hero.classList.add('is-in')}
 requestAnimationFrame(function(){requestAnimationFrame(heroIn)});setTimeout(heroIn,120);
 
 /* vitrine: abas com seletor deslizante, teclado (setas/Home/End) e ciclo automático */

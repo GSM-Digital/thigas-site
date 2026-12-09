@@ -60,8 +60,9 @@ Medidas de fonte e espaçamento em rem (1rem = 16px padrão do navegador). Borda
 /* 4 · Base */
 *,*::before,*::after{box-sizing:border-box}
 [hidden]{display:none!important}  /* o atributo hidden sempre vence regras de display (evita listas/abas “escondidas” aparecendo) */
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + var(--space-5))}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + var(--space-5));overflow-x:clip}
 body{margin:0;min-height:100vh;font-family:var(--font-text);font-size:var(--fs-body);line-height:var(--lh-body);letter-spacing:var(--ls-body);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+figure{margin:0}
 h1,h2,h3,h4,p,ul{margin:0}:where(ul[role=list]){list-style:none;padding:0}
 a{color:var(--link);text-decoration:none}
 button{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:0;padding:0;cursor:pointer}
@@ -915,7 +916,7 @@ html:has(.sol-dialog[open]),html:has(.case-dialog[open]){overflow:hidden}
 }
 
 /* 22b · Processo · painel interativo (cada cena tem uma mini-interação da fase) */
-.tl-seg{display:block;padding:.5rem 0;margin:-.5rem 0;border-radius:.375rem;text-align:left;cursor:pointer}
+.tl-seg{display:flex;align-items:center;min-height:2.75rem;padding:.5rem 0;margin:-.5rem 0;border-radius:.375rem;text-align:left;cursor:pointer}
 .tl-seg:hover b{background:color-mix(in srgb,var(--mk-soft) 70%,var(--ink))}
 .tl-seg:focus-visible{outline:2px solid var(--color-blue);outline-offset:2px}
 .scene button{cursor:pointer}
@@ -1045,8 +1046,8 @@ button.sc-ok:active{transform:scale(.97)}
 .blog-card article>a,.blog-card .blog-preview{display:flex;flex-direction:column;height:100%;overflow:hidden;border-radius:var(--radius-xl);background:var(--card);color:var(--ink);box-shadow:var(--card-shadow);text-decoration:none}
 .blog-card article>a{transition:transform .3s cubic-bezier(0,0,.5,1),box-shadow .3s cubic-bezier(0,0,.5,1)}
 .blog-card article>a:hover{transform:scale(1.01);box-shadow:var(--card-shadow-hover)}
-.blog-cover{display:grid;place-items:center;width:100%;aspect-ratio:16/10;overflow:hidden;background:var(--tile)}
-.blog-cover img{display:block;width:100%;height:100%;object-fit:cover}
+.blog-cover{position:relative;display:block;width:100%;aspect-ratio:16/9;overflow:hidden;background:var(--tile)}
+.blog-cover img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
 .blog-cover-mark{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--font-logo);font-size:1.5rem;font-weight:var(--w-semibold);letter-spacing:-.04em;color:var(--ink)}
 .blog-cover-mark::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--color-brand-dot);box-shadow:0 0 .625rem var(--color-brand-dot)}
 .blog-card-body{display:flex;flex:1;flex-direction:column;gap:.75rem;padding:1.5rem}
@@ -1131,7 +1132,7 @@ button.sc-ok:active{transform:scale(.97)}
 .contact{overflow:clip}
 
 /* 26 · Rodapé · encerramento editorial com wordmark reativo */
-.site-footer{--ink:#F5F5F7;--muted:#A1A1A6;--line:#424245;--link:#2997FF;position:relative;isolation:isolate;overflow:hidden;padding:var(--space-8) 0 var(--space-6);background:#0B0B0D;color:var(--ink);color-scheme:dark;font-size:var(--fs-body-sm);line-height:1.42}
+.site-footer{--ink:#F5F5F7;--muted:#A1A1A6;--line:#424245;--link:#2997FF;position:relative;isolation:isolate;overflow:clip;padding:var(--space-8) 0 var(--space-6);background:#0B0B0D;color:var(--ink);color-scheme:dark;font-size:var(--fs-body-sm);line-height:1.42}
 .site-footer::before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;background:radial-gradient(ellipse 65% 35% at 85% 0%,rgba(2,146,242,.17),transparent 75%)}
 .site-footer>.wrap{position:relative;z-index:1}
 .ft-intro{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:var(--space-6);padding-bottom:var(--space-8);border-bottom:1px solid var(--line)}
@@ -1152,8 +1153,9 @@ button.sc-ok:active{transform:scale(.97)}
 .ft-nav a:hover,.ft-nav button:hover{color:var(--ink);transform:translateX(.25rem);text-decoration:none}
 .ft-display{--fx:50%;--fy:50%;position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
 .ft-display::before{content:"";position:absolute;inset:0;background:radial-gradient(circle 14rem at var(--fx) var(--fy),rgba(2,146,242,.07),transparent 80%);opacity:0;transition:opacity var(--dur-base) ease}
-.ft-display-base,.ft-display-glow{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;height:100%;font-family:var(--font-logo);font-size:clamp(5rem,34vw,12rem);font-weight:var(--w-semibold);line-height:.87;letter-spacing:-.07em;white-space:nowrap}
+.ft-display-base,.ft-display-glow{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;max-width:100%;height:100%;overflow:hidden;font-family:var(--font-logo);font-size:clamp(5rem,34vw,12rem);font-weight:var(--w-semibold);line-height:.87;letter-spacing:-.07em;white-space:nowrap}
 .ft-display-base{color:rgba(245,245,247,.04);-webkit-text-stroke:1px rgba(245,245,247,.16);-webkit-mask-image:radial-gradient(circle 14rem at var(--fx) var(--fy),#000 0%,transparent 85%);mask-image:radial-gradient(circle 14rem at var(--fx) var(--fy),#000 0%,transparent 85%);opacity:0;transition:opacity var(--dur-base) ease}
+.ft-display-base span,.ft-display-glow span{min-width:0;max-width:100%;overflow:hidden}
 .ft-display-glow{color:#68C9FF;-webkit-mask-image:radial-gradient(circle 14rem at var(--fx) var(--fy),#000 0%,transparent 85%);mask-image:radial-gradient(circle 14rem at var(--fx) var(--fy),#000 0%,transparent 85%);opacity:0;transition:opacity var(--dur-base) ease}
 /* a assinatura só aparece sob a luz do ponteiro, enquanto o mouse está no rodapé */
 @media(hover:hover){.site-footer:hover .ft-display::before,.site-footer:hover .ft-display-base{opacity:1}.site-footer:hover .ft-display-glow{opacity:.12}}

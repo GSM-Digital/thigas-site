@@ -11,6 +11,7 @@ import { seedPrototype } from './cms/seed'
 import { seedBlog } from './cms/seed-blog'
 import { applySeoDefaults } from './cms/seo-defaults'
 import { applyArticleCovers } from './cms/covers'
+import { backfillRevisionDates } from './cms/date-modified'
 import { ADMIN_ROUTE } from './lib/routes'
 import { db, usingPostgres } from './db'
 
@@ -50,5 +51,6 @@ export default buildConfig({
     await seedBlog(payload)
     await applySeoDefaults(payload)
     await applyArticleCovers(payload)
+    await backfillRevisionDates(payload)
   },
 })

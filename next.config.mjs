@@ -12,6 +12,10 @@ const config = withPayload({
   // do Next não vê essa escolha e o build standalone ficaria sem ele. Inclui o que o `npm ci` instalou para esta plataforma.
   outputFileTracingIncludes: { '/**': ['./node_modules/libsql/**/*', './node_modules/@libsql/**/*'] },
   devIndicators: false,
+  images: {
+    // Capas dos posts ficam no Vercel Blob (subdomínio por loja). O resto do site é arquivo local.
+    remotePatterns: [{ protocol: 'https', hostname: '**.public.blob.vercel-storage.com' }],
+  },
   // CSS do próprio Next (ajustes do site, template) vai dentro do HTML: menos um pedido antes da primeira pintura.
   experimental: { inlineCss: true },
   turbopack: { root: path.resolve('.') },

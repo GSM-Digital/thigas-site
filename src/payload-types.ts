@@ -239,6 +239,19 @@ export interface Post {
    */
   excerpt?: string | null;
   /**
+   * Opcional. Cada item aparece no fim do artigo, em "Perguntas frequentes", e no Google como FAQ. Sem itens, a seção não aparece.
+   */
+  faq?:
+    | {
+        question: string;
+        /**
+         * Texto simples. É o que o visitante lê e o que vai para o Google.
+         */
+        answer: string;
+        id?: string | null;
+      }[]
+    | null;
+  /**
    * O termo principal que alguém digitaria no Google para encontrar este post. Não aparece no site: serve para a análise abaixo.
    */
   focusKeyphrase?: string | null;
@@ -258,6 +271,10 @@ export interface Post {
    * Com data futura, o post só aparece no site a partir dela.
    */
   publishedAt: string;
+  /**
+   * Última alteração do título, do resumo ou do texto. O sitemap e o Google usam esta data. Muda sozinha ao editar o post; capa e SEO não alteram.
+   */
+  dateModified?: string | null;
   category: number | Category;
   authorName: string;
   updatedAt: string;
@@ -442,11 +459,19 @@ export interface PostsSelect<T extends boolean = true> {
   featuredImage?: T;
   content?: T;
   excerpt?: T;
+  faq?:
+    | T
+    | {
+        question?: T;
+        answer?: T;
+        id?: T;
+      };
   focusKeyphrase?: T;
   seoTitle?: T;
   seoDescription?: T;
   slug?: T;
   publishedAt?: T;
+  dateModified?: T;
   category?: T;
   authorName?: T;
   updatedAt?: T;

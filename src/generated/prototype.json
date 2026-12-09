@@ -13905,7 +13905,7 @@
                                         {
                                           "tag": "img",
                                           "attrs": {
-                                            "src": "/img/sobre/thiago-barreto.webp",
+                                            "src": "/img/sobre/thiago-barreto-avatar.webp",
                                             "alt": "",
                                             "width": "40",
                                             "height": "40",
@@ -16576,8 +16576,8 @@
           },
           {
             "key": "page-i2",
-            "label": "/img/sobre/thiago-barreto.webp",
-            "src": "/img/sobre/thiago-barreto.webp",
+            "label": "/img/sobre/thiago-barreto-avatar.webp",
+            "src": "/img/sobre/thiago-barreto-avatar.webp",
             "alt": ""
           },
           {

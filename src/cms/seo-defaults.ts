@@ -2,6 +2,7 @@ import path from 'node:path'
 import { existsSync } from 'node:fs'
 import type { Payload } from 'payload'
 import data from '../generated/prototype.json'
+import { skipDateModified } from './date-modified'
 import { mentions } from '../lib/seo-analysis'
 import { plainText } from '../lib/blog'
 import { stripSiteName } from '../lib/site-title'
@@ -172,7 +173,7 @@ export async function applySeoDefaults(payload: Payload) {
       if (edited) change.content = saved.content
     }
     if (Object.keys(change).length) {
-      await payload.update({ collection: 'posts', id: saved.id, overrideAccess: true, data: change })
+      await payload.update({ collection: 'posts', id: saved.id, overrideAccess: true, context: skipDateModified, data: change })
       payload.logger.info(`SEO do artigo ${slug}: ${Object.keys(change).join(', ')}.`)
     }
   }

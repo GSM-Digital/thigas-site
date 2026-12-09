@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import { getSettings, uploadURL } from './content'
 import { DEFAULT_SITE_NAME } from './site-title'
-import { openGraph } from './share'
+import { openGraph, twitterCard } from './share'
 
 export const viewport: Viewport = { width: 'device-width', initialScale: 1, viewportFit: 'cover', colorScheme: 'light dark', themeColor: '#F5F5F7' }
 
@@ -9,6 +9,7 @@ export const viewport: Viewport = { width: 'device-width', initialScale: 1, view
 export async function defaultMetadata(): Promise<Metadata> {
   const settings = await getSettings()
   const favicon = uploadURL(settings.favicon)
+  const graph = openGraph(settings)
   return {
     metadataBase: new URL(process.env.SERVER_URL || 'http://localhost:3000'),
     // Em produção libera prévias grandes e trechos longos nos resultados do Google e nas respostas de IA.
@@ -23,7 +24,7 @@ export async function defaultMetadata(): Promise<Metadata> {
     title: settings.siteName?.trim() || DEFAULT_SITE_NAME,
     description: settings.defaultDescription || undefined,
     icons: favicon ? { icon: favicon } : { icon: [{ url: '/img/favicon-32.png', sizes: '32x32', type: 'image/png' }, { url: '/img/favicon-192.png', sizes: '192x192', type: 'image/png' }], apple: '/img/apple-touch-icon.png' },
-    openGraph: openGraph(settings),
-    twitter: { card: 'summary_large_image' },
+    openGraph: graph,
+    twitter: twitterCard(graph),
   }
 }

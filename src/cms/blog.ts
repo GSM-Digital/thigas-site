@@ -1,4 +1,5 @@
 import type { Access, CollectionConfig, Field, UploadFieldSingleValidation, Where } from 'payload'
+import { touchDateModified } from './date-modified'
 import { EXPERIMENTAL_TableFeature, FixedToolbarFeature, lexicalEditor } from '@payloadcms/richtext-lexical'
 
 const signedIn: Access = ({ req }) => Boolean(req.user)
@@ -62,6 +63,12 @@ export const Posts: CollectionConfig = {
           admin: { description: 'Use Título 2 e Título 3 para dividir o texto em partes: os Títulos 2 formam o índice "Neste artigo". Imagens podem ser inseridas pelo botão + ou digitando /.' } },
         { name: 'excerpt', label: 'Resumo', type: 'textarea',
           admin: { description: 'Uma ou duas frases sobre o post. Aparece no card e abaixo do título, e vira a descrição no Google quando a aba SEO está vazia.' } },
+        { name: 'faq', label: 'Perguntas frequentes', type: 'array', labels: { singular: 'Pergunta', plural: 'Perguntas' },
+          admin: { description: 'Opcional. Cada item aparece no fim do artigo, em "Perguntas frequentes", e no Google como FAQ. Sem itens, a seção não aparece.' },
+          fields: [
+            { name: 'question', label: 'Pergunta', type: 'text', required: true },
+            { name: 'answer', label: 'Resposta', type: 'textarea', required: true, admin: { description: 'Texto simples. É o que o visitante lê e o que vai para o Google.' } },
+          ] },
       ] },
       { label: 'SEO', description: 'Como o post aparece na busca do Google.', fields: [
         { name: 'focusKeyphrase', label: 'Frase-chave foco', type: 'text',
@@ -76,8 +83,13 @@ export const Posts: CollectionConfig = {
     slugField('Gerado pelo título ao criar. Evite mudar depois de divulgar o link.'),
     { name: 'publishedAt', label: 'Data de publicação', type: 'date', required: true, defaultValue: () => new Date().toISOString(),
       admin: { position: 'sidebar', description: 'Com data futura, o post só aparece no site a partir dela.', date: { pickerAppearance: 'dayAndTime', displayFormat: 'dd/MM/yyyy HH:mm' } } },
+    { name: 'dateModified', label: 'Atualizado em', type: 'date',
+      admin: { position: 'sidebar', description: 'Última alteração do título, do resumo ou do texto. O sitemap e o Google usam esta data. Muda sozinha ao editar o post; capa e SEO não alteram.', date: { pickerAppearance: 'dayAndTime', displayFormat: 'dd/MM/yyyy HH:mm' } } },
     { name: 'category', label: 'Categoria', type: 'relationship', relationTo: 'categories', required: true, admin: { position: 'sidebar' } },
     { name: 'authorName', label: 'Autor', type: 'text', required: true, defaultValue: 'Thiago Barreto', admin: { position: 'sidebar' } },
   ],
-  hooks: { beforeValidate: [({ data }) => { if (data && !data.slug && data.title) data.slug = toSlug(data.title); return data }] },
+  hooks: {
+    beforeValidate: [({ data }) => { if (data && !data.slug && data.title) data.slug = toSlug(data.title); return data }],
+    beforeChange: [touchDateModified],
+  },
 }

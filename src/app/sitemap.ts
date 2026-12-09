@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { getCMS } from '@/lib/content'
 import { siteOrigin } from '@/lib/seo'
+import { pageLastModified, revisedAt } from '@/lib/revised'
 /** Gerado no build e renovado de hora em hora: responde direto do cache, sem acordar o banco (um timeout aqui reprovava o llms.txt no PageSpeed). */
 export const revalidate = 3600
 
@@ -17,10 +18,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const url = siteOrigin()
   // `post` é só o modelo dos artigos; cada post publicado entra com o próprio endereço.
   const posts = await payload.find({ collection: 'posts', limit: 500, depth: 0, overrideAccess: false, pagination: false })
+  // `updatedAt` é o mesmo instante para todo o site: o seed e as tarefas automáticas gravam tudo junto.
+  // O post usa a última alteração do texto; a inicial e o blog acompanham o post mais novo.
+  const latestPost = posts.docs.reduce<Date | undefined>((latest, post) => {
+    const date = new Date(revisedAt(post) || post.updatedAt)
+    return !latest || date > latest ? date : latest
+  }, undefined)
   return [
     ...pages.docs.filter((p) => p.slug !== 'post').map((p) => ({
-      url: `${url}${p.slug === 'index' ? '/' : '/' + p.slug}`, lastModified: new Date(p.updatedAt), ...(WEIGHT[p.slug] || LEGAL),
+      url: `${url}${p.slug === 'index' ? '/' : '/' + p.slug}`, lastModified: pageLastModified(p.slug, p.updatedAt, latestPost), ...(WEIGHT[p.slug] || LEGAL),
     })),
-    ...posts.docs.map((p) => ({ url: `${url}/blog/${encodeURIComponent(p.slug)}`, lastModified: new Date(p.updatedAt), changeFrequency: 'monthly' as const, priority: 0.7 })),
+    ...posts.docs.map((p) => ({ url: `${url}/blog/${encodeURIComponent(p.slug)}`, lastModified: new Date(revisedAt(p) || p.updatedAt), changeFrequency: 'monthly' as const, priority: 0.7 })),
   ]
 }

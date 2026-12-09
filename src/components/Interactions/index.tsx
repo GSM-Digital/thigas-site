@@ -10,7 +10,7 @@ import { useEffect } from 'react'
 const SCRIPTS: Record<string, string[]> = {
   home: ['/js/projetos.js', '/js/main.js', '/js/blog.js', '/js/press-sound.js'],
   editorial: ['/js/editorial.js', '/js/press-sound.js'],
-  article: ['/js/editorial.js', '/js/blog.js', '/js/press-sound.js'],
+  article: ['/js/editorial.js', '/js/press-sound.js'],
   legal: ['/js/legal.js', '/js/press-sound.js'],
 }
 

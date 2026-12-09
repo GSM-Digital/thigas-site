@@ -6,9 +6,11 @@ import { HeaderScroll } from '@/components/HeaderScroll'
 import { Template } from '@/components/Template'
 import { chrome, getCMS, getPageContent, getPost, getPosts, getSettings, getSiteContent, templates, uploadURL } from '@/lib/content'
 import { coverURL, plainText, toCard } from '@/lib/blog'
+import { faqItems, faqPage } from '@/lib/faq'
+import { pickRelated, revisedAt } from '@/lib/revised'
 import { asset } from '@/lib/assets'
 import { siteOrigin, jsonLd, structuredData, whatsappDigits } from '@/lib/seo'
-import { openGraph } from '@/lib/share'
+import { openGraph, twitterCard } from '@/lib/share'
 import { DEFAULT_SITE_NAME, pageTitle } from '@/lib/site-title'
 
 export const dynamic = 'force-dynamic'
@@ -29,11 +31,12 @@ export async function generateMetadata(args: Args) {
   const description = post.seoDescription || post.excerpt || plainText(post.content).replace(/\s+/g, ' ').trim().slice(0, 156) || settings.defaultDescription || undefined
   const url = `/blog/${post.slug}`
   const image = coverURL(post)
+  const graph = { ...openGraph(settings, { title, description, url }), type: 'article' as const,
+    ...(image ? { images: [image] } : {}), publishedTime: post.publishedAt, modifiedTime: revisedAt(post), authors: post.authorName ? [post.authorName] : undefined }
   return {
     title, description, alternates: { canonical: url },
     ...(preview ? { robots: { index: false, follow: false } } : {}),
-    openGraph: { ...openGraph(settings, { title, description, url }), type: 'article' as const,
-      ...(image ? { images: [image] } : {}), publishedTime: post.publishedAt, modifiedTime: post.updatedAt, authors: post.authorName ? [post.authorName] : undefined },
+    openGraph: graph, twitter: twitterCard(graph),
   }
 }
 
@@ -43,11 +46,8 @@ export default async function BlogPost(args: Args) {
   if (!post || !template) notFound()
   const [page, site, settings, posts] = await Promise.all([getPageContent('post'), getSiteContent(), getSettings(), getPosts()])
   if (!page) notFound()
-  // "Leia também": primeiro os da mesma categoria, depois os mais recentes.
-  const categoryId = (value: typeof post.category) => typeof value === 'object' && value ? value.id : value
-  const related = posts.filter((item) => item.id !== post.id)
-    .sort((a, b) => Number(categoryId(b.category) === categoryId(post.category)) - Number(categoryId(a.category) === categoryId(post.category)))
-    .slice(0, 6).map(toCard)
+  // Complementa os links do texto: até 3 outros posts, mesma categoria primeiro.
+  const related = pickRelated(posts, post).map(toCard)
   const logoURL = uploadURL(settings.logo)
   const logo = logoURL ? { url: logoURL, alt: settings.siteName?.trim() || DEFAULT_SITE_NAME } : undefined
   const origin = siteOrigin()
@@ -57,17 +57,19 @@ export default async function BlogPost(args: Args) {
   const category = typeof post.category === 'object' && post.category ? post.category.name : undefined
   const graph = structuredData({
     siteName: settings.siteName, logo: logoURL, whatsapp: whatsappDigits(site), page: {
-      path: url, name: post.title, description, image: cover, published: post.publishedAt, modified: post.updatedAt,
+      path: url, name: post.title, description, image: cover, published: post.publishedAt, modified: revisedAt(post),
       crumbs: [{ name: 'Blog', path: '/blog' }, { name: post.title, path: url }],
     },
   })
   graph['@graph'].push({
     '@type': 'BlogPosting', '@id': `${origin}${url}#article`, headline: post.title, description, inLanguage: 'pt-BR',
-    image: cover ? new URL(cover, origin).href : undefined, datePublished: post.publishedAt, dateModified: post.updatedAt,
+    image: cover ? new URL(cover, origin).href : undefined, datePublished: post.publishedAt, dateModified: revisedAt(post),
     author: { '@type': 'Person', name: post.authorName || 'Thiago Barreto', ...(!post.authorName || post.authorName === 'Thiago Barreto' ? { '@id': `${origin}/#thiago-barreto` } : {}) },
     publisher: { '@id': `${origin}/#organization` }, mainEntityOfPage: { '@id': `${origin}${url}#webpage` }, isPartOf: { '@id': `${origin}/blog#webpage` },
     ...(category ? { articleSection: category, keywords: category } : {}), wordCount: plainText(post.content).split(/\s+/).filter(Boolean).length,
   })
+  const faq = faqPage(faqItems(post.faq), `${origin}${url}#faq`)
+  if (faq) graph['@graph'].push(faq)
   return <>
     <link rel="stylesheet" href={asset('/css/editorial.css')} precedence="default" />
     <Template nodes={chrome.header} content={site} offHome current="/blog" anchors={{ '#blog': '/blog' }} logo={logo} />
