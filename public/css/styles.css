@@ -1060,10 +1060,14 @@ button.sc-ok:active{transform:scale(.97)}
 .blog-read svg{width:1rem;height:1rem;transition:transform var(--dur-base) var(--spring-bouncy)}
 .blog-card article>a:hover .blog-read svg{transform:translateX(.2rem)}
 .blog-controls{display:flex;justify-content:flex-end;gap:.75rem;margin-top:.5rem}
-.blog-arrow{display:grid;place-items:center;width:2.75rem;height:2.75rem;border-radius:50%;background:var(--card);box-shadow:var(--elev-1);color:var(--ink)}
-.blog-arrow:not(:disabled):hover{background:var(--tile)}
-.blog-arrow:disabled{opacity:.4;cursor:default}
+.blog-arrow{display:grid;place-items:center;width:2.75rem;height:2.75rem;border-radius:50%;color:var(--ink)}
 .blog-arrow svg{width:1.25rem;height:1.25rem}
+/* Setas redondas (blog, soluções, projetos): o mesmo silicone de .sil, inclusive desligado. */
+button.blog-arrow.sil,button.gal-btn.sil,button.bar-btn.sil{border-radius:50%;background:var(--neu-face);box-shadow:var(--neu-up);color:var(--neu-ink);transition:box-shadow .22s ease,background .22s ease,color .22s ease}
+button.blog-arrow.sil:hover:not(:disabled),button.gal-btn.sil:hover:not(:disabled),button.bar-btn.sil:hover:not(:disabled){background:var(--neu-face);box-shadow:var(--neu-up-hover);transform:none}
+button.blog-arrow.sil:active:not(:disabled),button.gal-btn.sil:active:not(:disabled),button.bar-btn.sil:active:not(:disabled){background:var(--neu-in-face);box-shadow:var(--neu-in-deep);color:var(--neu-ink-in);transform:none;transition-duration:.1s}
+button.blog-arrow.sil:disabled,button.gal-btn.sil:disabled,button.bar-btn.sil:disabled,button.blog-arrow.sil:disabled:hover,button.gal-btn.sil:disabled:hover,button.bar-btn.sil:disabled:hover,button.blog-arrow.sil:disabled:active,button.gal-btn.sil:disabled:active,button.bar-btn.sil:disabled:active{opacity:.4;background:var(--tile);box-shadow:none;color:var(--muted);cursor:not-allowed;transform:none}
+@media(prefers-reduced-motion:reduce){button.blog-arrow.sil,button.gal-btn.sil,button.bar-btn.sil{transition:none}}
 @media(min-width:45.9375em){.blog-card{flex-basis:calc((100% - 1rem)/2)}}
 @media(min-width:66.8125em){.blog-card{flex-basis:calc((100% - 2rem)/3)}}
 

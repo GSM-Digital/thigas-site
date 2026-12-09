@@ -2160,7 +2160,7 @@
                         {
                           "tag": "button",
                           "attrs": {
-                            "class": "gal-btn",
+                            "class": "gal-btn sil",
                             "type": "button",
                             "id": "sol-prev",
                             "aria-controls": "sol-track",
@@ -2194,7 +2194,7 @@
                         {
                           "tag": "button",
                           "attrs": {
-                            "class": "gal-btn",
+                            "class": "gal-btn sil",
                             "type": "button",
                             "id": "sol-next",
                             "aria-controls": "sol-track",
@@ -2986,7 +2986,7 @@
                                 {
                                   "tag": "button",
                                   "attrs": {
-                                    "class": "bar-btn",
+                                    "class": "bar-btn sil",
                                     "type": "button",
                                     "data-nav": "back",
                                     "aria-label": "Voltar",
@@ -3019,7 +3019,7 @@
                                 {
                                   "tag": "button",
                                   "attrs": {
-                                    "class": "bar-btn bar-fwd",
+                                    "class": "bar-btn bar-fwd sil",
                                     "type": "button",
                                     "data-nav": "forward",
                                     "aria-label": "Avançar",
@@ -3808,7 +3808,7 @@
                                 {
                                   "tag": "button",
                                   "attrs": {
-                                    "class": "bar-btn",
+                                    "class": "bar-btn sil",
                                     "type": "button",
                                     "data-nav": "back",
                                     "aria-label": "Voltar",
@@ -3841,7 +3841,7 @@
                                 {
                                   "tag": "button",
                                   "attrs": {
-                                    "class": "bar-btn bar-fwd",
+                                    "class": "bar-btn bar-fwd sil",
                                     "type": "button",
                                     "data-nav": "forward",
                                     "aria-label": "Avançar",
@@ -4630,7 +4630,7 @@
                                 {
                                   "tag": "button",
                                   "attrs": {
-                                    "class": "bar-btn",
+                                    "class": "bar-btn sil",
                                     "type": "button",
                                     "data-nav": "back",
                                     "aria-label": "Voltar",
@@ -4663,7 +4663,7 @@
                                 {
                                   "tag": "button",
                                   "attrs": {
-                                    "class": "bar-btn bar-fwd",
+                                    "class": "bar-btn bar-fwd sil",
                                     "type": "button",
                                     "data-nav": "forward",
                                     "aria-label": "Avançar",
@@ -5452,7 +5452,7 @@
                                 {
                                   "tag": "button",
                                   "attrs": {
-                                    "class": "bar-btn",
+                                    "class": "bar-btn sil",
                                     "type": "button",
                                     "data-nav": "back",
                                     "aria-label": "Voltar",
@@ -5485,7 +5485,7 @@
                                 {
                                   "tag": "button",
                                   "attrs": {
-                                    "class": "bar-btn bar-fwd",
+                                    "class": "bar-btn bar-fwd sil",
                                     "type": "button",
                                     "data-nav": "forward",
                                     "aria-label": "Avançar",
@@ -6616,7 +6616,7 @@
                             {
                               "tag": "button",
                               "attrs": {
-                                "class": "bar-btn",
+                                "class": "bar-btn sil",
                                 "type": "button",
                                 "id": "case-prev",
                                 "aria-label": "Projeto anterior"
@@ -6657,7 +6657,7 @@
                             {
                               "tag": "button",
                               "attrs": {
-                                "class": "bar-btn",
+                                "class": "bar-btn sil",
                                 "type": "button",
                                 "id": "case-next",
                                 "aria-label": "Próximo projeto"
@@ -13206,7 +13206,7 @@
                             {
                               "tag": "button",
                               "attrs": {
-                                "class": "blog-arrow",
+                                "class": "blog-arrow sil",
                                 "id": "blog-prev",
                                 "type": "button",
                                 "aria-label": "Artigo anterior",
@@ -13240,7 +13240,7 @@
                             {
                               "tag": "button",
                               "attrs": {
-                                "class": "blog-arrow",
+                                "class": "blog-arrow sil",
                                 "id": "blog-next",
                                 "type": "button",
                                 "aria-label": "Próximo artigo",
