@@ -38,7 +38,8 @@ export async function backfillRevisionDates(payload: Payload) {
     })
     const date = revisionDate(post.publishedAt, versions.docs.map((doc) => ({ at: doc.createdAt, key: editorialKey(doc.version) })))
     if (!date) continue
-    await payload.update({ collection: 'posts', id: post.id, overrideAccess: true, context: skipDateModified, data: { dateModified: date } })
+    // Grava direto na coluna: um rascunho sem texto reprova a validação do painel e derrubava o build.
+    await payload.db.updateOne({ collection: 'posts', id: post.id, data: { dateModified: date }, returning: false })
     filled += 1
   }
   if (filled) payload.logger.info(`Data de atualização preenchida em ${filled} posts, a partir do histórico.`)
