@@ -350,6 +350,8 @@ body{background:#fff}
 @keyframes bump{40%{transform:scale(1.35)}}
 @keyframes pop{from{transform:scale(.5);opacity:0}}
 @keyframes fade{from{opacity:0}}
+/* Campos que eram menores que 16px: no celular sobem para 1rem (Safari do iOS não dá zoom ao focar). Desktop permanece. */
+@media(max-width:45.9375em){.search input,.sort .select,.line .qty input,.pix-code .input{font-size:1rem}}
 
 @media(min-width:40em){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.grid2{grid-template-columns:1fr 1fr}.perks{grid-template-columns:repeat(4,1fr)}.news-in{grid-template-columns:1fr 1fr}.acc-grid{grid-template-columns:1fr 1fr}.pix-box{grid-template-columns:auto 1fr}.ft-top{grid-template-columns:1.5fr 1fr 1fr 1fr}.ft-top>div:first-child{grid-column:auto}}
 @media(min-width:60em){

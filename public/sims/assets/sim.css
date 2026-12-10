@@ -123,3 +123,5 @@ button{background:none;border:0;padding:0;cursor:pointer}
 @keyframes skel{to{background-position:-200% 0}}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* Celular: o Safari do iOS amplia a página ao focar um campo com fonte abaixo de 16px. O piso vale só até o breakpoint do site; regras mais específicas (busca, filtro, chat) ajustam o próprio tamanho nesse mesmo corte. */
+@media(max-width:45.9375em){input,textarea,select{font-size:max(1rem,1em)}}

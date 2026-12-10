@@ -162,6 +162,7 @@
 .ft-brand p{max-width:22rem;margin-top:.75rem}
 .news{display:flex;gap:.5rem;max-width:24rem;margin-top:1.25rem}
 .news .input{min-height:2.75rem;padding-block:.5rem;font-size:.9375rem}
+@media(max-width:45.9375em){.news .input{font-size:1rem}}
 .news .field-msg{position:absolute;margin-top:3rem}
 .news{position:relative}
 .ft-col{display:grid;gap:.125rem;align-content:start}

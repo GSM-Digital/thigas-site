@@ -272,6 +272,8 @@ body{background:var(--canvas)}
 @keyframes blink{0%,80%,100%{opacity:.3}40%{opacity:1}}
 @keyframes fade{from{opacity:0}}
 @keyframes dialog-in{from{opacity:0;transform:translateY(.875rem) scale(.98)}}
+/* Busca do topo e mensagem do assistente: no celular, 1rem para o Safari do iOS não ampliar a página. */
+@media(max-width:45.9375em){.top-search input,.chat-in input{font-size:1rem}}
 @media(min-width:40em){.row2{grid-template-columns:1fr 1fr}.kpis{grid-template-columns:repeat(3,1fr)}.plans{grid-template-columns:1fr 1fr}.rewards{grid-template-columns:repeat(2,1fr)}.device{grid-template-columns:12rem 1fr}.points{grid-template-columns:1fr 1fr;align-items:end}.ai-btn{display:inline-flex}.top-av{display:grid}}
 @media(min-width:60em){
 .login{grid-template-columns:1fr 1fr}.login-side{display:flex}.login-brand.m{display:none}
