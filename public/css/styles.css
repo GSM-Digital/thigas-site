@@ -864,8 +864,8 @@ html:has(.sol-dialog[open]),html:has(.case-dialog[open]){overflow:hidden}
 .sc-page em{display:block;height:34%;min-height:3rem;margin-top:.375rem;border-radius:var(--radius-xl);background:linear-gradient(135deg,var(--mk-m1),var(--mk-m2))}
 .sc-page s{display:block;width:30%;height:.875rem;margin-top:.25rem;border-radius:var(--radius-xl);background:var(--color-blue)}
 .wire .sc-page b{background:var(--mk-soft)}.wire .sc-page em{background:repeating-linear-gradient(135deg,var(--mk-field) 0 .5rem,var(--mk-screen) .5rem 1rem);box-shadow:inset 0 0 0 1.5px var(--mk-soft)}.wire .sc-page s{background:var(--mk-soft)}
-.sc-phone{right:8%;top:16%;width:19%;height:70%;display:flex;flex-direction:column;gap:.375rem;padding:1.25rem .625rem .625rem;border-radius:var(--radius-xl);background:var(--mk-card);box-shadow:0 0 0 .3125rem var(--mk-ink),var(--elev-3)}
-.sc-phone b{height:.5rem;border-radius:var(--radius-xl);background:var(--mk-ink)}.sc-phone i{height:.3125rem;border-radius:var(--radius-xl);background:var(--mk-soft)}.sc-phone em{flex:1;border-radius:var(--radius-xl);background:linear-gradient(135deg,var(--mk-m1),var(--mk-m2))}
+.sc-phone{right:8%;top:16%;width:19%;height:70%;display:flex;flex-direction:column;gap:.375rem;padding:1.25rem .625rem .625rem;border-radius:1.375rem;background:var(--mk-card);box-shadow:0 0 0 .25rem var(--mk-ink),var(--elev-3)}
+.sc-phone b{height:.5rem;border-radius:.75rem;background:var(--mk-ink)}.sc-phone i{height:.3125rem;border-radius:.75rem;background:var(--mk-soft)}.sc-phone em{flex:1;border-radius:.75rem;background:linear-gradient(135deg,var(--mk-m1),var(--mk-m2))}
 .sc-swatches{left:9%;bottom:6%;display:flex;gap:.375rem;padding:.4375rem;border-radius:var(--radius-pill);background:var(--glass-strong);box-shadow:0 0 0 1px var(--glass-edge),var(--elev-2)}
 .sc-type{left:48%;bottom:5%;display:grid;place-items:center;width:3.75rem;height:3.75rem;border-radius:var(--radius-xl);background:var(--glass-strong);box-shadow:0 0 0 1px var(--glass-edge),var(--elev-3);font-family:var(--font-display);font-size:1.5rem;font-weight:var(--w-semibold);letter-spacing:-.06em}
 [data-scene=aprovacao] .sc-browser{left:12%;width:76%}
