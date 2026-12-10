@@ -131,9 +131,7 @@
                               "tag": "a",
                               "attrs": {
                                 "class": "btn",
-                                "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago!%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20um%20projeto%20web%20para%20a%20minha%20empresa.",
-                                "target": "_blank",
-                                "rel": "noopener"
+                                "href": "/#contato"
                               },
                               "linkKey": "page-l1",
                               "children": [
@@ -3706,9 +3704,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "class": "btn",
-                                        "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20um%20site%20institucional%20para%20a%20minha%20empresa.",
-                                        "target": "_blank",
-                                        "rel": "noopener"
+                                        "href": "/#contato"
                                       },
                                       "linkKey": "page-l4",
                                       "children": [
@@ -4528,9 +4524,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "class": "btn",
-                                        "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20um%20e-commerce%20para%20a%20minha%20empresa.",
-                                        "target": "_blank",
-                                        "rel": "noopener"
+                                        "href": "/#contato"
                                       },
                                       "linkKey": "page-l6",
                                       "children": [
@@ -5350,9 +5344,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "class": "btn",
-                                        "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20uma%20landing%20page%20para%20a%20minha%20empresa.",
-                                        "target": "_blank",
-                                        "rel": "noopener"
+                                        "href": "/#contato"
                                       },
                                       "linkKey": "page-l8",
                                       "children": [
@@ -6206,9 +6198,7 @@
                                       "tag": "a",
                                       "attrs": {
                                         "class": "btn",
-                                        "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Vim%20pelo%20site%20e%20quero%20entender%20como%20uma%20plataforma%20sob%20medida%20pode%20resolver%20um%20gargalo%20da%20minha%20empresa.",
-                                        "target": "_blank",
-                                        "rel": "noopener"
+                                        "href": "/#contato"
                                       },
                                       "linkKey": "page-l10",
                                       "children": [
@@ -6557,9 +6547,7 @@
                               "tag": "a",
                               "attrs": {
                                 "class": "btn",
-                                "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Vi%20seus%20projetos%20no%20site%20e%20quero%20conversar%20sobre%20um%20projeto%20para%20a%20minha%20empresa.",
-                                "target": "_blank",
-                                "rel": "noopener"
+                                "href": "/#contato"
                               },
                               "linkKey": "page-l11",
                               "children": [
@@ -12814,9 +12802,7 @@
                                   "tag": "a",
                                   "attrs": {
                                     "class": "btn",
-                                    "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Vim%20pelo%20site%2C%20conheci%20o%20seu%20trabalho%20e%20quero%20conversar%20sobre%20um%20projeto%20para%20a%20minha%20empresa.",
-                                    "target": "_blank",
-                                    "rel": "noopener"
+                                    "href": "/#contato"
                                   },
                                   "linkKey": "page-l14",
                                   "children": [
@@ -14069,9 +14055,7 @@
                               "tag": "a",
                               "attrs": {
                                 "class": "ct-direct",
-                                "href": "https://wa.me/5562982108841",
-                                "target": "_blank",
-                                "rel": "noopener"
+                                "href": "/#contato"
                               },
                               "linkKey": "page-l18",
                               "children": [
@@ -16597,7 +16581,7 @@
           {
             "key": "page-l1",
             "label": "Solicitar proposta",
-            "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago!%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20um%20projeto%20web%20para%20a%20minha%20empresa."
+            "href": "/#contato"
           },
           {
             "key": "page-l2",
@@ -16612,7 +16596,7 @@
           {
             "key": "page-l4",
             "label": "Quero um site assim",
-            "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20um%20site%20institucional%20para%20a%20minha%20empresa."
+            "href": "/#contato"
           },
           {
             "key": "page-l5",
@@ -16622,7 +16606,7 @@
           {
             "key": "page-l6",
             "label": "Quero uma loja assim",
-            "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20um%20e-commerce%20para%20a%20minha%20empresa."
+            "href": "/#contato"
           },
           {
             "key": "page-l7",
@@ -16632,7 +16616,7 @@
           {
             "key": "page-l8",
             "label": "Quero uma página assim",
-            "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20uma%20landing%20page%20para%20a%20minha%20empresa."
+            "href": "/#contato"
           },
           {
             "key": "page-l9",
@@ -16642,12 +16626,12 @@
           {
             "key": "page-l10",
             "label": "Quero uma plataforma assim",
-            "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Vim%20pelo%20site%20e%20quero%20entender%20como%20uma%20plataforma%20sob%20medida%20pode%20resolver%20um%20gargalo%20da%20minha%20empresa."
+            "href": "/#contato"
           },
           {
             "key": "page-l11",
             "label": "Quero um projeto",
-            "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Vi%20seus%20projetos%20no%20site%20e%20quero%20conversar%20sobre%20um%20projeto%20para%20a%20minha%20empresa."
+            "href": "/#contato"
           },
           {
             "key": "page-l12",
@@ -16662,7 +16646,7 @@
           {
             "key": "page-l14",
             "label": "Solicitar proposta",
-            "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Vim%20pelo%20site%2C%20conheci%20o%20seu%20trabalho%20e%20quero%20conversar%20sobre%20um%20projeto%20para%20a%20minha%20empresa."
+            "href": "/#contato"
           },
           {
             "key": "page-l15",
@@ -16682,7 +16666,7 @@
           {
             "key": "page-l18",
             "label": "Prefere chamar direto?WhatsApp (62) 98210-8841",
-            "href": "https://wa.me/5562982108841"
+            "href": "/#contato"
           }
         ]
       }
@@ -21102,9 +21086,7 @@
                     "tag": "a",
                     "attrs": {
                       "class": "btn btn-sm nav-cta",
-                      "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago!%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20um%20projeto%20web%20para%20a%20minha%20empresa.",
-                      "target": "_blank",
-                      "rel": "noopener"
+                      "href": "/#contato"
                     },
                     "linkKey": "header-l9",
                     "children": [
@@ -21322,9 +21304,7 @@
                     "tag": "a",
                     "attrs": {
                       "class": "btn menu-cta",
-                      "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago!%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20um%20projeto%20web%20para%20a%20minha%20empresa.",
-                      "target": "_blank",
-                      "rel": "noopener"
+                      "href": "/#contato"
                     },
                     "linkKey": "header-l16",
                     "children": [
@@ -21858,9 +21838,7 @@
                                   {
                                     "tag": "a",
                                     "attrs": {
-                                      "href": "https://wa.me/5562982108841",
-                                      "target": "_blank",
-                                      "rel": "noopener"
+                                      "href": "/#contato"
                                     },
                                     "linkKey": "footer-l9",
                                     "children": [
@@ -22365,7 +22343,7 @@
         {
           "key": "header-l9",
           "label": "Solicitar proposta",
-          "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago!%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20um%20projeto%20web%20para%20a%20minha%20empresa."
+          "href": "/#contato"
         },
         {
           "key": "header-l10",
@@ -22400,7 +22378,7 @@
         {
           "key": "header-l16",
           "label": "Solicitar proposta",
-          "href": "https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago!%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20um%20projeto%20web%20para%20a%20minha%20empresa."
+          "href": "/#contato"
         },
         {
           "key": "footer-l1",
@@ -22445,7 +22423,7 @@
         {
           "key": "footer-l9",
           "label": "WhatsApp",
-          "href": "https://wa.me/5562982108841"
+          "href": "/#contato"
         },
         {
           "key": "footer-l10",

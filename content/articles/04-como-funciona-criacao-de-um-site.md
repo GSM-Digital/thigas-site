@@ -65,4 +65,4 @@ Você recebe a orientação combinada para editar as informações básicas. Par
 
 Eu sou Thiago Barreto. Posso ajudar você a transformar a ideia em uma estrutura clara, escolher entre landing page e site institucional, organizar os materiais, desenvolver a página e conduzir os detalhes de publicação, inclusive a orientação para contratar domínio.
 
-[Fale comigo no WhatsApp e conte em que etapa seu projeto está](https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Li%20o%20artigo%20sobre%20o%20processo%20de%20cria%C3%A7%C3%A3o%20de%20um%20site%20e%20quero%20conversar%20sobre%20o%20meu.).
+[Fale comigo no WhatsApp e conte em que etapa seu projeto está](/#contato).

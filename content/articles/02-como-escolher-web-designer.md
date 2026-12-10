@@ -70,4 +70,4 @@ Escolha o profissional que consegue explicar, em linguagem simples, **o que ser�
 
 Eu sou Thiago Barreto. Crio landing pages e sites institucionais com foco em apresentação clara, boa experiência de uso e caminhos de contato simples. Na conversa inicial, ajudo a definir o formato adequado, os materiais necessários, o cronograma e a publicação. Também posso orientar a contratação do domínio e a organização dos acessos do projeto.
 
-[Fale comigo no WhatsApp e descreva o site que você imagina](https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Li%20o%20artigo%20sobre%20como%20escolher%20um%20web%20designer%20e%20quero%20conversar%20sobre%20meu%20site.).
+[Fale comigo no WhatsApp e descreva o site que você imagina](/#contato).

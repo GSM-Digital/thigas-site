@@ -64,4 +64,4 @@ O principal sinal de que o site está cumprindo seu papel não é apenas o núme
 
 Eu sou Thiago Barreto e desenvolvo sites institucionais e landing pages pensados para apresentar sua oferta com clareza e transformar visitas em contatos. Podemos definir juntos a estrutura, o conteúdo necessário e os detalhes de publicação. Também oriento você na escolha e contratação do domínio e nos passos para colocar o projeto no ar.
 
-[Converse comigo no WhatsApp e conte o que seu negócio precisa](https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Li%20o%20artigo%20sobre%20site%20profissional%20e%20quero%20conversar%20sobre%20o%20meu%20projeto.).
+[Converse comigo no WhatsApp e conte o que seu negócio precisa](/#contato).
