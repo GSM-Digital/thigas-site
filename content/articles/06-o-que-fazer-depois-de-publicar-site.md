@@ -66,4 +66,4 @@ O site deve acompanhar o negócio. Antes de pedir uma mudança, explique qual co
 
 Eu sou Thiago Barreto. Além de criar landing pages e sites institucionais, posso ajudar você a planejar a publicação, organizar domínio e acessos, entender o que precisa ser acompanhado e definir melhorias após o lançamento. Se você já tem um site, também podemos conversar sobre uma página nova ou ajustes pontuais.
 
-[Fale comigo no WhatsApp e conte o que seu site precisa agora](https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Li%20o%20artigo%20sobre%20o%20que%20fazer%20depois%20de%20publicar%20um%20site%20e%20quero%20conversar%20sobre%20o%20meu.).
+[Fale comigo no WhatsApp e conte o que seu site precisa agora](/#contato).

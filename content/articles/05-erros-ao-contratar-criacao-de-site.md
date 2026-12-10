@@ -69,4 +69,4 @@ Se alguma resposta ainda estiver vaga, peça esclarecimento antes de pagar a pri
 
 Eu sou Thiago Barreto e desenvolvo landing pages e sites institucionais. Posso ajudar a transformar sua necessidade em um escopo objetivo, explicar os custos envolvidos, orientar a contratação do domínio e conduzir o projeto até a publicação e a entrega dos acessos.
 
-[Converse comigo no WhatsApp sobre o seu projeto](https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Li%20o%20artigo%20sobre%20erros%20ao%20contratar%20um%20site%20e%20quero%20planejar%20o%20meu.).
+[Converse comigo no WhatsApp sobre o seu projeto](/#contato).

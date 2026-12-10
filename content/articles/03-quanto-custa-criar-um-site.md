@@ -62,4 +62,4 @@ As condições anunciadas hoje no meu site são 50% para iniciar, após a aprova
 
 Se você me disser qual é seu negócio, quais serviços deseja apresentar e como prefere receber contatos, consigo indicar se uma landing page ou site institucional atende melhor ao seu caso. Também explico os custos externos necessários para publicar e manter tudo funcionando.
 
-[Converse com Thiago no WhatsApp e peça uma proposta para o seu projeto](https://wa.me/5562982108841?text=Ol%C3%A1%2C%20Thiago%21%20Li%20o%20artigo%20sobre%20quanto%20custa%20criar%20um%20site%20e%20gostaria%20de%20um%20or%C3%A7amento.).
+[Converse com Thiago no WhatsApp e peça uma proposta para o seu projeto](/#contato).
