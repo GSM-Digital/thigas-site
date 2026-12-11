@@ -4,6 +4,7 @@ import './blog.css'
 import type { Post } from '@/payload-types'
 import { categoryName, coverAlt, coverURL, formatDate, plainText, type PostCard } from '@/lib/blog'
 import { faqItems } from '@/lib/faq'
+import Accordion from '@/components/Accordion'
 import { sameDay } from '@/lib/revised'
 import { PostCards } from './index'
 
@@ -99,12 +100,7 @@ function Faq({ items }: { items: { question: string; answer: string }[] }) {
   return (
     <section className="ed-faq" aria-labelledby="ed-faq-title">
       <h2 id="ed-faq-title">Perguntas frequentes</h2>
-      {items.map((item, index) => (
-        <details key={`${item.question}-${index}`}>
-          <summary>{item.question}</summary>
-          <p>{item.answer}</p>
-        </details>
-      ))}
+      <Accordion items={items.map((item) => ({ ...item, answer: <p>{item.answer}</p> }))} />
     </section>
   )
 }
