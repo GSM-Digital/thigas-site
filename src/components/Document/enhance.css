@@ -9,6 +9,9 @@
 :root:not([data-theme=dark]) .pj-tags .pj-type{color:#005FBE}
 :root .step.is-on .step-n{background:var(--color-blue-active)}
 
+/* Deixa o navegador adiar layout e pintura das seções que ainda estão longe da tela. */
+main > section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}
+
 /* 2 · Telas largas, TVs e monitores 2K/4K: o layout todo é em rem, então crescer a fonte-base amplia o site inteiro na
    mesma proporção (container, títulos, cartões, janelas) em vez de deixar 70 rem pequenos no meio de uma tela enorme. */
 @media(min-width:100em){html{font-size:112.5%}}    /* ≥ 1600 px · notebook grande / widescreen */

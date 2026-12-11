@@ -13,7 +13,7 @@ export async function Document({ children, bodyClass }: { children: ReactNode; b
     <head>
       <link rel="preload" href="/fonts/outfit-heading-var.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
       <script nonce={nonce} dangerouslySetInnerHTML={{ __html: THEME }} />
-      <link rel="stylesheet" href={asset('/css/styles.css')} fetchPriority="high" />
+      <link rel="stylesheet" href={asset('/css/styles.css')} />
       <link rel="alternate" type="text/plain" href="/llms.txt" title="Resumo do site para assistentes de IA (llms.txt)" />
     </head>
     <body className={bodyClass || undefined}>

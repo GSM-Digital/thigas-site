@@ -1,10 +1,12 @@
+import { asset } from '@/lib/assets'
+
 /** Rotas que não existem. O layout raiz não cobre todos os grupos, então a página traz o documento inteiro. */
 export default function NotFound() {
   return <html lang="pt-BR">
     <head>
       <meta name="viewport" content="width=device-width, initial-scale=1" />
       <title>Página não encontrada | Thiago Barreto</title>
-      <link rel="stylesheet" href="/css/styles.css" />
+      <link rel="stylesheet" href={asset('/css/styles.css')} />
     </head>
     <body>
       <main id="conteudo" className="wrap" tabIndex={-1} style={{ paddingBlock: '6rem' }}>
