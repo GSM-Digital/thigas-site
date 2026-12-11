@@ -1424,344 +1424,6 @@
                               "tag": "article",
                               "attrs": {
                                 "class": "sol-inner",
-                                "aria-labelledby": "sol-inst-t"
-                              },
-                              "children": [
-                                {
-                                  "tag": "h3",
-                                  "attrs": {
-                                    "class": "sol-title",
-                                    "id": "sol-inst-t"
-                                  },
-                                  "children": [
-                                    {
-                                      "text": "Sites institucionais",
-                                      "textKey": "page-t44"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "tag": "p",
-                                  "attrs": {
-                                    "class": "sol-text"
-                                  },
-                                  "children": [
-                                    {
-                                      "text": "Sua empresa, bem apresentada. Para quem pesquisa antes de contratar.",
-                                      "textKey": "page-t45"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "tag": "div",
-                                  "attrs": {
-                                    "class": "art art-inst",
-                                    "aria-hidden": "true"
-                                  },
-                                  "children": [
-                                    {
-                                      "tag": "div",
-                                      "attrs": {
-                                        "class": "sheet s3"
-                                      },
-                                      "children": []
-                                    },
-                                    {
-                                      "tag": "div",
-                                      "attrs": {
-                                        "class": "sheet s2"
-                                      },
-                                      "children": []
-                                    },
-                                    {
-                                      "tag": "div",
-                                      "attrs": {
-                                        "class": "sheet s1"
-                                      },
-                                      "children": [
-                                        {
-                                          "tag": "i",
-                                          "attrs": {
-                                            "class": "sh-logo"
-                                          },
-                                          "children": []
-                                        },
-                                        {
-                                          "tag": "i",
-                                          "attrs": {
-                                            "class": "sh-nav"
-                                          },
-                                          "children": []
-                                        },
-                                        {
-                                          "tag": "i",
-                                          "attrs": {
-                                            "class": "sh-h"
-                                          },
-                                          "children": []
-                                        },
-                                        {
-                                          "tag": "i",
-                                          "attrs": {
-                                            "class": "sh-h short"
-                                          },
-                                          "children": []
-                                        },
-                                        {
-                                          "tag": "i",
-                                          "attrs": {
-                                            "class": "sh-img"
-                                          },
-                                          "children": []
-                                        },
-                                        {
-                                          "tag": "i",
-                                          "attrs": {
-                                            "class": "sh-p"
-                                          },
-                                          "children": []
-                                        },
-                                        {
-                                          "tag": "i",
-                                          "attrs": {
-                                            "class": "sh-cta"
-                                          },
-                                          "children": []
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "tag": "button",
-                                  "attrs": {
-                                    "class": "sol-open",
-                                    "type": "button",
-                                    "commandfor": "dlg-inst",
-                                    "command": "show-modal",
-                                    "aria-haspopup": "dialog",
-                                    "aria-label": "Ver detalhes: sites institucionais"
-                                  },
-                                  "children": [
-                                    {
-                                      "tag": "svg",
-                                      "attrs": {
-                                        "viewBox": "0 0 24 24",
-                                        "fill": "none",
-                                        "stroke": "currentColor",
-                                        "stroke-width": "2",
-                                        "stroke-linecap": "round",
-                                        "aria-hidden": "true"
-                                      },
-                                      "children": [
-                                        {
-                                          "tag": "path",
-                                          "attrs": {
-                                            "d": "M12 5v14M5 12h14"
-                                          },
-                                          "children": []
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "tag": "li",
-                          "attrs": {
-                            "class": "sol-card",
-                            "style": "--i:1"
-                          },
-                          "children": [
-                            {
-                              "tag": "article",
-                              "attrs": {
-                                "class": "sol-inner",
-                                "aria-labelledby": "sol-shop-t"
-                              },
-                              "children": [
-                                {
-                                  "tag": "h3",
-                                  "attrs": {
-                                    "class": "sol-title",
-                                    "id": "sol-shop-t"
-                                  },
-                                  "children": [
-                                    {
-                                      "text": "E-commerce",
-                                      "textKey": "page-t46"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "tag": "p",
-                                  "attrs": {
-                                    "class": "sol-text"
-                                  },
-                                  "children": [
-                                    {
-                                      "text": "Catálogo que vende. Checkout que não trava. Da vitrine ao pedido, sem atrito.",
-                                      "textKey": "page-t47"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "tag": "div",
-                                  "attrs": {
-                                    "class": "art art-shop",
-                                    "aria-hidden": "true"
-                                  },
-                                  "children": [
-                                    {
-                                      "tag": "div",
-                                      "attrs": {
-                                        "class": "product glass"
-                                      },
-                                      "children": [
-                                        {
-                                          "tag": "i",
-                                          "attrs": {
-                                            "class": "pr-img"
-                                          },
-                                          "children": []
-                                        },
-                                        {
-                                          "tag": "i",
-                                          "attrs": {
-                                            "class": "pr-name"
-                                          },
-                                          "children": []
-                                        },
-                                        {
-                                          "tag": "i",
-                                          "attrs": {
-                                            "class": "pr-sub"
-                                          },
-                                          "children": []
-                                        },
-                                        {
-                                          "tag": "span",
-                                          "attrs": {
-                                            "class": "pr-price"
-                                          },
-                                          "children": [
-                                            {
-                                              "text": "R$ 249",
-                                              "textKey": "page-t48"
-                                            }
-                                          ]
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "tag": "div",
-                                      "attrs": {
-                                        "class": "cart glass"
-                                      },
-                                      "children": [
-                                        {
-                                          "tag": "svg",
-                                          "attrs": {
-                                            "viewBox": "0 0 24 24",
-                                            "fill": "none",
-                                            "stroke": "currentColor",
-                                            "stroke-width": "1.6",
-                                            "stroke-linecap": "round",
-                                            "stroke-linejoin": "round"
-                                          },
-                                          "children": [
-                                            {
-                                              "tag": "path",
-                                              "attrs": {
-                                                "d": "M3 4h2l2.2 11h10.3L20 7.5H6.2"
-                                              },
-                                              "children": []
-                                            },
-                                            {
-                                              "tag": "circle",
-                                              "attrs": {
-                                                "cx": "9",
-                                                "cy": "19.5",
-                                                "r": "1.3"
-                                              },
-                                              "children": []
-                                            },
-                                            {
-                                              "tag": "circle",
-                                              "attrs": {
-                                                "cx": "17",
-                                                "cy": "19.5",
-                                                "r": "1.3"
-                                              },
-                                              "children": []
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "tag": "b",
-                                          "attrs": {},
-                                          "children": [
-                                            {
-                                              "text": "3",
-                                              "textKey": "page-t49"
-                                            }
-                                          ]
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "tag": "button",
-                                  "attrs": {
-                                    "class": "sol-open",
-                                    "type": "button",
-                                    "commandfor": "dlg-shop",
-                                    "command": "show-modal",
-                                    "aria-haspopup": "dialog",
-                                    "aria-label": "Ver detalhes: e-commerce"
-                                  },
-                                  "children": [
-                                    {
-                                      "tag": "svg",
-                                      "attrs": {
-                                        "viewBox": "0 0 24 24",
-                                        "fill": "none",
-                                        "stroke": "currentColor",
-                                        "stroke-width": "2",
-                                        "stroke-linecap": "round",
-                                        "aria-hidden": "true"
-                                      },
-                                      "children": [
-                                        {
-                                          "tag": "path",
-                                          "attrs": {
-                                            "d": "M12 5v14M5 12h14"
-                                          },
-                                          "children": []
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "tag": "li",
-                          "attrs": {
-                            "class": "sol-card",
-                            "style": "--i:2"
-                          },
-                          "children": [
-                            {
-                              "tag": "article",
-                              "attrs": {
-                                "class": "sol-inner",
                                 "aria-labelledby": "sol-lp-t"
                               },
                               "children": [
@@ -1917,6 +1579,344 @@
                                     "command": "show-modal",
                                     "aria-haspopup": "dialog",
                                     "aria-label": "Ver detalhes: landing pages"
+                                  },
+                                  "children": [
+                                    {
+                                      "tag": "svg",
+                                      "attrs": {
+                                        "viewBox": "0 0 24 24",
+                                        "fill": "none",
+                                        "stroke": "currentColor",
+                                        "stroke-width": "2",
+                                        "stroke-linecap": "round",
+                                        "aria-hidden": "true"
+                                      },
+                                      "children": [
+                                        {
+                                          "tag": "path",
+                                          "attrs": {
+                                            "d": "M12 5v14M5 12h14"
+                                          },
+                                          "children": []
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "li",
+                          "attrs": {
+                            "class": "sol-card",
+                            "style": "--i:1"
+                          },
+                          "children": [
+                            {
+                              "tag": "article",
+                              "attrs": {
+                                "class": "sol-inner",
+                                "aria-labelledby": "sol-inst-t"
+                              },
+                              "children": [
+                                {
+                                  "tag": "h3",
+                                  "attrs": {
+                                    "class": "sol-title",
+                                    "id": "sol-inst-t"
+                                  },
+                                  "children": [
+                                    {
+                                      "text": "Sites institucionais",
+                                      "textKey": "page-t44"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "p",
+                                  "attrs": {
+                                    "class": "sol-text"
+                                  },
+                                  "children": [
+                                    {
+                                      "text": "Sua empresa, bem apresentada. Para quem pesquisa antes de contratar.",
+                                      "textKey": "page-t45"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "attrs": {
+                                    "class": "art art-inst",
+                                    "aria-hidden": "true"
+                                  },
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "attrs": {
+                                        "class": "sheet s3"
+                                      },
+                                      "children": []
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "attrs": {
+                                        "class": "sheet s2"
+                                      },
+                                      "children": []
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "attrs": {
+                                        "class": "sheet s1"
+                                      },
+                                      "children": [
+                                        {
+                                          "tag": "i",
+                                          "attrs": {
+                                            "class": "sh-logo"
+                                          },
+                                          "children": []
+                                        },
+                                        {
+                                          "tag": "i",
+                                          "attrs": {
+                                            "class": "sh-nav"
+                                          },
+                                          "children": []
+                                        },
+                                        {
+                                          "tag": "i",
+                                          "attrs": {
+                                            "class": "sh-h"
+                                          },
+                                          "children": []
+                                        },
+                                        {
+                                          "tag": "i",
+                                          "attrs": {
+                                            "class": "sh-h short"
+                                          },
+                                          "children": []
+                                        },
+                                        {
+                                          "tag": "i",
+                                          "attrs": {
+                                            "class": "sh-img"
+                                          },
+                                          "children": []
+                                        },
+                                        {
+                                          "tag": "i",
+                                          "attrs": {
+                                            "class": "sh-p"
+                                          },
+                                          "children": []
+                                        },
+                                        {
+                                          "tag": "i",
+                                          "attrs": {
+                                            "class": "sh-cta"
+                                          },
+                                          "children": []
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "button",
+                                  "attrs": {
+                                    "class": "sol-open",
+                                    "type": "button",
+                                    "commandfor": "dlg-inst",
+                                    "command": "show-modal",
+                                    "aria-haspopup": "dialog",
+                                    "aria-label": "Ver detalhes: sites institucionais"
+                                  },
+                                  "children": [
+                                    {
+                                      "tag": "svg",
+                                      "attrs": {
+                                        "viewBox": "0 0 24 24",
+                                        "fill": "none",
+                                        "stroke": "currentColor",
+                                        "stroke-width": "2",
+                                        "stroke-linecap": "round",
+                                        "aria-hidden": "true"
+                                      },
+                                      "children": [
+                                        {
+                                          "tag": "path",
+                                          "attrs": {
+                                            "d": "M12 5v14M5 12h14"
+                                          },
+                                          "children": []
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "li",
+                          "attrs": {
+                            "class": "sol-card",
+                            "style": "--i:2"
+                          },
+                          "children": [
+                            {
+                              "tag": "article",
+                              "attrs": {
+                                "class": "sol-inner",
+                                "aria-labelledby": "sol-shop-t"
+                              },
+                              "children": [
+                                {
+                                  "tag": "h3",
+                                  "attrs": {
+                                    "class": "sol-title",
+                                    "id": "sol-shop-t"
+                                  },
+                                  "children": [
+                                    {
+                                      "text": "Loja online",
+                                      "textKey": "page-t480"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "p",
+                                  "attrs": {
+                                    "class": "sol-text"
+                                  },
+                                  "children": [
+                                    {
+                                      "text": "Catálogo que vende. Checkout que não trava. Da vitrine ao pedido, sem atrito.",
+                                      "textKey": "page-t47"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "attrs": {
+                                    "class": "art art-shop",
+                                    "aria-hidden": "true"
+                                  },
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "attrs": {
+                                        "class": "product glass"
+                                      },
+                                      "children": [
+                                        {
+                                          "tag": "i",
+                                          "attrs": {
+                                            "class": "pr-img"
+                                          },
+                                          "children": []
+                                        },
+                                        {
+                                          "tag": "i",
+                                          "attrs": {
+                                            "class": "pr-name"
+                                          },
+                                          "children": []
+                                        },
+                                        {
+                                          "tag": "i",
+                                          "attrs": {
+                                            "class": "pr-sub"
+                                          },
+                                          "children": []
+                                        },
+                                        {
+                                          "tag": "span",
+                                          "attrs": {
+                                            "class": "pr-price"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "R$ 249",
+                                              "textKey": "page-t48"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "attrs": {
+                                        "class": "cart glass"
+                                      },
+                                      "children": [
+                                        {
+                                          "tag": "svg",
+                                          "attrs": {
+                                            "viewBox": "0 0 24 24",
+                                            "fill": "none",
+                                            "stroke": "currentColor",
+                                            "stroke-width": "1.6",
+                                            "stroke-linecap": "round",
+                                            "stroke-linejoin": "round"
+                                          },
+                                          "children": [
+                                            {
+                                              "tag": "path",
+                                              "attrs": {
+                                                "d": "M3 4h2l2.2 11h10.3L20 7.5H6.2"
+                                              },
+                                              "children": []
+                                            },
+                                            {
+                                              "tag": "circle",
+                                              "attrs": {
+                                                "cx": "9",
+                                                "cy": "19.5",
+                                                "r": "1.3"
+                                              },
+                                              "children": []
+                                            },
+                                            {
+                                              "tag": "circle",
+                                              "attrs": {
+                                                "cx": "17",
+                                                "cy": "19.5",
+                                                "r": "1.3"
+                                              },
+                                              "children": []
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "b",
+                                          "attrs": {},
+                                          "children": [
+                                            {
+                                              "text": "3",
+                                              "textKey": "page-t49"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "button",
+                                  "attrs": {
+                                    "class": "sol-open",
+                                    "type": "button",
+                                    "commandfor": "dlg-shop",
+                                    "command": "show-modal",
+                                    "aria-haspopup": "dialog",
+                                    "aria-label": "Ver detalhes: loja online"
                                   },
                                   "children": [
                                     {
@@ -4121,8 +4121,8 @@
                                   },
                                   "children": [
                                     {
-                                      "text": "E-commerce",
-                                      "textKey": "page-t121"
+                                      "text": "Loja online",
+                                      "textKey": "page-t481"
                                     }
                                   ]
                                 },
@@ -6344,13 +6344,13 @@
                               "attrs": {
                                 "class": "seg-b pj-chip sil",
                                 "type": "button",
-                                "data-v": "institucional",
+                                "data-v": "landing",
                                 "aria-pressed": "false"
                               },
                               "children": [
                                 {
-                                  "text": "Sites institucionais",
-                                  "textKey": "page-t198"
+                                  "text": "Landing pages",
+                                  "textKey": "page-t199"
                                 }
                               ]
                             },
@@ -6359,13 +6359,13 @@
                               "attrs": {
                                 "class": "seg-b pj-chip sil",
                                 "type": "button",
-                                "data-v": "landing",
+                                "data-v": "institucional",
                                 "aria-pressed": "false"
                               },
                               "children": [
                                 {
-                                  "text": "Landing pages",
-                                  "textKey": "page-t199"
+                                  "text": "Sites institucionais",
+                                  "textKey": "page-t198"
                                 }
                               ]
                             },
@@ -7373,10 +7373,38 @@
                                 "class": "seg-b sil",
                                 "type": "button",
                                 "role": "tab",
-                                "id": "pt-site",
+                                "id": "pt-lp",
                                 "aria-selected": "true",
-                                "aria-controls": "pp-site",
+                                "aria-controls": "pp-lp",
                                 "tabindex": "0"
+                              },
+                              "children": [
+                                {
+                                  "text": "Landing page",
+                                  "textKey": "page-t220"
+                                },
+                                {
+                                  "tag": "small",
+                                  "attrs": {},
+                                  "children": [
+                                    {
+                                      "text": "11 dias úteis",
+                                      "textKey": "page-t221"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "button",
+                              "attrs": {
+                                "class": "seg-b sil",
+                                "type": "button",
+                                "role": "tab",
+                                "id": "pt-site",
+                                "aria-selected": "false",
+                                "aria-controls": "pp-site",
+                                "tabindex": "-1"
                               },
                               "children": [
                                 {
@@ -7408,8 +7436,8 @@
                               },
                               "children": [
                                 {
-                                  "text": "E-commerce",
-                                  "textKey": "page-t218"
+                                  "text": "Loja online",
+                                  "textKey": "page-t482"
                                 },
                                 {
                                   "tag": "small",
@@ -7418,34 +7446,6 @@
                                     {
                                       "text": "32 dias úteis",
                                       "textKey": "page-t219"
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "tag": "button",
-                              "attrs": {
-                                "class": "seg-b sil",
-                                "type": "button",
-                                "role": "tab",
-                                "id": "pt-lp",
-                                "aria-selected": "false",
-                                "aria-controls": "pp-lp",
-                                "tabindex": "-1"
-                              },
-                              "children": [
-                                {
-                                  "text": "Landing page",
-                                  "textKey": "page-t220"
-                                },
-                                {
-                                  "tag": "small",
-                                  "attrs": {},
-                                  "children": [
-                                    {
-                                      "text": "11 dias úteis",
-                                      "textKey": "page-t221"
                                     }
                                   ]
                                 }
@@ -8948,9 +8948,944 @@
                               "tag": "ol",
                               "attrs": {
                                 "class": "steps",
+                                "id": "pp-lp",
+                                "aria-labelledby": "pt-lp",
+                                "data-total": "11"
+                              },
+                              "children": [
+                                {
+                                  "tag": "li",
+                                  "attrs": {
+                                    "class": "step",
+                                    "data-scene": "briefing",
+                                    "data-days": "3",
+                                    "data-from": "1",
+                                    "data-to": "3"
+                                  },
+                                  "children": [
+                                    {
+                                      "tag": "span",
+                                      "attrs": {
+                                        "class": "step-n",
+                                        "aria-hidden": "true"
+                                      },
+                                      "children": [
+                                        {
+                                          "text": "01",
+                                          "textKey": "page-t377"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "attrs": {
+                                        "class": "step-body"
+                                      },
+                                      "children": [
+                                        {
+                                          "tag": "p",
+                                          "attrs": {
+                                            "class": "step-meta"
+                                          },
+                                          "children": [
+                                            {
+                                              "tag": "span",
+                                              "attrs": {},
+                                              "children": [
+                                                {
+                                                  "text": "até 3 dias úteis",
+                                                  "textKey": "page-t378"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "span",
+                                              "attrs": {
+                                                "class": "step-range"
+                                              },
+                                              "children": [
+                                                {
+                                                  "text": "Dias 1 a 3",
+                                                  "textKey": "page-t379"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "h3",
+                                          "attrs": {
+                                            "class": "step-t"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "Briefing",
+                                              "textKey": "page-t380"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "p",
+                                          "attrs": {
+                                            "class": "step-d"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "Alinhamento inicial e coleta de referências.",
+                                              "textKey": "page-t381"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "attrs": {
+                                            "class": "step-cols"
+                                          },
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "attrs": {},
+                                              "children": [
+                                                {
+                                                  "tag": "p",
+                                                  "attrs": {
+                                                    "class": "step-h"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "tag": "svg",
+                                                      "attrs": {
+                                                        "viewBox": "0 0 24 24",
+                                                        "fill": "none",
+                                                        "stroke": "currentColor",
+                                                        "stroke-width": "1.6",
+                                                        "stroke-linecap": "round",
+                                                        "stroke-linejoin": "round",
+                                                        "aria-hidden": "true"
+                                                      },
+                                                      "children": [
+                                                        {
+                                                          "tag": "circle",
+                                                          "attrs": {
+                                                            "cx": "12",
+                                                            "cy": "8",
+                                                            "r": "3.5"
+                                                          },
+                                                          "children": []
+                                                        },
+                                                        {
+                                                          "tag": "path",
+                                                          "attrs": {
+                                                            "d": "M5 20a7 7 0 0 1 14 0"
+                                                          },
+                                                          "children": []
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "text": "Você participa",
+                                                      "textKey": "page-t382"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "tag": "ul",
+                                                  "attrs": {
+                                                    "role": "list"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "tag": "li",
+                                                      "attrs": {},
+                                                      "children": [
+                                                        {
+                                                          "text": "Reunião de alinhamento",
+                                                          "textKey": "page-t383"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "tag": "li",
+                                                      "attrs": {},
+                                                      "children": [
+                                                        {
+                                                          "text": "Envio da oferta e das referências",
+                                                          "textKey": "page-t384"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "attrs": {},
+                                              "children": [
+                                                {
+                                                  "tag": "p",
+                                                  "attrs": {
+                                                    "class": "step-h"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "tag": "svg",
+                                                      "attrs": {
+                                                        "viewBox": "0 0 24 24",
+                                                        "fill": "none",
+                                                        "stroke": "currentColor",
+                                                        "stroke-width": "1.6",
+                                                        "stroke-linecap": "round",
+                                                        "stroke-linejoin": "round",
+                                                        "aria-hidden": "true"
+                                                      },
+                                                      "children": [
+                                                        {
+                                                          "tag": "path",
+                                                          "attrs": {
+                                                            "d": "M3 7.5 12 3l9 4.5v9L12 21l-9-4.5Z"
+                                                          },
+                                                          "children": []
+                                                        },
+                                                        {
+                                                          "tag": "path",
+                                                          "attrs": {
+                                                            "d": "m3 7.5 9 4.5 9-4.5M12 12v9"
+                                                          },
+                                                          "children": []
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "text": "Você recebe",
+                                                      "textKey": "page-t385"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "tag": "ul",
+                                                  "attrs": {
+                                                    "role": "list"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "tag": "li",
+                                                      "attrs": {},
+                                                      "children": [
+                                                        {
+                                                          "text": "Estrutura da página definida",
+                                                          "textKey": "page-t386"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "li",
+                                  "attrs": {
+                                    "class": "step",
+                                    "data-scene": "design",
+                                    "data-days": "3",
+                                    "data-from": "4",
+                                    "data-to": "6"
+                                  },
+                                  "children": [
+                                    {
+                                      "tag": "span",
+                                      "attrs": {
+                                        "class": "step-n",
+                                        "aria-hidden": "true"
+                                      },
+                                      "children": [
+                                        {
+                                          "text": "02",
+                                          "textKey": "page-t387"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "attrs": {
+                                        "class": "step-body"
+                                      },
+                                      "children": [
+                                        {
+                                          "tag": "p",
+                                          "attrs": {
+                                            "class": "step-meta"
+                                          },
+                                          "children": [
+                                            {
+                                              "tag": "span",
+                                              "attrs": {},
+                                              "children": [
+                                                {
+                                                  "text": "até 3 dias úteis",
+                                                  "textKey": "page-t388"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "span",
+                                              "attrs": {
+                                                "class": "step-range"
+                                              },
+                                              "children": [
+                                                {
+                                                  "text": "Dias 4 a 6",
+                                                  "textKey": "page-t389"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "h3",
+                                          "attrs": {
+                                            "class": "step-t"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "Design",
+                                              "textKey": "page-t390"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "p",
+                                          "attrs": {
+                                            "class": "step-d"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "Criação da interface visual da página.",
+                                              "textKey": "page-t391"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "attrs": {
+                                            "class": "step-cols"
+                                          },
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "attrs": {},
+                                              "children": [
+                                                {
+                                                  "tag": "p",
+                                                  "attrs": {
+                                                    "class": "step-h"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "tag": "svg",
+                                                      "attrs": {
+                                                        "viewBox": "0 0 24 24",
+                                                        "fill": "none",
+                                                        "stroke": "currentColor",
+                                                        "stroke-width": "1.6",
+                                                        "stroke-linecap": "round",
+                                                        "stroke-linejoin": "round",
+                                                        "aria-hidden": "true"
+                                                      },
+                                                      "children": [
+                                                        {
+                                                          "tag": "circle",
+                                                          "attrs": {
+                                                            "cx": "12",
+                                                            "cy": "8",
+                                                            "r": "3.5"
+                                                          },
+                                                          "children": []
+                                                        },
+                                                        {
+                                                          "tag": "path",
+                                                          "attrs": {
+                                                            "d": "M5 20a7 7 0 0 1 14 0"
+                                                          },
+                                                          "children": []
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "text": "Você participa",
+                                                      "textKey": "page-t392"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "tag": "ul",
+                                                  "attrs": {
+                                                    "role": "list"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "tag": "li",
+                                                      "attrs": {},
+                                                      "children": [
+                                                        {
+                                                          "text": "Acompanhar a prévia do layout",
+                                                          "textKey": "page-t393"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "attrs": {},
+                                              "children": [
+                                                {
+                                                  "tag": "p",
+                                                  "attrs": {
+                                                    "class": "step-h"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "tag": "svg",
+                                                      "attrs": {
+                                                        "viewBox": "0 0 24 24",
+                                                        "fill": "none",
+                                                        "stroke": "currentColor",
+                                                        "stroke-width": "1.6",
+                                                        "stroke-linecap": "round",
+                                                        "stroke-linejoin": "round",
+                                                        "aria-hidden": "true"
+                                                      },
+                                                      "children": [
+                                                        {
+                                                          "tag": "path",
+                                                          "attrs": {
+                                                            "d": "M3 7.5 12 3l9 4.5v9L12 21l-9-4.5Z"
+                                                          },
+                                                          "children": []
+                                                        },
+                                                        {
+                                                          "tag": "path",
+                                                          "attrs": {
+                                                            "d": "m3 7.5 9 4.5 9-4.5M12 12v9"
+                                                          },
+                                                          "children": []
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "text": "Você recebe",
+                                                      "textKey": "page-t394"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "tag": "ul",
+                                                  "attrs": {
+                                                    "role": "list"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "tag": "li",
+                                                      "attrs": {},
+                                                      "children": [
+                                                        {
+                                                          "text": "Layout da página, no computador e no celular",
+                                                          "textKey": "page-t395"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "li",
+                                  "attrs": {
+                                    "class": "step",
+                                    "data-scene": "aprovacao",
+                                    "data-days": "2",
+                                    "data-from": "7",
+                                    "data-to": "8"
+                                  },
+                                  "children": [
+                                    {
+                                      "tag": "span",
+                                      "attrs": {
+                                        "class": "step-n",
+                                        "aria-hidden": "true"
+                                      },
+                                      "children": [
+                                        {
+                                          "text": "03",
+                                          "textKey": "page-t396"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "attrs": {
+                                        "class": "step-body"
+                                      },
+                                      "children": [
+                                        {
+                                          "tag": "p",
+                                          "attrs": {
+                                            "class": "step-meta"
+                                          },
+                                          "children": [
+                                            {
+                                              "tag": "span",
+                                              "attrs": {},
+                                              "children": [
+                                                {
+                                                  "text": "até 2 dias úteis",
+                                                  "textKey": "page-t397"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "span",
+                                              "attrs": {
+                                                "class": "step-range"
+                                              },
+                                              "children": [
+                                                {
+                                                  "text": "Dias 7 a 8",
+                                                  "textKey": "page-t398"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "h3",
+                                          "attrs": {
+                                            "class": "step-t"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "Aprovação",
+                                              "textKey": "page-t399"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "p",
+                                          "attrs": {
+                                            "class": "step-d"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "Ajustes finais e validação da estrutura.",
+                                              "textKey": "page-t400"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "attrs": {
+                                            "class": "step-cols"
+                                          },
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "attrs": {},
+                                              "children": [
+                                                {
+                                                  "tag": "p",
+                                                  "attrs": {
+                                                    "class": "step-h"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "tag": "svg",
+                                                      "attrs": {
+                                                        "viewBox": "0 0 24 24",
+                                                        "fill": "none",
+                                                        "stroke": "currentColor",
+                                                        "stroke-width": "1.6",
+                                                        "stroke-linecap": "round",
+                                                        "stroke-linejoin": "round",
+                                                        "aria-hidden": "true"
+                                                      },
+                                                      "children": [
+                                                        {
+                                                          "tag": "circle",
+                                                          "attrs": {
+                                                            "cx": "12",
+                                                            "cy": "8",
+                                                            "r": "3.5"
+                                                          },
+                                                          "children": []
+                                                        },
+                                                        {
+                                                          "tag": "path",
+                                                          "attrs": {
+                                                            "d": "M5 20a7 7 0 0 1 14 0"
+                                                          },
+                                                          "children": []
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "text": "Você participa",
+                                                      "textKey": "page-t401"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "tag": "ul",
+                                                  "attrs": {
+                                                    "role": "list"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "tag": "li",
+                                                      "attrs": {},
+                                                      "children": [
+                                                        {
+                                                          "text": "Aprovar ou pedir ajustes",
+                                                          "textKey": "page-t402"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "attrs": {},
+                                              "children": [
+                                                {
+                                                  "tag": "p",
+                                                  "attrs": {
+                                                    "class": "step-h"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "tag": "svg",
+                                                      "attrs": {
+                                                        "viewBox": "0 0 24 24",
+                                                        "fill": "none",
+                                                        "stroke": "currentColor",
+                                                        "stroke-width": "1.6",
+                                                        "stroke-linecap": "round",
+                                                        "stroke-linejoin": "round",
+                                                        "aria-hidden": "true"
+                                                      },
+                                                      "children": [
+                                                        {
+                                                          "tag": "path",
+                                                          "attrs": {
+                                                            "d": "M3 7.5 12 3l9 4.5v9L12 21l-9-4.5Z"
+                                                          },
+                                                          "children": []
+                                                        },
+                                                        {
+                                                          "tag": "path",
+                                                          "attrs": {
+                                                            "d": "m3 7.5 9 4.5 9-4.5M12 12v9"
+                                                          },
+                                                          "children": []
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "text": "Você recebe",
+                                                      "textKey": "page-t403"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "tag": "ul",
+                                                  "attrs": {
+                                                    "role": "list"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "tag": "li",
+                                                      "attrs": {},
+                                                      "children": [
+                                                        {
+                                                          "text": "Página ajustada e aprovada",
+                                                          "textKey": "page-t404"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "li",
+                                  "attrs": {
+                                    "class": "step",
+                                    "data-scene": "entrega",
+                                    "data-days": "3",
+                                    "data-from": "9",
+                                    "data-to": "11"
+                                  },
+                                  "children": [
+                                    {
+                                      "tag": "span",
+                                      "attrs": {
+                                        "class": "step-n",
+                                        "aria-hidden": "true"
+                                      },
+                                      "children": [
+                                        {
+                                          "text": "04",
+                                          "textKey": "page-t405"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "attrs": {
+                                        "class": "step-body"
+                                      },
+                                      "children": [
+                                        {
+                                          "tag": "p",
+                                          "attrs": {
+                                            "class": "step-meta"
+                                          },
+                                          "children": [
+                                            {
+                                              "tag": "span",
+                                              "attrs": {},
+                                              "children": [
+                                                {
+                                                  "text": "até 3 dias úteis",
+                                                  "textKey": "page-t406"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "span",
+                                              "attrs": {
+                                                "class": "step-range"
+                                              },
+                                              "children": [
+                                                {
+                                                  "text": "Dias 9 a 11",
+                                                  "textKey": "page-t407"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "h3",
+                                          "attrs": {
+                                            "class": "step-t"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "Entrega",
+                                              "textKey": "page-t408"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "p",
+                                          "attrs": {
+                                            "class": "step-d"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "Publicação e treinamento de uso.",
+                                              "textKey": "page-t409"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "attrs": {
+                                            "class": "step-cols"
+                                          },
+                                          "children": [
+                                            {
+                                              "tag": "div",
+                                              "attrs": {},
+                                              "children": [
+                                                {
+                                                  "tag": "p",
+                                                  "attrs": {
+                                                    "class": "step-h"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "tag": "svg",
+                                                      "attrs": {
+                                                        "viewBox": "0 0 24 24",
+                                                        "fill": "none",
+                                                        "stroke": "currentColor",
+                                                        "stroke-width": "1.6",
+                                                        "stroke-linecap": "round",
+                                                        "stroke-linejoin": "round",
+                                                        "aria-hidden": "true"
+                                                      },
+                                                      "children": [
+                                                        {
+                                                          "tag": "circle",
+                                                          "attrs": {
+                                                            "cx": "12",
+                                                            "cy": "8",
+                                                            "r": "3.5"
+                                                          },
+                                                          "children": []
+                                                        },
+                                                        {
+                                                          "tag": "path",
+                                                          "attrs": {
+                                                            "d": "M5 20a7 7 0 0 1 14 0"
+                                                          },
+                                                          "children": []
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "text": "Você participa",
+                                                      "textKey": "page-t410"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "tag": "ul",
+                                                  "attrs": {
+                                                    "role": "list"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "tag": "li",
+                                                      "attrs": {},
+                                                      "children": [
+                                                        {
+                                                          "text": "Treinamento de uso",
+                                                          "textKey": "page-t411"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "attrs": {},
+                                              "children": [
+                                                {
+                                                  "tag": "p",
+                                                  "attrs": {
+                                                    "class": "step-h"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "tag": "svg",
+                                                      "attrs": {
+                                                        "viewBox": "0 0 24 24",
+                                                        "fill": "none",
+                                                        "stroke": "currentColor",
+                                                        "stroke-width": "1.6",
+                                                        "stroke-linecap": "round",
+                                                        "stroke-linejoin": "round",
+                                                        "aria-hidden": "true"
+                                                      },
+                                                      "children": [
+                                                        {
+                                                          "tag": "path",
+                                                          "attrs": {
+                                                            "d": "M3 7.5 12 3l9 4.5v9L12 21l-9-4.5Z"
+                                                          },
+                                                          "children": []
+                                                        },
+                                                        {
+                                                          "tag": "path",
+                                                          "attrs": {
+                                                            "d": "m3 7.5 9 4.5 9-4.5M12 12v9"
+                                                          },
+                                                          "children": []
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "text": "Você recebe",
+                                                      "textKey": "page-t412"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "tag": "ul",
+                                                  "attrs": {
+                                                    "role": "list"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "tag": "li",
+                                                      "attrs": {},
+                                                      "children": [
+                                                        {
+                                                          "text": "Página publicada, com Clarity e Tag Manager configurados",
+                                                          "textKey": "page-t413"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "tag": "li",
+                                                      "attrs": {},
+                                                      "children": [
+                                                        {
+                                                          "text": "Análise de velocidade no PageSpeed Insights",
+                                                          "textKey": "page-t414"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "text": " "
+                            },
+                            {
+                              "tag": "ol",
+                              "attrs": {
+                                "class": "steps",
                                 "id": "pp-site",
                                 "aria-labelledby": "pt-site",
-                                "data-total": "24"
+                                "data-total": "24",
+                                "hidden": ""
                               },
                               "children": [
                                 {
@@ -11537,941 +12472,6 @@
                             },
                             {
                               "text": " "
-                            },
-                            {
-                              "tag": "ol",
-                              "attrs": {
-                                "class": "steps",
-                                "id": "pp-lp",
-                                "aria-labelledby": "pt-lp",
-                                "data-total": "11",
-                                "hidden": ""
-                              },
-                              "children": [
-                                {
-                                  "tag": "li",
-                                  "attrs": {
-                                    "class": "step",
-                                    "data-scene": "briefing",
-                                    "data-days": "3",
-                                    "data-from": "1",
-                                    "data-to": "3"
-                                  },
-                                  "children": [
-                                    {
-                                      "tag": "span",
-                                      "attrs": {
-                                        "class": "step-n",
-                                        "aria-hidden": "true"
-                                      },
-                                      "children": [
-                                        {
-                                          "text": "01",
-                                          "textKey": "page-t377"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "tag": "div",
-                                      "attrs": {
-                                        "class": "step-body"
-                                      },
-                                      "children": [
-                                        {
-                                          "tag": "p",
-                                          "attrs": {
-                                            "class": "step-meta"
-                                          },
-                                          "children": [
-                                            {
-                                              "tag": "span",
-                                              "attrs": {},
-                                              "children": [
-                                                {
-                                                  "text": "até 3 dias úteis",
-                                                  "textKey": "page-t378"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "tag": "span",
-                                              "attrs": {
-                                                "class": "step-range"
-                                              },
-                                              "children": [
-                                                {
-                                                  "text": "Dias 1 a 3",
-                                                  "textKey": "page-t379"
-                                                }
-                                              ]
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "tag": "h3",
-                                          "attrs": {
-                                            "class": "step-t"
-                                          },
-                                          "children": [
-                                            {
-                                              "text": "Briefing",
-                                              "textKey": "page-t380"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "tag": "p",
-                                          "attrs": {
-                                            "class": "step-d"
-                                          },
-                                          "children": [
-                                            {
-                                              "text": "Alinhamento inicial e coleta de referências.",
-                                              "textKey": "page-t381"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "tag": "div",
-                                          "attrs": {
-                                            "class": "step-cols"
-                                          },
-                                          "children": [
-                                            {
-                                              "tag": "div",
-                                              "attrs": {},
-                                              "children": [
-                                                {
-                                                  "tag": "p",
-                                                  "attrs": {
-                                                    "class": "step-h"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "tag": "svg",
-                                                      "attrs": {
-                                                        "viewBox": "0 0 24 24",
-                                                        "fill": "none",
-                                                        "stroke": "currentColor",
-                                                        "stroke-width": "1.6",
-                                                        "stroke-linecap": "round",
-                                                        "stroke-linejoin": "round",
-                                                        "aria-hidden": "true"
-                                                      },
-                                                      "children": [
-                                                        {
-                                                          "tag": "circle",
-                                                          "attrs": {
-                                                            "cx": "12",
-                                                            "cy": "8",
-                                                            "r": "3.5"
-                                                          },
-                                                          "children": []
-                                                        },
-                                                        {
-                                                          "tag": "path",
-                                                          "attrs": {
-                                                            "d": "M5 20a7 7 0 0 1 14 0"
-                                                          },
-                                                          "children": []
-                                                        }
-                                                      ]
-                                                    },
-                                                    {
-                                                      "text": "Você participa",
-                                                      "textKey": "page-t382"
-                                                    }
-                                                  ]
-                                                },
-                                                {
-                                                  "tag": "ul",
-                                                  "attrs": {
-                                                    "role": "list"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "tag": "li",
-                                                      "attrs": {},
-                                                      "children": [
-                                                        {
-                                                          "text": "Reunião de alinhamento",
-                                                          "textKey": "page-t383"
-                                                        }
-                                                      ]
-                                                    },
-                                                    {
-                                                      "tag": "li",
-                                                      "attrs": {},
-                                                      "children": [
-                                                        {
-                                                          "text": "Envio da oferta e das referências",
-                                                          "textKey": "page-t384"
-                                                        }
-                                                      ]
-                                                    }
-                                                  ]
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "tag": "div",
-                                              "attrs": {},
-                                              "children": [
-                                                {
-                                                  "tag": "p",
-                                                  "attrs": {
-                                                    "class": "step-h"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "tag": "svg",
-                                                      "attrs": {
-                                                        "viewBox": "0 0 24 24",
-                                                        "fill": "none",
-                                                        "stroke": "currentColor",
-                                                        "stroke-width": "1.6",
-                                                        "stroke-linecap": "round",
-                                                        "stroke-linejoin": "round",
-                                                        "aria-hidden": "true"
-                                                      },
-                                                      "children": [
-                                                        {
-                                                          "tag": "path",
-                                                          "attrs": {
-                                                            "d": "M3 7.5 12 3l9 4.5v9L12 21l-9-4.5Z"
-                                                          },
-                                                          "children": []
-                                                        },
-                                                        {
-                                                          "tag": "path",
-                                                          "attrs": {
-                                                            "d": "m3 7.5 9 4.5 9-4.5M12 12v9"
-                                                          },
-                                                          "children": []
-                                                        }
-                                                      ]
-                                                    },
-                                                    {
-                                                      "text": "Você recebe",
-                                                      "textKey": "page-t385"
-                                                    }
-                                                  ]
-                                                },
-                                                {
-                                                  "tag": "ul",
-                                                  "attrs": {
-                                                    "role": "list"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "tag": "li",
-                                                      "attrs": {},
-                                                      "children": [
-                                                        {
-                                                          "text": "Estrutura da página definida",
-                                                          "textKey": "page-t386"
-                                                        }
-                                                      ]
-                                                    }
-                                                  ]
-                                                }
-                                              ]
-                                            }
-                                          ]
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "tag": "li",
-                                  "attrs": {
-                                    "class": "step",
-                                    "data-scene": "design",
-                                    "data-days": "3",
-                                    "data-from": "4",
-                                    "data-to": "6"
-                                  },
-                                  "children": [
-                                    {
-                                      "tag": "span",
-                                      "attrs": {
-                                        "class": "step-n",
-                                        "aria-hidden": "true"
-                                      },
-                                      "children": [
-                                        {
-                                          "text": "02",
-                                          "textKey": "page-t387"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "tag": "div",
-                                      "attrs": {
-                                        "class": "step-body"
-                                      },
-                                      "children": [
-                                        {
-                                          "tag": "p",
-                                          "attrs": {
-                                            "class": "step-meta"
-                                          },
-                                          "children": [
-                                            {
-                                              "tag": "span",
-                                              "attrs": {},
-                                              "children": [
-                                                {
-                                                  "text": "até 3 dias úteis",
-                                                  "textKey": "page-t388"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "tag": "span",
-                                              "attrs": {
-                                                "class": "step-range"
-                                              },
-                                              "children": [
-                                                {
-                                                  "text": "Dias 4 a 6",
-                                                  "textKey": "page-t389"
-                                                }
-                                              ]
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "tag": "h3",
-                                          "attrs": {
-                                            "class": "step-t"
-                                          },
-                                          "children": [
-                                            {
-                                              "text": "Design",
-                                              "textKey": "page-t390"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "tag": "p",
-                                          "attrs": {
-                                            "class": "step-d"
-                                          },
-                                          "children": [
-                                            {
-                                              "text": "Criação da interface visual da página.",
-                                              "textKey": "page-t391"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "tag": "div",
-                                          "attrs": {
-                                            "class": "step-cols"
-                                          },
-                                          "children": [
-                                            {
-                                              "tag": "div",
-                                              "attrs": {},
-                                              "children": [
-                                                {
-                                                  "tag": "p",
-                                                  "attrs": {
-                                                    "class": "step-h"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "tag": "svg",
-                                                      "attrs": {
-                                                        "viewBox": "0 0 24 24",
-                                                        "fill": "none",
-                                                        "stroke": "currentColor",
-                                                        "stroke-width": "1.6",
-                                                        "stroke-linecap": "round",
-                                                        "stroke-linejoin": "round",
-                                                        "aria-hidden": "true"
-                                                      },
-                                                      "children": [
-                                                        {
-                                                          "tag": "circle",
-                                                          "attrs": {
-                                                            "cx": "12",
-                                                            "cy": "8",
-                                                            "r": "3.5"
-                                                          },
-                                                          "children": []
-                                                        },
-                                                        {
-                                                          "tag": "path",
-                                                          "attrs": {
-                                                            "d": "M5 20a7 7 0 0 1 14 0"
-                                                          },
-                                                          "children": []
-                                                        }
-                                                      ]
-                                                    },
-                                                    {
-                                                      "text": "Você participa",
-                                                      "textKey": "page-t392"
-                                                    }
-                                                  ]
-                                                },
-                                                {
-                                                  "tag": "ul",
-                                                  "attrs": {
-                                                    "role": "list"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "tag": "li",
-                                                      "attrs": {},
-                                                      "children": [
-                                                        {
-                                                          "text": "Acompanhar a prévia do layout",
-                                                          "textKey": "page-t393"
-                                                        }
-                                                      ]
-                                                    }
-                                                  ]
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "tag": "div",
-                                              "attrs": {},
-                                              "children": [
-                                                {
-                                                  "tag": "p",
-                                                  "attrs": {
-                                                    "class": "step-h"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "tag": "svg",
-                                                      "attrs": {
-                                                        "viewBox": "0 0 24 24",
-                                                        "fill": "none",
-                                                        "stroke": "currentColor",
-                                                        "stroke-width": "1.6",
-                                                        "stroke-linecap": "round",
-                                                        "stroke-linejoin": "round",
-                                                        "aria-hidden": "true"
-                                                      },
-                                                      "children": [
-                                                        {
-                                                          "tag": "path",
-                                                          "attrs": {
-                                                            "d": "M3 7.5 12 3l9 4.5v9L12 21l-9-4.5Z"
-                                                          },
-                                                          "children": []
-                                                        },
-                                                        {
-                                                          "tag": "path",
-                                                          "attrs": {
-                                                            "d": "m3 7.5 9 4.5 9-4.5M12 12v9"
-                                                          },
-                                                          "children": []
-                                                        }
-                                                      ]
-                                                    },
-                                                    {
-                                                      "text": "Você recebe",
-                                                      "textKey": "page-t394"
-                                                    }
-                                                  ]
-                                                },
-                                                {
-                                                  "tag": "ul",
-                                                  "attrs": {
-                                                    "role": "list"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "tag": "li",
-                                                      "attrs": {},
-                                                      "children": [
-                                                        {
-                                                          "text": "Layout da página, no computador e no celular",
-                                                          "textKey": "page-t395"
-                                                        }
-                                                      ]
-                                                    }
-                                                  ]
-                                                }
-                                              ]
-                                            }
-                                          ]
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "tag": "li",
-                                  "attrs": {
-                                    "class": "step",
-                                    "data-scene": "aprovacao",
-                                    "data-days": "2",
-                                    "data-from": "7",
-                                    "data-to": "8"
-                                  },
-                                  "children": [
-                                    {
-                                      "tag": "span",
-                                      "attrs": {
-                                        "class": "step-n",
-                                        "aria-hidden": "true"
-                                      },
-                                      "children": [
-                                        {
-                                          "text": "03",
-                                          "textKey": "page-t396"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "tag": "div",
-                                      "attrs": {
-                                        "class": "step-body"
-                                      },
-                                      "children": [
-                                        {
-                                          "tag": "p",
-                                          "attrs": {
-                                            "class": "step-meta"
-                                          },
-                                          "children": [
-                                            {
-                                              "tag": "span",
-                                              "attrs": {},
-                                              "children": [
-                                                {
-                                                  "text": "até 2 dias úteis",
-                                                  "textKey": "page-t397"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "tag": "span",
-                                              "attrs": {
-                                                "class": "step-range"
-                                              },
-                                              "children": [
-                                                {
-                                                  "text": "Dias 7 a 8",
-                                                  "textKey": "page-t398"
-                                                }
-                                              ]
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "tag": "h3",
-                                          "attrs": {
-                                            "class": "step-t"
-                                          },
-                                          "children": [
-                                            {
-                                              "text": "Aprovação",
-                                              "textKey": "page-t399"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "tag": "p",
-                                          "attrs": {
-                                            "class": "step-d"
-                                          },
-                                          "children": [
-                                            {
-                                              "text": "Ajustes finais e validação da estrutura.",
-                                              "textKey": "page-t400"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "tag": "div",
-                                          "attrs": {
-                                            "class": "step-cols"
-                                          },
-                                          "children": [
-                                            {
-                                              "tag": "div",
-                                              "attrs": {},
-                                              "children": [
-                                                {
-                                                  "tag": "p",
-                                                  "attrs": {
-                                                    "class": "step-h"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "tag": "svg",
-                                                      "attrs": {
-                                                        "viewBox": "0 0 24 24",
-                                                        "fill": "none",
-                                                        "stroke": "currentColor",
-                                                        "stroke-width": "1.6",
-                                                        "stroke-linecap": "round",
-                                                        "stroke-linejoin": "round",
-                                                        "aria-hidden": "true"
-                                                      },
-                                                      "children": [
-                                                        {
-                                                          "tag": "circle",
-                                                          "attrs": {
-                                                            "cx": "12",
-                                                            "cy": "8",
-                                                            "r": "3.5"
-                                                          },
-                                                          "children": []
-                                                        },
-                                                        {
-                                                          "tag": "path",
-                                                          "attrs": {
-                                                            "d": "M5 20a7 7 0 0 1 14 0"
-                                                          },
-                                                          "children": []
-                                                        }
-                                                      ]
-                                                    },
-                                                    {
-                                                      "text": "Você participa",
-                                                      "textKey": "page-t401"
-                                                    }
-                                                  ]
-                                                },
-                                                {
-                                                  "tag": "ul",
-                                                  "attrs": {
-                                                    "role": "list"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "tag": "li",
-                                                      "attrs": {},
-                                                      "children": [
-                                                        {
-                                                          "text": "Aprovar ou pedir ajustes",
-                                                          "textKey": "page-t402"
-                                                        }
-                                                      ]
-                                                    }
-                                                  ]
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "tag": "div",
-                                              "attrs": {},
-                                              "children": [
-                                                {
-                                                  "tag": "p",
-                                                  "attrs": {
-                                                    "class": "step-h"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "tag": "svg",
-                                                      "attrs": {
-                                                        "viewBox": "0 0 24 24",
-                                                        "fill": "none",
-                                                        "stroke": "currentColor",
-                                                        "stroke-width": "1.6",
-                                                        "stroke-linecap": "round",
-                                                        "stroke-linejoin": "round",
-                                                        "aria-hidden": "true"
-                                                      },
-                                                      "children": [
-                                                        {
-                                                          "tag": "path",
-                                                          "attrs": {
-                                                            "d": "M3 7.5 12 3l9 4.5v9L12 21l-9-4.5Z"
-                                                          },
-                                                          "children": []
-                                                        },
-                                                        {
-                                                          "tag": "path",
-                                                          "attrs": {
-                                                            "d": "m3 7.5 9 4.5 9-4.5M12 12v9"
-                                                          },
-                                                          "children": []
-                                                        }
-                                                      ]
-                                                    },
-                                                    {
-                                                      "text": "Você recebe",
-                                                      "textKey": "page-t403"
-                                                    }
-                                                  ]
-                                                },
-                                                {
-                                                  "tag": "ul",
-                                                  "attrs": {
-                                                    "role": "list"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "tag": "li",
-                                                      "attrs": {},
-                                                      "children": [
-                                                        {
-                                                          "text": "Página ajustada e aprovada",
-                                                          "textKey": "page-t404"
-                                                        }
-                                                      ]
-                                                    }
-                                                  ]
-                                                }
-                                              ]
-                                            }
-                                          ]
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "tag": "li",
-                                  "attrs": {
-                                    "class": "step",
-                                    "data-scene": "entrega",
-                                    "data-days": "3",
-                                    "data-from": "9",
-                                    "data-to": "11"
-                                  },
-                                  "children": [
-                                    {
-                                      "tag": "span",
-                                      "attrs": {
-                                        "class": "step-n",
-                                        "aria-hidden": "true"
-                                      },
-                                      "children": [
-                                        {
-                                          "text": "04",
-                                          "textKey": "page-t405"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "tag": "div",
-                                      "attrs": {
-                                        "class": "step-body"
-                                      },
-                                      "children": [
-                                        {
-                                          "tag": "p",
-                                          "attrs": {
-                                            "class": "step-meta"
-                                          },
-                                          "children": [
-                                            {
-                                              "tag": "span",
-                                              "attrs": {},
-                                              "children": [
-                                                {
-                                                  "text": "até 3 dias úteis",
-                                                  "textKey": "page-t406"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "tag": "span",
-                                              "attrs": {
-                                                "class": "step-range"
-                                              },
-                                              "children": [
-                                                {
-                                                  "text": "Dias 9 a 11",
-                                                  "textKey": "page-t407"
-                                                }
-                                              ]
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "tag": "h3",
-                                          "attrs": {
-                                            "class": "step-t"
-                                          },
-                                          "children": [
-                                            {
-                                              "text": "Entrega",
-                                              "textKey": "page-t408"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "tag": "p",
-                                          "attrs": {
-                                            "class": "step-d"
-                                          },
-                                          "children": [
-                                            {
-                                              "text": "Publicação e treinamento de uso.",
-                                              "textKey": "page-t409"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "tag": "div",
-                                          "attrs": {
-                                            "class": "step-cols"
-                                          },
-                                          "children": [
-                                            {
-                                              "tag": "div",
-                                              "attrs": {},
-                                              "children": [
-                                                {
-                                                  "tag": "p",
-                                                  "attrs": {
-                                                    "class": "step-h"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "tag": "svg",
-                                                      "attrs": {
-                                                        "viewBox": "0 0 24 24",
-                                                        "fill": "none",
-                                                        "stroke": "currentColor",
-                                                        "stroke-width": "1.6",
-                                                        "stroke-linecap": "round",
-                                                        "stroke-linejoin": "round",
-                                                        "aria-hidden": "true"
-                                                      },
-                                                      "children": [
-                                                        {
-                                                          "tag": "circle",
-                                                          "attrs": {
-                                                            "cx": "12",
-                                                            "cy": "8",
-                                                            "r": "3.5"
-                                                          },
-                                                          "children": []
-                                                        },
-                                                        {
-                                                          "tag": "path",
-                                                          "attrs": {
-                                                            "d": "M5 20a7 7 0 0 1 14 0"
-                                                          },
-                                                          "children": []
-                                                        }
-                                                      ]
-                                                    },
-                                                    {
-                                                      "text": "Você participa",
-                                                      "textKey": "page-t410"
-                                                    }
-                                                  ]
-                                                },
-                                                {
-                                                  "tag": "ul",
-                                                  "attrs": {
-                                                    "role": "list"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "tag": "li",
-                                                      "attrs": {},
-                                                      "children": [
-                                                        {
-                                                          "text": "Treinamento de uso",
-                                                          "textKey": "page-t411"
-                                                        }
-                                                      ]
-                                                    }
-                                                  ]
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "tag": "div",
-                                              "attrs": {},
-                                              "children": [
-                                                {
-                                                  "tag": "p",
-                                                  "attrs": {
-                                                    "class": "step-h"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "tag": "svg",
-                                                      "attrs": {
-                                                        "viewBox": "0 0 24 24",
-                                                        "fill": "none",
-                                                        "stroke": "currentColor",
-                                                        "stroke-width": "1.6",
-                                                        "stroke-linecap": "round",
-                                                        "stroke-linejoin": "round",
-                                                        "aria-hidden": "true"
-                                                      },
-                                                      "children": [
-                                                        {
-                                                          "tag": "path",
-                                                          "attrs": {
-                                                            "d": "M3 7.5 12 3l9 4.5v9L12 21l-9-4.5Z"
-                                                          },
-                                                          "children": []
-                                                        },
-                                                        {
-                                                          "tag": "path",
-                                                          "attrs": {
-                                                            "d": "m3 7.5 9 4.5 9-4.5M12 12v9"
-                                                          },
-                                                          "children": []
-                                                        }
-                                                      ]
-                                                    },
-                                                    {
-                                                      "text": "Você recebe",
-                                                      "textKey": "page-t412"
-                                                    }
-                                                  ]
-                                                },
-                                                {
-                                                  "tag": "ul",
-                                                  "attrs": {
-                                                    "role": "list"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "tag": "li",
-                                                      "attrs": {},
-                                                      "children": [
-                                                        {
-                                                          "text": "Página publicada, com Clarity e Tag Manager configurados",
-                                                          "textKey": "page-t413"
-                                                        }
-                                                      ]
-                                                    },
-                                                    {
-                                                      "tag": "li",
-                                                      "attrs": {},
-                                                      "children": [
-                                                        {
-                                                          "text": "Análise de velocidade no PageSpeed Insights",
-                                                          "textKey": "page-t414"
-                                                        }
-                                                      ]
-                                                    }
-                                                  ]
-                                                }
-                                              ]
-                                            }
-                                          ]
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "text": " "
                             }
                           ]
                         },
@@ -14381,9 +14381,9 @@
             "value": "Sua empresa, bem apresentada. Para quem pesquisa antes de contratar."
           },
           {
-            "key": "page-t46",
-            "label": "conteudo > solucoes > sol-gallery > sol-track > li.sol-card > article.sol-inner > sol-shop-t · E-commerce",
-            "value": "E-commerce"
+            "key": "page-t480",
+            "label": "conteudo > solucoes > sol-gallery > sol-track > li.sol-card > article.sol-inner > sol-shop-t · Loja online",
+            "value": "Loja online"
           },
           {
             "key": "page-t47",
@@ -14756,9 +14756,9 @@
             "value": "Simulação navegável · clique à vontade"
           },
           {
-            "key": "page-t121",
-            "label": "conteudo > solucoes > dlg-shop > div.sim-body > guide-shop > div.guide-in > p.g-eyebrow · E-commerce",
-            "value": "E-commerce"
+            "key": "page-t481",
+            "label": "conteudo > solucoes > dlg-shop > div.sim-body > guide-shop > div.guide-in > p.g-eyebrow · Loja online",
+            "value": "Loja online"
           },
           {
             "key": "page-t122",
@@ -15241,9 +15241,9 @@
             "value": "24 dias úteis"
           },
           {
-            "key": "page-t218",
-            "label": "conteudo > processo > div.wrap > div.section-head > proc-seg > pt-shop · E-commerce",
-            "value": "E-commerce"
+            "key": "page-t482",
+            "label": "conteudo > processo > div.wrap > div.section-head > proc-seg > pt-shop · Loja online",
+            "value": "Loja online"
           },
           {
             "key": "page-t219",
