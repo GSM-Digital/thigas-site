@@ -6,7 +6,8 @@ Cada site simulado carrega este arquivo + o seu CSS de marca. Medidas de fonte e
 --ok:#1E7A34;--ok-bg:#E6F4EA;--err:#B00020;--err-bg:#FDECEE;--warn:#B64400;
 --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
 --display:"Outfit Heading",-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif;
---r-sm:.5rem;--r:.75rem;--r-lg:1.125rem;--r-xl:1.75rem;--pill:61.25rem;
+/* Mesma escala do site: cantos regulares em --r-xl (1.75rem). --pill continua a cápsula cheia. */
+--r-xl:1.75rem;--r-sm:var(--r-xl);--r:var(--r-xl);--r-lg:var(--r-xl);--pill:61.25rem;
 --ease:cubic-bezier(.16,1,.3,1);--spring-soft:cubic-bezier(.25,1,.5,1);--spring-firm:cubic-bezier(.34,1.36,.5,1);--spring-bouncy:cubic-bezier(.34,1.56,.64,1);
 --shadow-1:0 1px 2px rgba(0,0,0,.05),0 2px 8px rgba(0,0,0,.04);--shadow-2:2px 4px 12px #00000014;--shadow-3:0 12px 32px #0000001f;--shadow-4:0 24px 64px #00000029;
 --wrap:72rem;--pad:clamp(1.25rem,5vw,3rem);--head:4rem;--brand:var(--blue);--brand-h:var(--blue-h);--brand-ink:#fff}
@@ -56,7 +57,7 @@ button{background:none;border:0;padding:0;cursor:pointer}
 .field{display:grid;gap:.375rem;min-width:0}
 .field>label,.label{font-size:.8125rem;font-weight:600;letter-spacing:-.01em}
 .req{color:var(--err)}
-.input,.select,.textarea{width:100%;min-height:3.25rem;padding:.75rem 1rem;border:1px solid var(--gray);border-radius:var(--r);background:#fff;font-size:1rem;transition:border-color .16s ease-out,box-shadow .16s ease-out}
+.input,.select,.textarea{width:100%;min-height:3.25rem;padding:.75rem 1rem;border:1px solid var(--gray);border-radius:var(--r-xl);background:#fff;font-size:1rem;transition:border-color .16s ease-out,box-shadow .16s ease-out}
 .textarea{min-height:8rem;resize:vertical;line-height:1.45}
 .select{appearance:none;-webkit-appearance:none;padding-right:2.75rem;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236E6E73' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 1rem center/1rem}
 .input:hover,.select:hover,.textarea:hover{border-color:var(--ink)}
@@ -66,12 +67,12 @@ button{background:none;border:0;padding:0;cursor:pointer}
 .field-msg{min-height:1.125rem;font-size:.75rem;line-height:1.5;color:var(--err)}
 .field-help{font-size:.75rem;color:var(--muted)}
 .check{display:flex;align-items:flex-start;gap:.75rem;min-height:2.75rem;padding-top:.625rem;font-size:.875rem;line-height:1.45;color:var(--ink-2);cursor:pointer}
-.check input{appearance:none;-webkit-appearance:none;flex:none;display:grid;place-items:center;width:1.25rem;height:1.25rem;margin:.0625rem 0 0;border:1.5px solid var(--gray);border-radius:.375rem;background:#fff;transition:background-color .16s,border-color .16s;cursor:pointer}
+.check input{appearance:none;-webkit-appearance:none;flex:none;display:grid;place-items:center;width:1.25rem;height:1.25rem;margin:.0625rem 0 0;border:1.5px solid var(--gray);border-radius:var(--r-xl);background:#fff;transition:background-color .16s,border-color .16s;cursor:pointer}
 .check input::after{content:"";width:.625rem;height:.375rem;border:solid #fff;border-width:0 0 2px 2px;rotate:-45deg;translate:0 -.0625rem;opacity:0;transition:opacity .16s}
 .check input:checked{background:var(--brand);border-color:var(--brand)}
 .check input:checked::after{opacity:1}
 .check input[aria-invalid=true]{border-color:var(--err)}
-.choice{position:relative;display:flex;align-items:center;gap:.875rem;min-height:3.5rem;padding:.875rem 1rem;border:1px solid var(--line);border-radius:var(--r);background:#fff;cursor:pointer;transition:border-color .16s,box-shadow .16s,background-color .16s}
+.choice{position:relative;display:flex;align-items:center;gap:.875rem;min-height:3.5rem;padding:.875rem 1rem;border:1px solid var(--line);border-radius:var(--r-xl);background:#fff;cursor:pointer;transition:border-color .16s,box-shadow .16s,background-color .16s}
 .choice:hover{border-color:var(--gray)}
 .choice input{appearance:none;-webkit-appearance:none;flex:none;width:1.25rem;height:1.25rem;margin:0;border:1.5px solid var(--gray);border-radius:50%;transition:border .16s;cursor:pointer}
 .choice input:checked{border:6px solid var(--brand)}
@@ -86,14 +87,14 @@ button{background:none;border:0;padding:0;cursor:pointer}
 .chip{display:inline-flex;align-items:center;gap:.375rem;min-height:2.25rem;padding:0 .9375rem;border:1px solid var(--line);border-radius:var(--pill);background:#fff;font-size:.875rem;color:var(--ink-2);white-space:nowrap;cursor:pointer;transition:background-color .16s,border-color .16s,color .16s}
 .chip:hover{border-color:var(--gray)}
 .chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
-.tag{display:inline-flex;align-items:center;gap:.25rem;padding:.1875rem .5rem;border-radius:.375rem;font-size:.75rem;font-weight:600;white-space:nowrap}
+.tag{display:inline-flex;align-items:center;gap:.25rem;padding:.1875rem .5rem;border-radius:var(--r-xl);font-size:.75rem;font-weight:600;white-space:nowrap}
 .tag-ok{background:var(--ok-bg);color:var(--ok)}
 .tag-warn{background:#FFF1E5;color:var(--warn)}
 .tag-info{background:#E6F4FE;color:#0068B0}
 .tag-neutral{background:var(--canvas);color:var(--ink-2)}
 
 /* cartões e superfícies */
-.card{border-radius:var(--r-lg);background:#fff;box-shadow:0 0 0 1px var(--line-2),var(--shadow-1)}
+.card{border-radius:var(--r-xl);background:#fff;box-shadow:0 0 0 1px var(--line-2),var(--shadow-1)}
 .surface{background:var(--canvas)}
 
 /* ilustração-padrão (imagem de wireframe refinada: degradê + objeto de vidro) */
@@ -109,12 +110,12 @@ button{background:none;border:0;padding:0;cursor:pointer}
 
 /* toast e utilidades de estado */
 .toasts{position:fixed;left:50%;bottom:1.25rem;z-index:200;display:grid;gap:.5rem;translate:-50% 0;width:min(26rem,100% - 2rem);pointer-events:none}
-.toast{display:flex;align-items:center;gap:.625rem;padding:.75rem 1rem;border-radius:var(--r-lg);background:rgba(29,29,31,.94);color:#fff;font-size:.875rem;line-height:1.4;box-shadow:var(--shadow-3);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);animation:toast-in .5s var(--spring-firm) both}
+.toast{display:flex;align-items:center;gap:.625rem;padding:.75rem 1rem;border-radius:var(--r-xl);background:rgba(29,29,31,.94);color:#fff;font-size:.875rem;line-height:1.4;box-shadow:var(--shadow-3);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);animation:toast-in .5s var(--spring-firm) both}
 .toast svg{flex:none;width:1.125rem;height:1.125rem;color:#30D158}
 .toast.out{animation:toast-out .25s ease forwards}
 .page{animation:page-in .45s var(--ease) both}
 .page[hidden]{display:none}
-.skel{border-radius:1rem;background:linear-gradient(90deg,var(--line-2),#F2F2F5,var(--line-2));background-size:200% 100%;animation:skel 1.2s linear infinite}
+.skel{border-radius:var(--r-xl);background:linear-gradient(90deg,var(--line-2),#F2F2F5,var(--line-2));background-size:200% 100%;animation:skel 1.2s linear infinite}
 .sim-note{display:flex;align-items:center;gap:.5rem;font-size:.75rem;color:var(--muted)}
 .sim-note svg{width:.875rem;height:.875rem}
 @keyframes page-in{from{opacity:0;transform:translateY(.5rem)}}

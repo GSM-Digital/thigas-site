@@ -4,7 +4,7 @@
 .hd.is-scrolled{border-color:rgba(0,0,0,.08)}
 .hd-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:var(--head)}
 .logo{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--display);font-size:1.125rem;font-weight:600;letter-spacing:-.02em}
-.logo i{width:1.25rem;height:1.25rem;border-radius:.375rem;background:conic-gradient(from 200deg,#0292F2,#7659D5,#0292F2)}
+.logo i{width:1.25rem;height:1.25rem;border-radius:var(--r-xl);background:conic-gradient(from 200deg,#0292F2,#7659D5,#0292F2)}
 .hero{position:relative;overflow:hidden;background:radial-gradient(ellipse 60% 70% at 15% 20%,#E3F1FF,transparent 70%),radial-gradient(ellipse 50% 60% at 85% 80%,#EFE7FF,transparent 70%),#FBFBFD}
 .hero-in{display:grid;gap:2.5rem;padding-block:clamp(2.5rem,7vw,5.5rem)}
 .pill{display:inline-flex;align-items:center;gap:.5rem;padding:.375rem .875rem;border-radius:var(--pill);background:#fff;box-shadow:0 0 0 1px var(--line-2),var(--shadow-1);font-size:.8125rem;font-weight:600}
@@ -37,19 +37,19 @@
 .sec-hd{max-width:40rem;margin-bottom:2.5rem}
 .sec-hd .display{margin-top:.5rem;font-size:clamp(1.875rem,4vw,2.875rem)}
 .feats{display:grid;gap:1rem}
-.feats li{padding:1.5rem;border-radius:var(--r-lg);background:#fff;box-shadow:0 0 0 1px var(--line-2),var(--shadow-1);transition:transform .3s cubic-bezier(0,0,.5,1),box-shadow .3s}
+.feats li{padding:1.5rem;border-radius:var(--r-xl);background:#fff;box-shadow:0 0 0 1px var(--line-2),var(--shadow-1);transition:transform .3s cubic-bezier(0,0,.5,1),box-shadow .3s}
 .feats li:hover{transform:translateY(-.25rem);box-shadow:0 0 0 1px var(--line-2),var(--shadow-3)}
-.ic{display:grid;place-items:center;width:2.75rem;height:2.75rem;border-radius:.875rem;background:linear-gradient(135deg,#E3F1FF,#EFE7FF);color:#0875DC}
+.ic{display:grid;place-items:center;width:2.75rem;height:2.75rem;border-radius:var(--r-xl);background:linear-gradient(135deg,#E3F1FF,#EFE7FF);color:#0875DC}
 .ic svg{width:1.375rem;height:1.375rem}
 .feats h3{margin-top:1.125rem;font-size:1.0625rem;font-weight:600;letter-spacing:-.02em}
 .feats p{margin-top:.375rem;font-size:.9375rem;color:var(--muted)}
 .steps{display:grid;gap:1rem;counter-reset:s}
-.steps li{position:relative;padding:1.75rem;border-radius:var(--r-lg);background:#fff;box-shadow:0 0 0 1px var(--line-2)}
+.steps li{position:relative;padding:1.75rem;border-radius:var(--r-xl);background:#fff;box-shadow:0 0 0 1px var(--line-2)}
 .steps b{font-family:var(--display);font-size:2.5rem;font-weight:600;letter-spacing:-.04em;background:linear-gradient(135deg,#0292F2,#7659D5);-webkit-background-clip:text;background-clip:text;color:transparent}
 .steps h3{margin-top:.5rem;font-size:1.1875rem;font-weight:600}
 .steps p{margin-top:.375rem;color:var(--muted);font-size:.9375rem}
 .kpis{display:grid;gap:1rem}
-.kpis li{display:grid;gap:1rem;padding:1.5rem;border-radius:var(--r-lg);background:var(--canvas)}
+.kpis li{display:grid;gap:1rem;padding:1.5rem;border-radius:var(--r-xl);background:var(--canvas)}
 .kpis span{font-weight:600}
 .kpis svg{width:100%;height:3rem}
 .kpis path{fill:none;stroke:var(--blue);stroke-width:2.5;stroke-linejoin:round;vector-effect:non-scaling-stroke}
@@ -76,7 +76,7 @@
 .ok-ic{display:grid;place-items:center;width:4rem;height:4rem;border-radius:50%;background:var(--ok-bg);color:var(--ok);animation:pop .6s var(--spring-bouncy) both}
 .ok-ic svg{width:2rem;height:2rem}
 .next{display:grid;gap:.75rem;width:100%;margin:1.5rem 0 .5rem;text-align:left}
-.next li{display:flex;align-items:center;gap:1rem;padding:1rem 1.25rem;border-radius:var(--r-lg);background:#fff;box-shadow:0 0 0 1px var(--line-2);animation:page-in .5s var(--ease) both}
+.next li{display:flex;align-items:center;gap:1rem;padding:1rem 1.25rem;border-radius:var(--r-xl);background:#fff;box-shadow:0 0 0 1px var(--line-2);animation:page-in .5s var(--ease) both}
 .next li:nth-child(2){animation-delay:.1s}.next li:nth-child(3){animation-delay:.2s}
 .next b{display:grid;place-items:center;flex:none;width:2rem;height:2rem;border-radius:50%;background:var(--canvas);font-size:.875rem;color:var(--muted)}
 .next .done b{background:var(--ok);color:#fff}
