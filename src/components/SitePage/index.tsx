@@ -12,7 +12,7 @@ import { BlogListing, PostCards } from '../Blog'
 import { Featured } from '../Blog/Article'
 
 /** Cada página carrega o CSS dela; o `styles.css` base vem do layout. */
-const STYLES: Record<string, string> = { blog: '/css/editorial.css', privacidade: '/css/legal.css', termos: '/css/legal.css', cookies: '/css/legal.css' }
+const STYLES: Record<string, string> = { privacidade: '/css/legal.css', termos: '/css/legal.css', cookies: '/css/legal.css' }
 /**
  * O revelar do herói só espera o navegador pintar o primeiro quadro (dois quadros, como o main.js). Sem isso o título ficava
  * invisível até o JavaScript do site carregar, depois da hidratação, e o LCP no celular passava de 3 s. O main.js continua

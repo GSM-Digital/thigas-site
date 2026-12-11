@@ -73,6 +73,17 @@ export function Template({ nodes, content, slots = {}, emptySlots = [], offHome,
     && subtree(node, (n) => emptySlots.includes(n.slot || n.managed || ''))
   const visible = (list?: TemplateNode[]) => list?.filter((node) => !hide(node))
 
+  /** Trechos puramente estáticos podem viajar como uma string HTML escapada, em vez de nós RSC por palavra. */
+  function canSerialize(node: TemplateNode): boolean {
+    if (node.slot || node.managed || node.tag === 'template' || node.tag === 'textarea' || node.tag === 'option') return false
+    if (node.tag === 'h1' && node.attrs?.id === 'hero-title') return false
+    if (node.tag === 'button' && offHome && node.attrs?.commandfor) return false
+    if (node.tag === 'a' && logo && classOf(node).includes('brand')) return false
+    if (node.tag === 'a' && current && classOf(node).includes('pill') && hrefOf(node) === current) return false
+    if (node.tag === 'section' && emptySlots.length && subtree(node, (child) => emptySlots.includes(child.slot || child.managed || ''))) return false
+    return (node.children || []).every(canSerialize)
+  }
+
   /** Atributos do HTML original, já no formato do React. */
   function attributes(node: TemplateNode, tag: string) {
     const attrs: Record<string, unknown> = {}
@@ -151,6 +162,7 @@ export function Template({ nodes, content, slots = {}, emptySlots = [], offHome,
 
     if (tag === 'template') return createElement('template', { ...attrs, dangerouslySetInnerHTML: { __html: serialize(node.children) } })
     if (voids.has(tag)) return createElement(tag, attrs)
+    if (canSerialize(node)) return createElement(tag, { ...attrs, dangerouslySetInnerHTML: { __html: serialize(node.children) } })
 
     let children: ReactNode
     if (tag === 'textarea') {

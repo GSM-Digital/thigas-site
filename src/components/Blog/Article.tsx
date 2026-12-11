@@ -49,7 +49,7 @@ export function ArticleContent({ post }: { post: Post }) {
         <p className="ed-eyebrow">{categoryName(post)} · <time dateTime={post.publishedAt}>{published}</time>{revised && <> · Atualizado em <time dateTime={post.dateModified || undefined}>{revised}</time></>}</p>
         <h1>{post.title}</h1>
         {excerpt && <p className="ed-intro">{excerpt}</p>}
-        <div className="ed-byline"><img src="/img/sobre/thiago-barreto-avatar.webp" alt="" width={44} height={44} /><p><b>{post.authorName}</b><span>Desenvolvimento web</span></p></div>
+        <div className="ed-byline"><img src="/img/sobre/thiago-barreto-avatar.webp" srcSet="/img/sobre/thiago-barreto-avatar-48.webp 48w, /img/sobre/thiago-barreto-avatar-96.webp 96w, /img/sobre/thiago-barreto-avatar-144.webp 144w" sizes="44px" alt="" width={44} height={44} /><p><b>{post.authorName}</b><span>Desenvolvimento web</span></p></div>
       </div></header>
       <div className="wrap">
         {image && (
@@ -109,7 +109,7 @@ function Faq({ items }: { items: { question: string; answer: string }[] }) {
 function Author() {
   return (
     <aside className="ed-author">
-      <img src="/img/sobre/thiago-barreto-avatar.webp" alt="" width={72} height={72} />
+      <img src="/img/sobre/thiago-barreto-avatar.webp" srcSet="/img/sobre/thiago-barreto-avatar-48.webp 48w, /img/sobre/thiago-barreto-avatar-96.webp 96w, /img/sobre/thiago-barreto-avatar-144.webp 144w" sizes="72px" alt="" width={72} height={72} />
       <div>
         <p className="ed-eyebrow">Autor</p>
         <h2><a href="/#sobre">Thiago Barreto</a></h2>

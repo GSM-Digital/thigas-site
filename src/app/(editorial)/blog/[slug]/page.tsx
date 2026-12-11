@@ -8,7 +8,6 @@ import { chrome, getCMS, getPageContent, getPost, getPosts, getSettings, getSite
 import { coverURL, plainText, toCard } from '@/lib/blog'
 import { faqItems, faqPage } from '@/lib/faq'
 import { pickRelated, revisedAt } from '@/lib/revised'
-import { asset } from '@/lib/assets'
 import { siteOrigin, jsonLd, structuredData, whatsappDigits } from '@/lib/seo'
 import { openGraph, twitterCard } from '@/lib/share'
 import { DEFAULT_SITE_NAME, pageTitle } from '@/lib/site-title'
@@ -71,7 +70,6 @@ export default async function BlogPost(args: Args) {
   const faq = faqPage(faqItems(post.faq), `${origin}${url}#faq`)
   if (faq) graph['@graph'].push(faq)
   return <>
-    <link rel="stylesheet" href={asset('/css/editorial.css')} precedence="default" />
     <Template nodes={chrome.header} content={site} offHome current="/blog" anchors={{ '#blog': '/blog' }} logo={logo} />
     {preview && post._status !== 'published' && <div className="blog-preview-bar">Prévia do rascunho: este post ainda não está publicado.</div>}
     <Template nodes={template.body} content={page} slots={{ article: <ArticleContent post={post} />, related: related.length ? <Related posts={related} /> : null }} emptySlots={related.length ? [] : ['related']} />
