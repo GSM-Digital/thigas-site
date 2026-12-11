@@ -335,8 +335,18 @@ f.addEventListener('change',function(e){draw();if(e.target.name==='tipo'&&tipo.g
 [nome,tel,msg].forEach(function(el){el.addEventListener('blur',function(){if(el.value.trim()){if(el===tel)tel.value=phone();check(el);draw()}})});
 f.addEventListener('submit',function(e){e.preventDefault();var badType=checkType(),badName=check(nome),badTel=check(tel),badOrigin=check(origem),badMsg=check(msg);
 if(badType||badName||badTel||badOrigin||badMsg){(badType?$('input[name=tipo]',f):badName?nome:badTel?tel:badOrigin?origem:msg).focus();st.textContent='Revise os campos destacados.';return}
-tel.value=phone();draw();var url=WA+encodeURIComponent(text(parts()));window.open(url,'_blank','noopener');
+tel.value=phone();draw();var url=WA+encodeURIComponent(text(parts()));window.open(url,'_blank','noopener');lead('completo');
 st.innerHTML='Abrindo o WhatsApp… Se não abriu, <a href="'+esc(url)+'" target="_blank" rel="noopener">toque aqui</a>.';setTimeout(function(){st.innerHTML=stTxt},12000)});
+/* lead parcial: grava na planilha o que já foi digitado (basta o nome), sempre na mesma linha pelo id da sessão; no envio vira "completo" e não volta a parcial */
+var LEAD='/api/leads-parciais',leadTimer,leadLast='';function leadId(){var k='ct-lead-id',v;try{v=sessionStorage.getItem(k)}catch(_){}if(!v){v=window.crypto&&crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,12);try{sessionStorage.setItem(k,v)}catch(_){}}return v}
+function leadData(status){var r=$('input[name=tipo]:checked',f),chip=r&&r.closest('label'),o=origem.options[origem.selectedIndex];return{id:leadId(),status:status,nome:nome.value.trim(),telefone:tel.value.trim()?phone():'',tipo:chip?chip.textContent.replace(/\s+/g,' ').trim():'',origem:ORIGEM[origem.value]&&o?o.textContent.trim():'',resumo:msg.value.trim()}}
+function lead(status){clearTimeout(leadTimer);var p=leadData(status);if(p.nome.length<2)return;var body=JSON.stringify(p);if(status==='parcial'&&body===leadLast)return;leadLast=body;
+var sent=false;if(status==='completo'&&navigator.sendBeacon){try{sent=navigator.sendBeacon(LEAD,new Blob([body],{type:'application/json'}))}catch(_){}}
+if(!sent&&window.fetch)fetch(LEAD,{method:'POST',headers:{'Content-Type':'application/json'},body:body,keepalive:true,credentials:'same-origin'}).catch(function(){});
+}
+function leadSoon(){clearTimeout(leadTimer);leadTimer=setTimeout(function(){lead('parcial')},1200)}
+f.addEventListener('input',leadSoon);f.addEventListener('change',leadSoon);f.addEventListener('focusout',function(){lead('parcial')});
+d.addEventListener('visibilitychange',function(){if(d.hidden&&leadTimer)lead('parcial')});
 window.__ctText=function(){return text(parts())};draw()})();
 /* scrollspy: marca a pílula da seção visível com aria-current (ativa quando as seções existirem) */
 var links=$$('.nav-links a[href^="#"]'),targets=links.map(function(a){return d.getElementById(a.getAttribute('href').slice(1))});
