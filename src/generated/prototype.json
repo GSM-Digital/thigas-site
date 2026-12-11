@@ -7504,8 +7504,8 @@
                                           },
                                           "children": [
                                             {
-                                              "text": "Etapa 1 de 5",
-                                              "textKey": "page-t222"
+                                              "text": "Etapa 1 de 4",
+                                              "textKey": "page-t483"
                                             }
                                           ]
                                         },
@@ -7537,8 +7537,8 @@
                                           },
                                           "children": [
                                             {
-                                              "text": "Dias 1 a 5",
-                                              "textKey": "page-t224"
+                                              "text": "Dias 1 a 3",
+                                              "textKey": "page-t484"
                                             }
                                           ]
                                         }
@@ -15261,9 +15261,9 @@
             "value": "11 dias úteis"
           },
           {
-            "key": "page-t222",
-            "label": "conteudo > processo > div.wrap > div.proc > div.proc-stage > div.stage-card > div.stage-top > div > stage-k · Etapa 1 de 5",
-            "value": "Etapa 1 de 5"
+            "key": "page-t483",
+            "label": "conteudo > processo > div.wrap > div.proc > div.proc-stage > div.stage-card > div.stage-top > div > stage-k · Etapa 1 de 4",
+            "value": "Etapa 1 de 4"
           },
           {
             "key": "page-t223",
@@ -15271,9 +15271,9 @@
             "value": "Briefing"
           },
           {
-            "key": "page-t224",
-            "label": "conteudo > processo > div.wrap > div.proc > div.proc-stage > div.stage-card > div.stage-top > p.stage-days > stage-range · Dias 1 a 5",
-            "value": "Dias 1 a 5"
+            "key": "page-t484",
+            "label": "conteudo > processo > div.wrap > div.proc > div.proc-stage > div.stage-card > div.stage-top > p.stage-days > stage-range · Dias 1 a 3",
+            "value": "Dias 1 a 3"
           },
           {
             "key": "page-t225",
