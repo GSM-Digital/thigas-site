@@ -170,10 +170,24 @@ const site = {
 fs.mkdirSync(path.dirname(output), { recursive: true })
 fs.writeFileSync(output, JSON.stringify({ pages: result, site, demo }, null, 2) + '\n')
 
-// CSS, JS, fontes, imagens e simulações originais, byte a byte. `overrides/` guarda as poucas diferenças de propósito (veja README).
+// CSS, JS, fontes, imagens e simulações originais. `overrides/` guarda as diferenças de propósito (veja README).
 const keep = (src) => path.basename(src) !== '.DS_Store'
 for (const dir of ASSET_DIRS) fs.cpSync(path.join(source, dir), path.join(root, 'public', dir), { recursive: true, force: true, filter: keep })
 fs.cpSync(path.join(root, 'overrides'), path.join(root, 'public'), { recursive: true, force: true, filter: keep })
+
+// As demos are copied byte-for-byte from the external prototype, attach the
+// shared accordion enhancement after each import so the behavior survives rebuilds.
+for (const file of ['landing.html', 'institucional.html', 'loja.html', 'portal.html']) {
+  const target = path.join(root, 'public/sims', file)
+  let html = fs.readFileSync(target, 'utf8')
+  if (!html.includes('assets/faq-accordion.css')) {
+    html = html.replace('</head>', '  <link rel="stylesheet" href="assets/faq-accordion.css">\n</head>')
+  }
+  if (!html.includes('assets/faq-accordion.js')) {
+    html = html.replace('</body>', '  <script src="assets/faq-accordion.js"></script>\n</body>')
+  }
+  fs.writeFileSync(target, html)
+}
 
 const total = result.reduce((sum, page) => sum + page.content.copy.length, 0)
 console.log(`Importadas ${result.length} páginas (${total} textos) e ${site.content.copy.length} textos do cabeçalho e rodapé. CSS, JS e imagens originais preservados.`)
