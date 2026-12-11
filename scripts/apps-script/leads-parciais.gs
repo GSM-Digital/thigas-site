@@ -24,7 +24,7 @@ function safe(value) {
 }
 
 function sheet() {
-  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var ss = SpreadsheetApp.getActiveSpreadsheet() || SpreadsheetApp.openById('16jysii_DBfS6M0tmAVNXRIhvxLk0m-kxef6mRyQLG0M');
   var sh = ss.getSheetByName(SHEET);
   if (!sh) {
     sh = ss.insertSheet(SHEET);
