@@ -13,7 +13,7 @@
 .ed-hero .ed-demo{margin-top:2rem}
 .ed-feature{display:grid;overflow:hidden;border-radius:var(--radius-xl);background:var(--card);box-shadow:var(--card-shadow)}
 .ed-feature-copy{display:flex;flex-direction:column;align-items:flex-start;gap:1rem;min-width:0;padding:clamp(1.5rem,4vw,3.5rem)}
-.ed-feature-copy h2{max-width:14ch;font-family:var(--font-display);font-size:clamp(2rem,4.3vw,3.75rem);line-height:1.08;letter-spacing:-.035em;text-wrap:balance}
+.ed-feature-copy h2{max-width:14ch;font-family:var(--font-display);font-size:clamp(1.625rem,3.2vw,2.75rem);line-height:1.14;letter-spacing:-.03em;text-wrap:balance}
 .ed-feature-copy>p:not(.ed-eyebrow){max-width:38ch;color:var(--muted);font-size:clamp(1rem,1.5vw,1.1875rem)}
 .ed-feature-copy .text-link{margin-top:auto}
 .ed-feature-art{position:relative;display:block;aspect-ratio:16/9;min-height:0;background:var(--tile)}
