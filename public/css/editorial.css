@@ -49,7 +49,7 @@
 .ed-toc a{color:var(--muted);font-size:var(--fs-body-sm);transition:color var(--dur-fast) ease}.ed-toc a:hover,.ed-toc a[aria-current=location]{color:var(--link)}
 .ed-prose{max-width:70ch;min-width:0;color:var(--ink);font-size:clamp(1.0625rem,1.4vw,1.1875rem);line-height:1.7}
 .ed-prose>p:first-child{font-size:1.2em;line-height:1.55}
-.ed-prose h2{margin:3.25rem 0 1.25rem;font-family:var(--font-display);font-size:clamp(1.875rem,3vw,2.75rem);line-height:1.13;letter-spacing:-.035em;text-wrap:balance;scroll-margin-top:calc(var(--header-h) + 2rem)}
+.ed-prose h2{margin:3.25rem 0 1.25rem;font-family:var(--font-display);font-size:clamp(1.875rem,3vw,2.75rem);line-height:1.13;letter-spacing:-.035em;text-wrap:balance}
 .ed-prose h3{margin:2.25rem 0 .75rem;font-family:var(--font-display);font-size:1.5rem;line-height:1.2}
 .ed-prose p+p,.ed-prose p+ul,.ed-prose ul+p{margin-top:1.25rem}
 .ed-prose ul{display:grid;gap:.7rem;padding-left:1.4rem}

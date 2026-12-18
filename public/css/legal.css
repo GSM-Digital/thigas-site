@@ -17,7 +17,7 @@
 .legal-toc a{display:inline-block;padding:.35rem 0}
 .legal-toc a:hover,.legal-prose a:hover{text-decoration:underline}
 .legal-prose{max-width:46rem}
-.legal-prose section{scroll-margin-top:6rem;padding:var(--space-6) 0;border-top:1px solid var(--line)}
+.legal-prose section{padding:var(--space-6) 0;border-top:1px solid var(--line)}
 .legal-prose section:first-child{border-top:0;padding-top:0}
 .legal-prose h2{margin-bottom:var(--space-4);font-family:var(--font-display);font-size:clamp(1.45rem,3vw,1.85rem);line-height:1.2;letter-spacing:-.025em}
 .legal-prose h3{margin:var(--space-5) 0 var(--space-2);font-size:var(--fs-body);line-height:1.3}

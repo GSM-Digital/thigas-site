@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import { asset } from '@/lib/assets'
 import { getNonce } from '@/lib/nonce'
 import { Analytics, AnalyticsNoscript } from '../Analytics'
+import { AnchorScroll } from '../AnchorScroll'
 import './enhance.css'
 
 /** Antes da pintura: abre no claro e só usa o escuro se a pessoa escolheu no botão (evita o flash de tema). */
@@ -19,6 +20,7 @@ export async function Document({ children, bodyClass }: { children: ReactNode; b
     <body className={bodyClass || undefined}>
       <AnalyticsNoscript />
       {children}
+      <AnchorScroll />
       <Analytics nonce={nonce} />
     </body>
   </html>

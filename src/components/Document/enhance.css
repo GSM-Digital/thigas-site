@@ -11,6 +11,10 @@
 
 /* Deixa o navegador adiar layout e pintura das seções que ainda estão longe da tela. */
 main > section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}
+/* Uma âncora precisa das alturas reais das seções anteriores. Isto elimina as
+   estimativas do content-visibility; AnchorScroll corrige mudanças posteriores
+   causadas pelos scripts e imagens. Sem alvo, a otimização continua ativa. */
+:root:has(:target) main > section:not(.hero){content-visibility:visible}
 
 /* 2 · Telas largas, TVs e monitores 2K/4K: o layout todo é em rem, então crescer a fonte-base amplia o site inteiro na
    mesma proporção (container, títulos, cartões, janelas) em vez de deixar 70 rem pequenos no meio de uma tela enorme. */
