@@ -17,14 +17,14 @@ type Seo = { keyphrase: string; title: string; description: string }
 
 export const PAGE_SEO: Record<string, Seo> = {
   index: {
-    keyphrase: 'criação de sites',
-    title: 'Criação de sites e landing pages B2B',
-    description: 'Criação de sites institucionais, e-commerce e landing pages para empresas B2B, com SEO, AEO e GEO e preparados para tráfego pago.',
+    keyphrase: 'IA e negócios',
+    title: 'IA e Negócios',
+    description: 'IA para cortar custos e gerar caixa. Diagnóstico e projetos de agentes de WhatsApp, agentes internos e sistemas de gestão.',
   },
   blog: {
-    keyphrase: 'ideias para sites',
-    title: 'Ideias para sites e estratégia digital',
-    description: 'Ideias para sites que vendem: artigos sobre SEO, AEO, GEO, criação de sites, landing pages e tráfego pago para empresas crescerem na internet.',
+    keyphrase: 'inteligência artificial',
+    title: 'IA e negócios para empresas',
+    description: 'Conteúdo sobre operação, custos, caixa e inteligência artificial para quem dirige uma empresa. Ideias práticas de IA e negócios.',
   },
   privacidade: {
     keyphrase: 'política de privacidade',

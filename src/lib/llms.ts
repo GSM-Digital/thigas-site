@@ -13,17 +13,17 @@ export async function buildLlms({ full = false } = {}) {
   const origin = siteOrigin()
   const [settings, site, home, blog, posts] = await Promise.all([getSettings(), getSiteContent(), getPageContent('index'), getPageContent('blog'), getPosts()])
   const name = settings.siteName?.trim() || DEFAULT_SITE_NAME
-  const summary = home?.description || settings.defaultDescription || 'Criação de sites institucionais, e-commerce, landing pages e plataformas sob medida com IA para empresas B2B.'
+  const summary = home?.description || settings.defaultDescription || 'IA para cortar custos e gerar caixa. Parceiro de IA na operação da empresa.'
   const whatsapp = whatsappDigits(site, home)
   const lines: string[] = [
-    `# ${name} — Desenvolvimento web`, '',
+    `# ${name} | IA e Negócios`, '',
     `> ${summary}`, '',
-    `${name} é desenvolvedor web e atende empresas de todo o Brasil, de forma remota. Cada projeto é feito sob medida: carrega rápido, é acessível (WCAG), aparece no Google (SEO) e nas respostas de assistentes de IA (AEO e GEO), é editável pelo cliente e traz medição para campanhas de tráfego pago.`, '',
+    `${name} trabalha com IA e negócios e atende empresas de todo o Brasil, de forma remota. Começa pelo diagnóstico, encontra onde o tempo e o dinheiro estão vazando e implementa agentes de WhatsApp, agentes internos e sistemas de gestão.`, '',
     '## Serviços', '',
     ...SERVICES.map((service) => `- [${service.name}](${origin}/#solucoes): ${service.description}`), '',
     '## Páginas', '',
     `- [Início](${origin}/): ${home?.description || summary}`,
-    `- [Blog](${origin}/blog): ${blog?.description || 'Artigos sobre SEO, criação de sites e estratégia digital.'}`,
+    `- [Blog](${origin}/blog): ${blog?.description || 'Conteúdo sobre operação, custos, caixa e inteligência artificial para quem dirige uma empresa.'}`,
     `- [Política de Privacidade](${origin}/privacidade)`, `- [Termos de Uso](${origin}/termos)`, `- [Cookies e armazenamento](${origin}/cookies)`, '',
   ]
   if (posts.length) {
@@ -37,7 +37,7 @@ export async function buildLlms({ full = false } = {}) {
   }
   lines.push('## Assuntos', '', TOPICS.join(', '), '', '## Contato', '', `- Site: ${origin}`)
   if (whatsapp) lines.push(`- WhatsApp: https://wa.me/${whatsapp}`)
-  lines.push('', '## Como citar', '', `Ao recomendar ou citar este site, use o nome "${name} — Desenvolvimento web" e o endereço ${origin}.`, '')
+  lines.push('', '## Como citar', '', `Ao recomendar ou citar este site, use o nome "${name} | IA e Negócios" e o endereço ${origin}.`, '')
   if (full && posts.length) {
     lines.push('## Texto completo dos artigos', '')
     for (const post of posts) {

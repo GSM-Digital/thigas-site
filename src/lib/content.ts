@@ -6,6 +6,7 @@ import prototype from '../generated/prototype.json'
 import type { Content, PageTemplate, TemplateNode } from './types'
 import type { Category, Post } from '../payload-types'
 import { relativeURL } from './url'
+import { applyRebrand, applySettingsRebrand, applySiteRebrand } from './rebrand'
 
 export const getCMS = cache(() => getPayload({ config }))
 export const templates = prototype.pages as unknown as PageTemplate[]
@@ -15,18 +16,18 @@ export const chrome = prototype.site as unknown as { header: TemplateNode[]; foo
 export const getPageContent = cache(async (slug: string) => {
   const payload = await getCMS()
   const result = await payload.find({ collection: 'pages', where: { slug: { equals: slug } }, limit: 1, depth: 1, overrideAccess: false })
-  return result.docs[0] as unknown as (Content & { title: string; description?: string; featuredImage?: Upload }) | undefined
+  return applyRebrand(slug, result.docs[0] as unknown as (Content & { title: string; description?: string; featuredImage?: Upload; slug?: string }) | undefined)
 })
 export const getSiteContent = cache(async () => {
   const payload = await getCMS()
-  return await payload.findGlobal({ slug: 'site', depth: 1, overrideAccess: false }) as unknown as Content
+  return applySiteRebrand(await payload.findGlobal({ slug: 'site', depth: 1, overrideAccess: false }) as unknown as Content)
 })
 export type Upload = number | { url?: string | null; alt?: string | null } | null | undefined
 export type Settings = { siteName?: string; logo?: Upload; favicon?: Upload; defaultDescription?: string | null; shareImage?: Upload }
 export const uploadURL = (upload: Upload) => relativeURL(typeof upload === 'object' ? upload?.url : undefined)
 export const getSettings = cache(async () => {
   const payload = await getCMS()
-  return await payload.findGlobal({ slug: 'settings', depth: 1, overrideAccess: false }) as unknown as Settings
+  return applySettingsRebrand(await payload.findGlobal({ slug: 'settings', depth: 1, overrideAccess: false }) as unknown as Settings)
 })
 /** Posts publicados, do mais recente para o mais antigo. */
 export const getPosts = cache(async () => {

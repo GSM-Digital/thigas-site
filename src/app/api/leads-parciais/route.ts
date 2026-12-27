@@ -15,7 +15,7 @@
 
 export const dynamic = 'force-dynamic'
 
-const LIMITS = { nome: 120, telefone: 40, tipo: 60, origem: 60, resumo: 2000 } as const
+const LIMITS = { nome: 120, telefone: 40, empresa: 120, tipo: 60, origem: 60, resumo: 2000 } as const
 type Field = keyof typeof LIMITS
 const STATUS = new Set(['parcial', 'completo'])
 const ID = /^[A-Za-z0-9-]{8,64}$/

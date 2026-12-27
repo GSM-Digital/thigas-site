@@ -9,6 +9,7 @@ const root = path.resolve(import.meta.dirname, '..')
 const data = JSON.parse(fs.readFileSync(path.join(root, 'src/generated/prototype.json')))
 const sections = JSON.parse(fs.readFileSync(path.join(root, 'src/generated/sections.json')))
 const source = prototypeSource
+const needsSource = { skip: !source && 'pasta do protótipo ausente neste ambiente' }
 const ASSET_DIRS = ['css', 'js', 'fonts', 'img', 'sims']
 const hash = (file) => createHash('sha256').update(fs.readFileSync(file)).digest('hex')
 const walk = (folder, prefix = '') => fs.readdirSync(folder, { withFileTypes: true }).flatMap((entry) =>
@@ -19,12 +20,12 @@ const everyNode = (fn) => {
   visit(data.site.header, fn); visit(data.site.footer, fn)
 }
 
-test('should preserve all prototype pages', () => {
+test('should preserve all prototype pages', needsSource, () => {
   const slugs = fs.readdirSync(source).filter((x) => x.endsWith('.html')).map((x) => x.replace('.html', '')).map((x) => x === 'artigo' ? 'post' : x).sort()
   assert.deepEqual(data.pages.map((p) => p.slug).sort(), slugs)
 })
 
-test('should copy every original asset without changes, except the documented overrides', () => {
+test('should copy every original asset without changes, except the documented overrides', needsSource, () => {
   const overrides = new Set(walk(path.join(root, 'overrides')))
   for (const dir of ASSET_DIRS) {
     for (const file of walk(path.join(source, dir), `${dir}/`)) {

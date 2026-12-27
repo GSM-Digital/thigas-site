@@ -16,10 +16,3 @@ const candidates = [
 ].filter(Boolean)
 
 export const prototypeSource = candidates.find((dir) => fs.existsSync(path.join(dir, 'index.html')))
-
-if (!prototypeSource) {
-  throw new Error(
-    `Não encontrei a pasta do protótipo. Procurei em:\n${candidates.map((dir) => `  - ${dir}`).join('\n')}\n` +
-    'Defina PROTOTYPE_DIR apontando para a pasta que contém index.html.',
-  )
-}
