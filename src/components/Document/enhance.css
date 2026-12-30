@@ -383,3 +383,12 @@ main > section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 90
 }
 .case-home .pj-tags{margin:0 .75rem .6rem;font-size:var(--fs-caption);line-height:1.2}
 .gap-close .text-link{min-height:0;padding:0;font-weight:600}
+
+/* 7 · Acentos e descendentes inteiros nos títulos em gradiente e na assinatura do rodapé.
+ * `background-clip:text` só pinta o gradiente dentro da caixa do elemento. Com line-height 1.04 no herói, a caixa de `.tone`
+ * (que vira inline-block quando o main.js divide o título para a animação) termina antes das descendentes (g, p, q, y, j, ç)
+ * e começa abaixo dos acentos altos (Á, Ã, Ê): o "g" de "gerar" saía cortado reto. Na assinatura do rodapé o corte vinha do
+ * `overflow:hidden` com line-height .87. A folga vertical aumenta a área pintada/visível e a margem negativa igual devolve
+ * exatamente a mesma caixa de layout, então nada se mexe (nem durante a animação, que só usa transform, opacity e filter). */
+:root .hero-title .tone,:root .ed-gradient{padding-block:.3em;margin-block:-.3em}
+:root .ft-display-base span,:root .ft-display-glow span{padding-block:.25em;margin-block:-.25em}

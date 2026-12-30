@@ -1,0 +1,66 @@
+/* Gerado por scripts/build-corners.mjs a partir do CSS do simulação loja.html (aberta nas janelas das soluções). Não edite à mão: rode `npm run build:corners`.
+   Cantos contínuos G2 (squircle) só onde há corner-shape; os demais navegadores ficam com os cantos redondos atuais.
+   Sem clip-path/máscara: sombras e anéis de foco não são cortados. */
+@supports (corner-shape: squircle) {
+  :root { --g2-k: 1.6 }
+  *, *::before, *::after { corner-shape: squircle }
+
+  /* public/sims/assets/sim.css */
+  :root:not(#\#g2) { --r: calc(.75rem*var(--g2-k)); --r-lg: calc(1.125rem*var(--g2-k)); --r-xl: calc(1.75rem*var(--g2-k)); --pill: 61.25rem }
+  .btn:not(#\#g2) { border-radius: var(--pill); corner-shape: round }
+  .icon-btn:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .input:not(#\#g2),.select:not(#\#g2),.textarea:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .check input:not(#\#g2) { border-radius: calc(.375rem*var(--g2-k)); corner-shape: squircle }
+  .choice:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .choice input:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .chip:not(#\#g2) { border-radius: var(--pill); corner-shape: round }
+  .tag:not(#\#g2) { border-radius: calc(.375rem*var(--g2-k)); corner-shape: squircle }
+  .card:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .art:not(#\#g2) { border-radius: var(--r-xl); corner-shape: squircle }
+  .art:not(#\#g2)::before { border-radius: calc(24%*var(--g2-k)); corner-shape: squircle }
+  .art:not(#\#g2)::after { border-radius: 50%; corner-shape: round }
+  .toast:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .skel:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+
+  /* public/sims/assets/loja.css */
+  .cart-count:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .search input:not(#\#g2) { border-radius: var(--pill); corner-shape: round }
+  .sugg:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .sugg a:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .sugg .pimg:not(#\#g2) { border-radius: calc(.5rem*var(--g2-k)); corner-shape: squircle }
+  .dots button:not(#\#g2)::after { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .catcard:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .pc-img:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .b-off:not(#\#g2),.b-free:not(#\#g2) { border-radius: calc(.25rem*var(--g2-k)); corner-shape: squircle }
+  .pc-sw i:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .stage-img:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .thumbs button:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .sw span:first-of-type:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .stock i:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .qty:not(#\#g2) { border-radius: var(--pill); corner-shape: round }
+  .ship:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .ship-opts li:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .freebar .bar:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .freebar .bar i:not(#\#g2) { border-radius: inherit; corner-shape: inherit }
+  .line-img:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .coupon-box:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .co-step:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .co-n:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .co-note:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .co-sum-d:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .sum-img:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .sum-img b:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .btn[aria-busy=true]:not(#\#g2)::after { border-radius: 50%; corner-shape: round }
+  .ok-ic:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .pix-box:not(#\#g2) { border-radius: var(--r-xl); corner-shape: squircle }
+  .qr:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .acc-ok:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .pay li:not(#\#g2) { border-radius: calc(.375rem*var(--g2-k)); corner-shape: squircle }
+
+  /* overrides/sims/assets/faq-accordion.css */
+  details[data-accordion-enhanced="true"] > summary:focus-visible:not(#\#g2) { border-radius: calc(2px*var(--g2-k)); corner-shape: squircle }
+  .faq-accordion-trigger:focus-visible:not(#\#g2),.product-accordion-trigger:focus-visible:not(#\#g2) { border-radius: calc(2px*var(--g2-k)); corner-shape: squircle }
+
+  /* Pílulas e círculos pela medida */
+  .dots button:not(#\#g2):not(#\#g2)::after { corner-shape: round }
+}

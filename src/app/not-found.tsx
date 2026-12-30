@@ -1,4 +1,6 @@
 import { asset } from '@/lib/assets'
+// Mesmos cantos contínuos G2 do resto do site (gerado por scripts/build-corners.mjs).
+import '@/components/Document/corners.css'
 
 /** Rotas que não existem. O layout raiz não cobre todos os grupos, então a página traz o documento inteiro. */
 export default function NotFound() {

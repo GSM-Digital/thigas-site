@@ -1,0 +1,72 @@
+/* Gerado por scripts/build-corners.mjs a partir do CSS do simulação portal.html (aberta nas janelas das soluções). Não edite à mão: rode `npm run build:corners`.
+   Cantos contínuos G2 (squircle) só onde há corner-shape; os demais navegadores ficam com os cantos redondos atuais.
+   Sem clip-path/máscara: sombras e anéis de foco não são cortados. */
+@supports (corner-shape: squircle) {
+  :root { --g2-k: 1.6 }
+  *, *::before, *::after { corner-shape: squircle }
+
+  /* public/sims/assets/sim.css */
+  :root:not(#\#g2) { --r: calc(.75rem*var(--g2-k)); --r-lg: calc(1.125rem*var(--g2-k)); --r-xl: calc(1.75rem*var(--g2-k)); --pill: 61.25rem }
+  .btn:not(#\#g2) { border-radius: var(--pill); corner-shape: round }
+  .icon-btn:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .input:not(#\#g2),.select:not(#\#g2),.textarea:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .check input:not(#\#g2) { border-radius: calc(.375rem*var(--g2-k)); corner-shape: squircle }
+  .choice:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .choice input:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .chip:not(#\#g2) { border-radius: var(--pill); corner-shape: round }
+  .tag:not(#\#g2) { border-radius: calc(.375rem*var(--g2-k)); corner-shape: squircle }
+  .card:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .art:not(#\#g2) { border-radius: var(--r-xl); corner-shape: squircle }
+  .art:not(#\#g2)::before { border-radius: calc(24%*var(--g2-k)); corner-shape: squircle }
+  .art:not(#\#g2)::after { border-radius: 50%; corner-shape: round }
+  .toast:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .skel:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+
+  /* public/sims/assets/portal.css */
+  .mark:not(#\#g2) { border-radius: calc(.5rem*var(--g2-k)); corner-shape: squircle }
+  .av:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .bar:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .bar i:not(#\#g2) { border-radius: inherit; corner-shape: inherit }
+  .btn[aria-busy=true]:not(#\#g2)::after { border-radius: 50%; corner-shape: round }
+  .pw-toggle:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .lp-card:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .lp-ic:not(#\#g2) { border-radius: calc(.625rem*var(--g2-k)); corner-shape: squircle }
+  .side-nav a:not(#\#g2) { border-radius: calc(.75rem*var(--g2-k)); corner-shape: squircle }
+  .new:not(#\#g2) { border-radius: calc(.375rem*var(--g2-k)); corner-shape: squircle }
+  .side-user:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .top-search input:not(#\#g2) { border-radius: var(--pill); corner-shape: round }
+  .dot:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .notif-panel:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .notif-panel li:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .notif-panel li.unread:not(#\#g2)::after { border-radius: 50%; corner-shape: round }
+  .n-ic:not(#\#g2),.a-ic:not(#\#g2) { border-radius: calc(.625rem*var(--g2-k)); corner-shape: squircle }
+  .card:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .banner:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .b-ic:not(#\#g2) { border-radius: calc(.75rem*var(--g2-k)); corner-shape: squircle }
+  .dev-art:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .quick a:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .q-ic:not(#\#g2) { border-radius: calc(.625rem*var(--g2-k)); corner-shape: squircle }
+  .plan:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .plan input:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .rec-tag:not(#\#g2) { border-radius: calc(.375rem*var(--g2-k)); corner-shape: squircle }
+  .r-ic:not(#\#g2) { border-radius: calc(.75rem*var(--g2-k)); corner-shape: squircle }
+  .ticket summary:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .msgs li:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .msgs .me:not(#\#g2) { border-bottom-right-radius: calc(.25rem*var(--g2-k)) }
+  .msgs .them:not(#\#g2) { border-bottom-left-radius: calc(.25rem*var(--g2-k)) }
+  .m-av:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .m-b:not(#\#g2) { border-radius: calc(1.125rem*var(--g2-k)); corner-shape: squircle }
+  .me .m-b:not(#\#g2) { border-bottom-right-radius: calc(.3125rem*var(--g2-k)) }
+  .ai .m-b:not(#\#g2) { border-bottom-left-radius: calc(.3125rem*var(--g2-k)) }
+  .chat-act:not(#\#g2) { border-radius: calc(.75rem*var(--g2-k)); corner-shape: squircle }
+  .typing i:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .chat-in:not(#\#g2) { border-radius: var(--pill); corner-shape: round }
+  .send:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .modal:not(#\#g2) { border-radius: var(--r-xl); corner-shape: squircle }
+  .paper:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .paper .ph:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+
+  /* overrides/sims/assets/faq-accordion.css */
+  details[data-accordion-enhanced="true"] > summary:focus-visible:not(#\#g2) { border-radius: calc(2px*var(--g2-k)); corner-shape: squircle }
+  .faq-accordion-trigger:focus-visible:not(#\#g2),.product-accordion-trigger:focus-visible:not(#\#g2) { border-radius: calc(2px*var(--g2-k)); corner-shape: squircle }
+}
