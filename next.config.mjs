@@ -3,6 +3,9 @@ import path from 'node:path'
 
 /** Um ano, para arquivos que nunca mudam no mesmo endereço. */
 const FOREVER = 'public, max-age=31536000, immutable'
+/** Mesmos valores de src/lib/treinamentos/rota.ts (tests/treinamento.test.mjs confere). */
+const TREINAMENTO_HOST = 'treinamento\\..+'
+const TREINAMENTO_ROUTE = '/treinamento-subdominio'
 const IMMUTABLE_NAMES = (source) => ({ source, headers: [{ key: 'Cache-Control', value: FOREVER }] })
 
 const config = withPayload({
@@ -31,8 +34,16 @@ const config = withPayload({
     ]
   },
   async rewrites() {
-    // Quem procura "llm.txt" encontra o mesmo arquivo do padrão llms.txt.
-    return [{ source: '/llm.txt', destination: '/llms.txt' }]
+    return {
+      // Guias de treinamento (src/lib/treinamentos): treinamento.<domínio>/<slug> usa a rota interna; o src/proxy.ts já
+      // devolveu 404 para slugs que não existem. Fora do subdomínio, a rota interna cai no 404 do site (nenhuma rota atende).
+      beforeFiles: [
+        { source: '/:slug', has: [{ type: 'host', value: TREINAMENTO_HOST }], destination: `${TREINAMENTO_ROUTE}/:slug` },
+        { source: `${TREINAMENTO_ROUTE}/:path*`, missing: [{ type: 'host', value: TREINAMENTO_HOST }], destination: '/nao-encontrado/treinamento' },
+      ],
+      // Quem procura "llm.txt" encontra o mesmo arquivo do padrão llms.txt.
+      afterFiles: [{ source: '/llm.txt', destination: '/llms.txt' }],
+    }
   },
   async headers() {
     return [
