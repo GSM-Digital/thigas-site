@@ -1,0 +1,54 @@
+/* Gerado por scripts/build-corners.mjs a partir do CSS do simulação institucional.html (aberta nas janelas das soluções). Não edite à mão: rode `npm run build:corners`.
+   Cantos contínuos G2 (squircle) só onde há corner-shape; os demais navegadores ficam com os cantos redondos atuais.
+   Sem clip-path/máscara: sombras e anéis de foco não são cortados. */
+@supports (corner-shape: squircle) {
+  :root { --g2-k: 1.6 }
+  *, *::before, *::after { corner-shape: squircle }
+
+  /* public/sims/assets/sim.css */
+  :root:not(#\#g2) { --r: calc(.75rem*var(--g2-k)); --r-lg: calc(1.125rem*var(--g2-k)); --r-xl: calc(1.75rem*var(--g2-k)); --pill: 61.25rem }
+  .btn:not(#\#g2) { border-radius: var(--pill); corner-shape: round }
+  .icon-btn:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .input:not(#\#g2),.select:not(#\#g2),.textarea:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .check input:not(#\#g2) { border-radius: calc(.375rem*var(--g2-k)); corner-shape: squircle }
+  .choice:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .choice input:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .chip:not(#\#g2) { border-radius: var(--pill); corner-shape: round }
+  .tag:not(#\#g2) { border-radius: calc(.375rem*var(--g2-k)); corner-shape: squircle }
+  .card:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .art:not(#\#g2) { border-radius: var(--r-xl); corner-shape: squircle }
+  .art:not(#\#g2)::before { border-radius: calc(24%*var(--g2-k)); corner-shape: squircle }
+  .art:not(#\#g2)::after { border-radius: 50%; corner-shape: round }
+  .toast:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .skel:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+
+  /* public/sims/assets/inst.css */
+  .skip:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .ic:not(#\#g2) { border-radius: calc(.75rem*var(--g2-k)); corner-shape: squircle }
+  .logo-dot:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .hd-nav a[aria-current=page]:not(#\#g2)::after { border-radius: calc(2px*var(--g2-k)); corner-shape: squircle }
+  .lg-b:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .lg-c:not(#\#g2) { border-radius: calc(.25rem*var(--g2-k)); corner-shape: squircle }
+  .lg-e:not(#\#g2) { border-radius: 50% 0; corner-shape: round squircle round squircle }
+  .lg-f:not(#\#g2) { border-radius: calc(.375rem*var(--g2-k)) calc(.375rem*var(--g2-k)) 50% 50%; corner-shape: squircle squircle round round }
+  .case-card a:not(#\#g2) { border-radius: var(--r-xl); corner-shape: squircle }
+  .case-art:not(#\#g2) { border-radius: 0; corner-shape: squircle }
+  .tl li:not(#\#g2)::before { border-radius: 50%; corner-shape: round }
+  .av:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .subnav a:not(#\#g2) { border-radius: var(--pill); corner-shape: round }
+  .steps li:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .steps b:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .case-quote:not(#\#g2) { border-radius: var(--r-xl); corner-shape: squircle }
+  .btn[aria-busy=true]:not(#\#g2)::after { border-radius: 50%; corner-shape: round }
+  .ok-ic:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .map:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .pin:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .cookie-in:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+
+  /* overrides/sims/assets/faq-accordion.css */
+  details[data-accordion-enhanced="true"] > summary:focus-visible:not(#\#g2) { border-radius: calc(2px*var(--g2-k)); corner-shape: squircle }
+  .faq-accordion-trigger:focus-visible:not(#\#g2),.product-accordion-trigger:focus-visible:not(#\#g2) { border-radius: calc(2px*var(--g2-k)); corner-shape: squircle }
+
+  /* Pílulas e círculos pela medida */
+  .hd-nav a:not(#\#g2):not(#\#g2)::after { corner-shape: round }
+}

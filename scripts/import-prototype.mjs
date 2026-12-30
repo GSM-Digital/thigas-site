@@ -183,6 +183,11 @@ for (const file of ['landing.html', 'institucional.html', 'loja.html', 'portal.h
   if (!html.includes('assets/faq-accordion.css')) {
     html = html.replace('</head>', '  <link rel="stylesheet" href="assets/faq-accordion.css">\n</head>')
   }
+  // Cantos contínuos G2 da simulação (gerados por scripts/build-corners.mjs), sempre depois do CSS dela.
+  const corners = `assets/corners-${file.replace('.html', '')}.css`
+  if (!html.includes(corners)) {
+    html = html.replace('</head>', `  <link rel="stylesheet" href="${corners}">\n</head>`)
+  }
   if (!html.includes('assets/faq-accordion.js')) {
     html = html.replace('</body>', '  <script src="assets/faq-accordion.js"></script>\n</body>')
   }

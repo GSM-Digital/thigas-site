@@ -7,16 +7,16 @@ export const siteOrigin = () => (process.env.SERVER_URL || 'http://localhost:300
 
 /** O que o site oferece. Os mesmos nomes da seção Soluções; serve ao JSON-LD, ao llms.txt e à descrição do site. */
 export const SERVICES = [
-  { name: 'Sites institucionais', description: 'Sites institucionais rápidos, acessíveis e editáveis, com SEO técnico, AEO e GEO para a empresa ser encontrada no Google e citada por assistentes de IA.' },
-  { name: 'E-commerce', description: 'Lojas virtuais com catálogo organizado, checkout sem atrito e medição de vendas, prontas para tráfego pago.' },
-  { name: 'Landing pages', description: 'Landing pages de uma oferta e uma ação, feitas para campanhas de tráfego pago, com carregamento rápido e conversão medida.' },
-  { name: 'Plataformas sob medida com IA', description: 'Portais, painéis e sistemas web sob medida, com inteligência artificial, que transformam um gargalo da operação em sistema.' },
+  { name: 'Agentes de IA no WhatsApp', description: 'Atendem, qualificam e respondem clientes em segundos, a qualquer hora, e passam para a equipe só o que precisa de uma pessoa.' },
+  { name: 'Agentes internos para a operação', description: 'Assistentes que registram informações, consultam dados, leem documentos e executam tarefas repetidas junto com a equipe.' },
+  { name: 'Sistemas e painéis de gestão', description: 'Sistemas sob medida e painéis que mostram caixa, margem, estoque e gargalos em tempo real.' },
+  { name: 'Sites e páginas', description: 'Sites, landing pages e áreas do cliente quando fazem parte da solução, ligados ao atendimento e aos dados.' },
 ]
 
 /** Assuntos em que o site quer ser encontrado e citado. */
 export const TOPICS = [
-  'criação de sites', 'desenvolvimento web', 'site institucional', 'landing page', 'e-commerce', 'loja virtual', 'SEO', 'AEO', 'GEO',
-  'tráfego pago', 'Core Web Vitals', 'acessibilidade web WCAG', 'plataformas web com IA', 'sites para empresas B2B',
+  'IA e negócios', 'inteligência artificial para empresas', 'agentes de IA no WhatsApp', 'agentes internos',
+  'sistemas de gestão', 'painéis de gestão', 'redução de custos operacionais', 'diagnóstico de operação',
 ]
 
 /** Número do WhatsApp (só dígitos) a partir do primeiro link wa.me do conteúdo, para o contato sempre acompanhar o painel. */
@@ -50,20 +50,20 @@ export function structuredData({ siteName, logo, whatsapp, page }: { siteName?: 
   const phone = whatsapp ? `+${whatsapp}` : undefined
   const graph: Record<string, unknown>[] = [
     {
-      '@type': ['ProfessionalService', 'Organization'], '@id': org, name: `${name} — Desenvolvimento web`, alternateName: name, url: origin,
+      '@type': ['ProfessionalService', 'Organization'], '@id': org, name: `${name} | IA e Negócios`, alternateName: name, url: origin,
       logo: { '@type': 'ImageObject', url: logoURL, width: 192, height: 192 }, image: logoURL,
-      description: 'Criação de sites institucionais, e-commerce, landing pages e plataformas sob medida com IA para empresas B2B, com SEO, AEO e GEO.',
+      description: 'IA para cortar custos e gerar caixa. Parceiro de IA na operação da empresa, com diagnóstico e projetos de agentes de WhatsApp, agentes internos e sistemas de gestão.',
       areaServed: { '@type': 'Country', name: 'Brasil' }, availableLanguage: 'pt-BR', founder: { '@id': person },
       knowsAbout: TOPICS, serviceType: SERVICES.map((service) => service.name),
       ...(phone ? { telephone: phone, contactPoint: { '@type': 'ContactPoint', contactType: 'sales', telephone: phone, availableLanguage: ['pt-BR'], url: `https://wa.me/${whatsapp}` } } : {}),
       ...(sameAsLinks().length ? { sameAs: sameAsLinks() } : {}),
       hasOfferCatalog: {
-        '@type': 'OfferCatalog', name: 'Serviços de desenvolvimento web',
+        '@type': 'OfferCatalog', name: 'Soluções de IA e negócios',
         itemListElement: SERVICES.map((service) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: service.name, description: service.description, provider: { '@id': org }, areaServed: 'BR' } })),
       },
     },
     {
-      '@type': 'Person', '@id': person, name: 'Thiago Barreto', jobTitle: 'Desenvolvedor web', url: `${origin}/#sobre`,
+      '@type': 'Person', '@id': person, name: 'Thiago Barreto', jobTitle: 'Parceiro de IA e negócios', url: `${origin}/#sobre`,
       image: abs('/img/sobre/thiago-barreto.webp'), worksFor: { '@id': org }, knowsAbout: TOPICS,
       ...(sameAsLinks().length ? { sameAs: sameAsLinks() } : {}),
     },

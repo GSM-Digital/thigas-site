@@ -16,16 +16,16 @@ const data = JSON.parse(fs.readFileSync(path.join(root, 'src/generated/prototype
 
 /** Seções da página inicial pelo id. */
 const IDS = {
-  inicio: 'Hero', solucoes: 'Soluções', projetos: 'Projetos', processo: 'Processo',
-  sobre: 'Sobre', blog: 'Blog', contato: 'Contato', case: 'Janela do projeto',
-  'dlg-inst': 'Simulação · Site institucional', 'dlg-shop': 'Simulação · E-commerce',
-  'dlg-lp': 'Simulação · Landing page', 'dlg-app': 'Simulação · Plataforma sob medida',
+  inicio: 'Hero', gargalos: 'Gargalos', solucoes: 'Soluções', 'como-funciona': 'Como funciona', pratica: 'Na prática',
+  sobre: 'Sobre', faq: 'Perguntas frequentes', blog: 'Blog', contato: 'Diagnóstico', case: 'Janela do projeto',
+  'dlg-wa': 'Solução · Agentes de IA no WhatsApp', 'dlg-int': 'Solução · Agentes internos',
+  'dlg-sys': 'Solução · Sistemas e painéis', 'dlg-site': 'Solução · Sites e páginas',
   'sol-gallery': 'Cards de soluções', 'pj-cta': 'Chamada dos projetos',
 }
 
 /** Contêineres sem título próprio, mas com nome óbvio para quem edita. */
 const NAMED = [
-  [/\bfeatures\b/, 'Em todo projeto'],
+  [/\bfeatures\b/, 'Em toda solução'],
   [/\bed-hero\b/, 'Topo do blog'],
   [/\bed-shelf\b/, 'Lista de posts'],
   [/\bed-related\b/, 'Leia também'],

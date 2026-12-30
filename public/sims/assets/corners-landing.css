@@ -1,0 +1,44 @@
+/* Gerado por scripts/build-corners.mjs a partir do CSS do simulação landing.html (aberta nas janelas das soluções). Não edite à mão: rode `npm run build:corners`.
+   Cantos contínuos G2 (squircle) só onde há corner-shape; os demais navegadores ficam com os cantos redondos atuais.
+   Sem clip-path/máscara: sombras e anéis de foco não são cortados. */
+@supports (corner-shape: squircle) {
+  :root { --g2-k: 1.6 }
+  *, *::before, *::after { corner-shape: squircle }
+
+  /* public/sims/assets/sim.css */
+  :root:not(#\#g2) { --r: calc(.75rem*var(--g2-k)); --r-lg: calc(1.125rem*var(--g2-k)); --r-xl: calc(1.75rem*var(--g2-k)); --pill: 61.25rem }
+  .btn:not(#\#g2) { border-radius: var(--pill); corner-shape: round }
+  .icon-btn:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .input:not(#\#g2),.select:not(#\#g2),.textarea:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .check input:not(#\#g2) { border-radius: calc(.375rem*var(--g2-k)); corner-shape: squircle }
+  .choice:not(#\#g2) { border-radius: var(--r); corner-shape: squircle }
+  .choice input:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .chip:not(#\#g2) { border-radius: var(--pill); corner-shape: round }
+  .tag:not(#\#g2) { border-radius: calc(.375rem*var(--g2-k)); corner-shape: squircle }
+  .card:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .art:not(#\#g2) { border-radius: var(--r-xl); corner-shape: squircle }
+  .art:not(#\#g2)::before { border-radius: calc(24%*var(--g2-k)); corner-shape: squircle }
+  .art:not(#\#g2)::after { border-radius: 50%; corner-shape: round }
+  .toast:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .skel:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+
+  /* public/sims/assets/landing.css */
+  .logo i:not(#\#g2) { border-radius: calc(.375rem*var(--g2-k)); corner-shape: squircle }
+  .pill:not(#\#g2) { border-radius: var(--pill); corner-shape: round }
+  .live:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .quick svg:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .avs i:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .lead-form:not(#\#g2) { border-radius: var(--r-xl); corner-shape: squircle }
+  .btn[aria-busy=true]:not(#\#g2)::after { border-radius: 50%; corner-shape: round }
+  .feats li:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .ic:not(#\#g2) { border-radius: calc(.875rem*var(--g2-k)); corner-shape: squircle }
+  .steps li:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .kpis li:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .ok-ic:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .next li:not(#\#g2) { border-radius: var(--r-lg); corner-shape: squircle }
+  .next b:not(#\#g2) { border-radius: 50%; corner-shape: round }
+
+  /* overrides/sims/assets/faq-accordion.css */
+  details[data-accordion-enhanced="true"] > summary:focus-visible:not(#\#g2) { border-radius: calc(2px*var(--g2-k)); corner-shape: squircle }
+  .faq-accordion-trigger:focus-visible:not(#\#g2),.product-accordion-trigger:focus-visible:not(#\#g2) { border-radius: calc(2px*var(--g2-k)); corner-shape: squircle }
+}

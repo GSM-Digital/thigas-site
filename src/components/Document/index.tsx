@@ -3,6 +3,8 @@ import { asset } from '@/lib/assets'
 import { getNonce } from '@/lib/nonce'
 import { Analytics, AnalyticsNoscript } from '../Analytics'
 import './enhance.css'
+// Cantos contínuos G2 (squircle) onde o navegador tem corner-shape; gerado por scripts/build-corners.mjs.
+import './corners.css'
 
 /** Antes da pintura: abre no claro e só usa o escuro se a pessoa escolheu no botão (evita o flash de tema). */
 const THEME = `(function(d){var t;try{t=localStorage.getItem('tb-theme')}catch(e){}if(t!=='dark')t='light';d.setAttribute('data-theme',t);d.classList.add('js')})(document.documentElement)`

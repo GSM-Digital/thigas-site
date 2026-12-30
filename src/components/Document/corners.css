@@ -1,0 +1,335 @@
+/* Gerado por scripts/build-corners.mjs a partir do CSS do site público (cabeçalho, inicial, janelas, blog, artigos, páginas legais, rodapé). Não edite à mão: rode `npm run build:corners`.
+   Cantos contínuos G2 (squircle) só onde há corner-shape; os demais navegadores ficam com os cantos redondos atuais.
+   Sem clip-path/máscara: sombras e anéis de foco não são cortados. */
+@supports (corner-shape: squircle) {
+  :root { --g2-k: 1.6 }
+  *, *::before, *::after { corner-shape: squircle }
+
+  /* public/css/styles.css */
+  :root:not(#\#g2) { --radius-md: calc(.75rem*var(--g2-k)); --radius-lg: calc(1.125rem*var(--g2-k)); --radius-xl: calc(1.75rem*var(--g2-k)); --radius-pill: 61.25rem }
+  .skip:not(#\#g2) { border-radius: var(--radius-md); corner-shape: squircle }
+  .btn:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .brand-dot:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .nav-links:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .nav-links:not(#\#g2)::before { border-radius: var(--radius-pill); corner-shape: round }
+  .nav-links:not(#\#g2)::after { border-radius: inherit; corner-shape: inherit }
+  .pill:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .icon-btn:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .sil:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .seg.seg--sil:not(#\#g2) { border-radius: 0; corner-shape: squircle }
+  .hero:not(#\#g2)::before { border-radius: 50%; corner-shape: round }
+  .browser:not(#\#g2) { border-radius: var(--radius-lg); corner-shape: squircle }
+  .dots i:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .bar-end i:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .url:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .blk:not(#\#g2) { border-radius: var(--r,calc(.25rem*var(--g2-k))) }
+  .b1:not(#\#g2)::before { border-radius: 50%; corner-shape: round }
+  .b1:not(#\#g2)::after { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .b3:not(#\#g2),.b7:not(#\#g2) { --r: var(--radius-pill); corner-shape: round }
+  .b8:not(#\#g2) { --r: calc(.625rem*var(--g2-k)); corner-shape: squircle }
+  .b8:not(#\#g2)::before { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .b8:not(#\#g2)::after { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .card:not(#\#g2) { --r: calc(.5rem*var(--g2-k)); corner-shape: squircle }
+  .card:not(#\#g2)::before { border-radius: var(--br,calc(.3rem*var(--g2-k))) }
+  .card:not(#\#g2)::after { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .panel:not(#\#g2) { --r: calc(.625rem*var(--g2-k)); corner-shape: squircle }
+  .panel:not(#\#g2)::after { border-radius: var(--radius-pill); corner-shape: round }
+  [data-layout=shop] .b2:not(#\#g2) { --r: var(--radius-pill); corner-shape: round }
+  [data-layout=shop] .b5:not(#\#g2) { --r: var(--radius-pill); corner-shape: round }
+  [data-layout=shop] .card:not(#\#g2) { --br: calc(.3rem*var(--g2-k)); corner-shape: squircle }
+  [data-layout=lp] .b9:not(#\#g2),[data-layout=lp] .b10:not(#\#g2),[data-layout=lp] .b11:not(#\#g2) { --r: var(--radius-pill); corner-shape: round }
+  [data-layout=app] .b3:not(#\#g2) { --r: 50%; corner-shape: round }
+  [data-layout=app] .b7:not(#\#g2)::after { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  [data-layout=app] .b11:not(#\#g2) { --br: 0; corner-shape: squircle }
+  .chip:not(#\#g2) { border-radius: calc(.875rem*var(--g2-k)); corner-shape: squircle }
+  .chip-icon:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .tabs:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .tab:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .tabs-thumb:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .tabs-progress:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .term:not(#\#g2) { border-radius: calc(.25rem*var(--g2-k)); corner-shape: squircle }
+  .term-tip:not(#\#g2) { border-radius: var(--radius-md); corner-shape: squircle }
+  @media(min-width:45.9375em) {
+    .browser:not(#\#g2) { border-radius: calc(1.375rem*var(--g2-k)); corner-shape: squircle }
+    .chip:not(#\#g2) { border-radius: calc(1.125rem*var(--g2-k)); corner-shape: squircle }
+  }
+  .sol-card:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .sol-open:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .sol-open:not(#\#g2)::after { border-radius: var(--radius-xl); corner-shape: squircle }
+  .gal-btn:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .art:not(#\#g2)::before { border-radius: 50%; corner-shape: round }
+  .sheet:not(#\#g2) { border-radius: calc(4cqi*var(--g2-k)); corner-shape: squircle }
+  .sh-logo:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .sh-h:not(#\#g2) { border-radius: calc(1cqi*var(--g2-k)); corner-shape: squircle }
+  .sh-img:not(#\#g2) { border-radius: calc(2.5cqi*var(--g2-k)); corner-shape: squircle }
+  .sh-p:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .sh-cta:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .product:not(#\#g2) { border-radius: calc(5cqi*var(--g2-k)); corner-shape: squircle }
+  .pr-img:not(#\#g2) { border-radius: calc(3.5cqi*var(--g2-k)); corner-shape: squircle }
+  .pr-name:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .pr-sub:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .pr-price:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .cart:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .cart b:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .lp-page:not(#\#g2) { border-radius: calc(4.5cqi*var(--g2-k)); corner-shape: squircle }
+  .lp-h:not(#\#g2) { border-radius: calc(1cqi*var(--g2-k)); corner-shape: squircle }
+  .lp-p:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .lp-btn:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .lp-toast:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .lp-toast .ok:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .dash:not(#\#g2) { border-radius: calc(4.5cqi*var(--g2-k)); corner-shape: squircle }
+  .d-av:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .d-name:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .d-bar:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .feat-ic:not(#\#g2) { border-radius: calc(.75rem*var(--g2-k)); corner-shape: squircle }
+  .page-dialog:not(#\#g2) { border-radius: calc(1.375rem*var(--g2-k)); corner-shape: squircle }
+  .bar-btn:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .guide-btn:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .dlg-close:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .spin:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .sim-hint:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .g-list svg:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .g-kpis li:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  @media(max-width:45.9375em) {
+    .page-dialog:not(#\#g2) { border-radius: calc(1.25rem*var(--g2-k)) calc(1.25rem*var(--g2-k)) 0 0; corner-shape: squircle }
+    .guide:not(#\#g2) { border-radius: calc(1.25rem*var(--g2-k)) calc(1.25rem*var(--g2-k)) 0 0; corner-shape: squircle }
+    .sol-guide-grab:not(#\#g2)::before { border-radius: var(--radius-pill); corner-shape: round }
+  }
+  .pj-card>article:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .pj-shot:not(#\#g2) { border-radius: calc(.875rem*var(--g2-k)); corner-shape: squircle }
+  .pj-bar i:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .pj-bar span:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .pj-tags span:not(#\#g2) { border-radius: calc(.375rem*var(--g2-k)); corner-shape: squircle }
+  .pj-partner:not(#\#g2)::before { border-radius: 50%; corner-shape: round }
+  .pj-open:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .pj-open:not(#\#g2)::after { border-radius: var(--radius-xl); corner-shape: squircle }
+  .pj-cta>.pj-cta-in:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .pj-more-btn:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .quote-card:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .quote-who img:not(#\#g2),.quote-av:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .case-devices:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .case-devices button:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .case-fail:not(#\#g2) { border-radius: var(--radius-lg); corner-shape: squircle }
+  .ld-win:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .ld-bar i:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .ld-url:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .ld-b:not(#\#g2) { border-radius: calc(.25rem*var(--g2-k)); corner-shape: squircle }
+  .ld-btn:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .ld-img:not(#\#g2) { border-radius: calc(.5rem*var(--g2-k)); corner-shape: squircle }
+  .ld-c:not(#\#g2) { border-radius: calc(.4375rem*var(--g2-k)); corner-shape: squircle }
+  .ld-prog:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .ld-prog i:not(#\#g2) { border-radius: inherit; corner-shape: inherit }
+  .case-view[data-dev=mobile]:not(.is-native) .case-screen:not(#\#g2) { border-radius: calc(2.25rem*var(--g2-k)); corner-shape: squircle }
+  @media(max-width:45.9375em) {
+    .case-info-grab:not(#\#g2)::before { border-radius: var(--radius-pill); corner-shape: round }
+  }
+  .case-info .pj-tags span:not(#\#g2) { border-radius: calc(.375rem*var(--g2-k)); corner-shape: squircle }
+  .case-grid li:not(#\#g2)::before { border-radius: 50%; corner-shape: round }
+  .case-quote:not(#\#g2) { border-radius: var(--radius-lg); corner-shape: squircle }
+  .seg:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .seg-b:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .seg-thumb:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .stage-card:not(#\#g2) { border-radius: var(--radius-lg); corner-shape: squircle }
+  .tl-seg b:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .tl-seg b:not(#\#g2)::after { border-radius: inherit; corner-shape: inherit }
+  .step:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .step-n:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .step-meta span:first-child:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .step-cols li:not(#\#g2)::before { border-radius: 50%; corner-shape: round }
+  .js .proc-lists .step:not(#\#g2)::after { border-radius: inherit; corner-shape: inherit }
+  .sc-doc:not(#\#g2) { border-radius: calc(.875rem*var(--g2-k)); corner-shape: squircle }
+  .sc-doc b:not(#\#g2),.sc-page b:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .sc-doc i:not(#\#g2),.sc-page i:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .sc-pill:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .sc-pill:not(#\#g2)::before { border-radius: 50%; corner-shape: round }
+  .sc-browser:not(#\#g2) { border-radius: calc(.875rem*var(--g2-k)); corner-shape: squircle }
+  .sc-bar i:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .sc-bar span:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .sc-page em:not(#\#g2) { border-radius: calc(.625rem*var(--g2-k)); corner-shape: squircle }
+  .sc-page s:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .sc-phone:not(#\#g2) { border-radius: calc(1.25rem*var(--g2-k)); corner-shape: squircle }
+  .sc-phone b:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .sc-phone i:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .sc-phone em:not(#\#g2) { border-radius: calc(.5rem*var(--g2-k)); corner-shape: squircle }
+  .sc-swatches:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .sc-type:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .sc-pin:not(#\#g2) { border-radius: 50% 50% 50% 0; corner-shape: round round round squircle }
+  .sc-note:not(#\#g2) { border-radius: calc(.75rem*var(--g2-k)) calc(.75rem*var(--g2-k)) calc(.75rem*var(--g2-k)) calc(.25rem*var(--g2-k)); corner-shape: squircle }
+  .sc-ok:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .sc-ok:not(#\#g2)::before { border-radius: 50%; corner-shape: round }
+  .sc-mini:not(#\#g2) { border-radius: calc(.75rem*var(--g2-k)); corner-shape: squircle }
+  .sc-mini:not(#\#g2)::after { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .sc-checks li:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .sc-live:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .sc-live:not(#\#g2)::before { border-radius: 50%; corner-shape: round }
+  .sc-video:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .play:not(#\#g2) { border-radius: calc(.75rem*var(--g2-k)); corner-shape: squircle }
+  .sc-shop:not(#\#g2) { border-radius: calc(.875rem*var(--g2-k)); corner-shape: squircle }
+  .sc-grid span:not(#\#g2) { border-radius: calc(.5rem*var(--g2-k)); corner-shape: squircle }
+  .sc-order:not(#\#g2) { border-radius: calc(.875rem*var(--g2-k)); corner-shape: squircle }
+  .sc-order i:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .g-prazo:not(#\#g2) { border-radius: var(--radius-lg); corner-shape: squircle }
+  @media(min-width:66.8125em) {
+    .stage-card:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+    .scenes:not(#\#g2) { border-radius: var(--radius-lg); corner-shape: squircle }
+  }
+  .tl-seg:not(#\#g2) { border-radius: calc(.375rem*var(--g2-k)); corner-shape: squircle }
+  .sc-moods button:not(#\#g2) { border-radius: calc(.75rem*var(--g2-k)); corner-shape: squircle }
+  .sc-moods button[aria-pressed=true]:not(#\#g2)::after { border-radius: 50%; corner-shape: round }
+  [data-acc-target] s:not(#\#g2),.sc-phone s:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .sc-swatches button:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .sc-swatches button span:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  button.sc-ok[aria-pressed=true]:not(#\#g2)::before { border-radius: 50%; corner-shape: round }
+  .ck:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .ck:not(#\#g2)::after { border-radius: calc(1px*var(--g2-k)); corner-shape: squircle }
+  .sc-run:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .sc-prog:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .sc-prog i:not(#\#g2) { border-radius: inherit; corner-shape: inherit }
+  .sc-vbar:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .ab-photo img:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .ab-status:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .ab-dot:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .ab-dot:not(#\#g2)::after { border-radius: inherit; corner-shape: inherit }
+  .ab-stat:not(#\#g2) { border-radius: var(--radius-lg); corner-shape: squircle }
+  .ab-card:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .blog-status:not(#\#g2)::before { border-radius: 50%; corner-shape: round }
+  .blog-card article>a:not(#\#g2),.blog-card .blog-preview:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .blog-cover-mark:not(#\#g2)::before { border-radius: 50%; corner-shape: round }
+  .blog-arrow:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  button.blog-arrow.sil:not(#\#g2),button.gal-btn.sil:not(#\#g2),button.bar-btn.sil:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .ct-form:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .ct-chip .sil:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .field input:not(#\#g2),.field textarea:not(#\#g2),.field select:not(#\#g2) { border-radius: var(--radius-md); corner-shape: squircle }
+  .ct-types.is-error .ct-chips:not(#\#g2) { border-radius: var(--radius-md); corner-shape: squircle }
+  .ct-phone:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .ct-chat-top img:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .ct-day:not(#\#g2) { border-radius: calc(.5rem*var(--g2-k)); corner-shape: squircle }
+  .ct-bubble:not(#\#g2) { border-radius: calc(.75rem*var(--g2-k)) calc(.125rem*var(--g2-k)) calc(.75rem*var(--g2-k)) calc(.75rem*var(--g2-k)); corner-shape: squircle }
+  .ct-direct:not(#\#g2) { border-radius: var(--radius-lg); corner-shape: squircle }
+  .ct-direct-ic:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .ft-cta:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .ft-up svg:not(#\#g2) { border-radius: 50%; corner-shape: round }
+
+  /* src/components/Document/enhance.css */
+  .art-toast:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .art-ok:not(#\#g2),.pn-alert:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .op-kpi:not(#\#g2) { border-radius: var(--radius-md); corner-shape: squircle }
+  .op-kpi-ic:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .op-feed:not(#\#g2) { border-radius: var(--radius-lg); corner-shape: squircle }
+  .op-msg:not(#\#g2) { border-radius: 1rem; corner-shape: round }
+  .op-in:not(#\#g2) { border-top-left-radius: .3rem }
+  .op-out:not(#\#g2) { border-top-right-radius: .3rem }
+  .op-feed-note:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .op-feed-ic:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .op-task:not(#\#g2) { border-radius: var(--radius-md); corner-shape: squircle }
+  .op-st:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .ag-spin:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .op-chart:not(#\#g2) { border-radius: var(--radius-md); corner-shape: squircle }
+  .op-sw:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .device .chip-icon:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .gap-card:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .gap-close:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .gp-art:not(#\#g2) { border-radius: calc(var(--radius-xl) - calc(.5rem*var(--g2-k))); corner-shape: squircle }
+  .gp-bubble:not(#\#g2) { border-radius: .9rem .9rem .9rem .3rem; corner-shape: round }
+  .gp-wait:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .gp-grid:not(#\#g2) { border-radius: calc(.6rem*var(--g2-k)); corner-shape: squircle }
+  .gp-cell:not(#\#g2) { border-radius: calc(.15rem*var(--g2-k)); corner-shape: squircle }
+  .gp-copy:not(#\#g2),.gp-q:not(#\#g2),.gp-me:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .gp-mini:not(#\#g2) { border-radius: calc(.6rem*var(--g2-k)); corner-shape: squircle }
+  .gp-col:not(#\#g2) { border-radius: calc(.2rem*var(--g2-k)); corner-shape: squircle }
+  .gp-node:not(#\#g2) { border-radius: calc(.45rem*var(--g2-k)); corner-shape: squircle }
+  .gp-flag:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .wa-phone:not(#\#g2),.ag-win:not(#\#g2),.st-page:not(#\#g2) { border-radius: calc(5cqi*var(--g2-k)); corner-shape: squircle }
+  .wa-av:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .wa-msg:not(#\#g2) { border-radius: 3cqi; corner-shape: round }
+  .wa-in:not(#\#g2) { border-top-left-radius: .8cqi }
+  .wa-out:not(#\#g2) { border-top-right-radius: .8cqi }
+  .wa-typing:not(#\#g2) { border-radius: 3cqi; corner-shape: round }
+  .wa-d:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .wa-logo:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .ag-badge:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .ag-live:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .ag-pulse:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .ag-task:not(#\#g2) { border-radius: calc(3cqi*var(--g2-k)); corner-shape: squircle }
+  .ag-st:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .ag-voice:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .ag-mic:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .ag-bar:not(#\#g2) { border-radius: calc(1cqi*var(--g2-k)); corner-shape: squircle }
+  .ag-doc:not(#\#g2) { border-radius: calc(3.4cqi*var(--g2-k)); corner-shape: squircle }
+  .pn-dash:not(#\#g2) { border-radius: calc(5cqi*var(--g2-k)); corner-shape: squircle }
+  .pn-av:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .pn-up:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .pn-meter:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .pn-ring:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .st-d:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .st-h:not(#\#g2) { border-radius: calc(1cqi*var(--g2-k)); corner-shape: squircle }
+  .st-p:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .st-form:not(#\#g2) { border-radius: calc(3cqi*var(--g2-k)); corner-shape: squircle }
+  .st-field:not(#\#g2) { border-radius: calc(1.6cqi*var(--g2-k)); corner-shape: squircle }
+  .st-btn:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .st-node:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .sol-dialog .dlg-close:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .how-card:not(#\#g2),.case-home:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .how-n:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .hw-art:not(#\#g2),.cs-art:not(#\#g2) { border-radius: calc(var(--radius-xl) - calc(.5rem*var(--g2-k))); corner-shape: squircle }
+  .hw-row:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .hw-spot:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .hw-lens:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .hw-node:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .hw-col:not(#\#g2) { border-radius: calc(.4rem*var(--g2-k)) calc(.4rem*var(--g2-k)) calc(.2rem*var(--g2-k)) calc(.2rem*var(--g2-k)); corner-shape: squircle }
+  .hw-cycle:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .how-end:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .how-opt:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .cs-win:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)) calc(1rem*var(--g2-k)) 0 0; corner-shape: squircle }
+  .cs-tab:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .cs-bar:not(#\#g2) { border-radius: calc(.35rem*var(--g2-k)) calc(.35rem*var(--g2-k)) calc(.15rem*var(--g2-k)) calc(.15rem*var(--g2-k)); corner-shape: squircle }
+  .cs-chat:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .cs-ai:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .cs-portal .cs-win:not(#\#g2) { border-radius: calc(1rem*var(--g2-k)); corner-shape: squircle }
+  .cs-ring:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .cs-ok:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .cs-msg:not(#\#g2) { border-radius: 1rem; corner-shape: round }
+  .cs-me:not(#\#g2) { border-bottom-right-radius: .3rem }
+  .cs-bot:not(#\#g2) { border-bottom-left-radius: .3rem }
+  .legacy-sites:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .legacy-sites summary:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .legacy-ic:not(#\#g2),.legacy-more:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .pj-end:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .ab-ic:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .ab-remote:not(#\#g2)::before { border-radius: 50%; corner-shape: round }
+  .faq-help:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .faq-help-ic:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .faq-plus:not(#\#g2) { border-radius: 50%; corner-shape: round }
+
+  /* src/components/Blog/blog.css */
+  .ed-prose img:not(#\#g2) { border-radius: var(--radius-lg, calc(1.125rem*var(--g2-k))); corner-shape: squircle }
+  .ed-accordion-trigger:focus-visible:not(#\#g2) { border-radius: calc(2px*var(--g2-k)); corner-shape: squircle }
+  .ed-author:not(#\#g2) { border-radius: var(--radius-lg, calc(1.125rem*var(--g2-k))); corner-shape: squircle }
+  .ed-author img:not(#\#g2) { border-radius: 50%; corner-shape: round }
+
+  /* src/app/(editorial)/editorial.css */
+  .ed-eyebrow:not(#\#g2)::before { border-radius: 50%; corner-shape: round }
+  .ed-demo:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .ed-feature:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .ed-empty:not(#\#g2) { border-radius: var(--radius-lg); corner-shape: squircle }
+  .ed-byline img:not(#\#g2) { border-radius: 50%; corner-shape: round }
+  .ed-cover:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .ed-toc:not(#\#g2) { border-radius: var(--radius-lg); corner-shape: squircle }
+  .ed-callout:not(#\#g2) { border-radius: 0 var(--radius-lg) var(--radius-lg) 0; corner-shape: squircle }
+
+  /* public/css/legal.css */
+  .legal-back:not(#\#g2) { border-radius: var(--radius-pill); corner-shape: round }
+  .legal-toc:not(#\#g2) { border-radius: var(--radius-xl); corner-shape: squircle }
+  .legal-note:not(#\#g2) { border-radius: var(--radius-lg); corner-shape: squircle }
+
+  /* Pílulas e círculos pela medida */
+  .ld-prog:not(#\#g2):not(#\#g2),
+  .ld-btn:not(#\#g2):not(#\#g2),
+  .ld-nav:not(#\#g2):not(#\#g2),
+  .ld-p:not(#\#g2):not(#\#g2),
+  .st-p:not(#\#g2):not(#\#g2),
+  .ag-bar:not(#\#g2):not(#\#g2),
+  .bar-end i:not(#\#g2):not(#\#g2),
+  .tabs-progress:not(#\#g2):not(#\#g2) { corner-shape: round }
+  .legacy-sites:not([open]):not(#\#g2):not(#\#g2),.legacy-sites:not([open]) summary:not(#\#g2):not(#\#g2) { border-radius: 1.75rem; corner-shape: round }
+}
