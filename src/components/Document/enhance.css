@@ -64,15 +64,20 @@ main > section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 90
 .sol-dialog .guide-in li{margin:.2rem 0}
 .screen:has(.op-panel){aspect-ratio:auto;min-height:16rem}
 .device{display:flex;flex-direction:column;align-items:stretch}
-.device .chip{position:relative;left:auto;right:auto;top:auto;bottom:auto;margin-top:.75rem;animation:none;align-self:flex-start}
+.device .chip{position:relative;left:auto;right:auto;top:auto;bottom:auto;margin-top:.75rem;animation:none;align-self:flex-start;max-width:100%}
+.device .chip-a11y{display:flex}
+.device .chip-icon{flex:0 0 auto;flex-shrink:0;box-sizing:border-box;width:2.25rem;height:2.25rem;min-width:2.25rem;min-height:2.25rem;aspect-ratio:1/1;border-radius:50%}
+.device .chip-icon svg{flex:none;width:1rem;height:1rem}
+.device .chip-text{min-width:0}
 .sol-card--inverse .op-mini{background:#161618;color:#F5F5F7;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
 .sol-card--inverse .op-mini span{color:#A1A1A6}
 .sol-dialog .guide-in ul{list-style:disc}
 @media(min-width:45.9375em){
   .device{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
   .device .browser{grid-column:1/-1}
-  .device .chip{margin-top:0}
-  .device .chip-text strong,.device .chip-text small{white-space:nowrap}
+  .device .chip{margin-top:0;align-self:stretch}
+  .device .chip-icon{width:2.75rem;height:2.75rem;min-width:2.75rem;min-height:2.75rem}
+  .device .chip-text strong,.device .chip-text small{white-space:normal;overflow-wrap:break-word}
 }
 .sol-dialog .guide-open-static .guide-in{padding:1.5rem 1.25rem 2rem}
 .sol-dialog .guide-open-static .btn{margin-top:1.25rem}
