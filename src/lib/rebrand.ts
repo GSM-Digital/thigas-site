@@ -2,6 +2,7 @@ import prototype from '../generated/prototype.json'
 import legacy from '../generated/legacy-copy.json'
 import preview from '../generated/preview-copy.json'
 import type { Content } from './types'
+import { isStaleValue } from './stale-copy'
 
 type PageDoc = Content & { title?: string; description?: string; slug?: string }
 type LegacyPage = { title: string; description: string; copy: Record<string, string>; links: Record<string, string> }
@@ -48,8 +49,7 @@ function overlayList<T extends { key: string }>(saved: T[] | undefined, next: T[
     const old = current.get(entry.key)
     if (!old) return entry
     const before = previous.map((map) => map[entry.key]).filter((value) => value !== undefined)
-    const value = String(old[field] ?? '')
-    if (!before.length || before.includes(value) || value === String(entry[field] ?? '')) return { ...old, ...entry }
+    if (isStaleValue(String(old[field] ?? ''), before, String(entry[field] ?? ''))) return { ...old, ...entry }
     return old
   })
 }
