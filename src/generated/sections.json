@@ -58,7 +58,7 @@
         "inicio": false,
         "papel": "Texto"
       },
-      "page-t500": {
+      "page-t800": {
         "secao": "Hero",
         "inicio": false,
         "grupo": {
@@ -67,7 +67,7 @@
         },
         "papel": "Texto"
       },
-      "page-t501": {
+      "page-t801": {
         "secao": "Hero",
         "inicio": false,
         "grupo": {
@@ -76,16 +76,7 @@
         },
         "papel": "Texto"
       },
-      "page-t502": {
-        "secao": "Hero",
-        "inicio": false,
-        "grupo": {
-          "id": "g1",
-          "tipo": "Item"
-        },
-        "papel": "Texto"
-      },
-      "page-t503": {
+      "page-t802": {
         "secao": "Hero",
         "inicio": false,
         "grupo": {
@@ -94,7 +85,7 @@
         },
         "papel": "Texto"
       },
-      "page-t504": {
+      "page-t803": {
         "secao": "Hero",
         "inicio": false,
         "grupo": {
@@ -103,16 +94,7 @@
         },
         "papel": "Texto"
       },
-      "page-t505": {
-        "secao": "Hero",
-        "inicio": false,
-        "grupo": {
-          "id": "g2",
-          "tipo": "Item"
-        },
-        "papel": "Texto"
-      },
-      "page-t506": {
+      "page-t804": {
         "secao": "Hero",
         "inicio": false,
         "grupo": {
@@ -121,7 +103,7 @@
         },
         "papel": "Texto"
       },
-      "page-t507": {
+      "page-t805": {
         "secao": "Hero",
         "inicio": false,
         "grupo": {
@@ -130,74 +112,26 @@
         },
         "papel": "Texto"
       },
-      "page-t508": {
+      "page-t806": {
         "secao": "Hero",
         "inicio": false,
-        "grupo": {
-          "id": "g3",
-          "tipo": "Item"
-        },
         "papel": "Texto"
       },
-      "page-t509": {
+      "page-t807": {
         "secao": "Hero",
         "inicio": false,
-        "grupo": {
-          "id": "g4",
-          "tipo": "Item"
-        },
         "papel": "Texto"
       },
-      "page-t510": {
+      "page-t808": {
         "secao": "Hero",
         "inicio": false,
-        "grupo": {
-          "id": "g4",
-          "tipo": "Item"
-        },
-        "papel": "Texto"
-      },
-      "page-t511": {
-        "secao": "Hero",
-        "inicio": false,
-        "grupo": {
-          "id": "g5",
-          "tipo": "Item"
-        },
-        "papel": "Texto"
-      },
-      "page-t512": {
-        "secao": "Hero",
-        "inicio": false,
-        "grupo": {
-          "id": "g5",
-          "tipo": "Item"
-        },
-        "papel": "Texto"
-      },
-      "page-t513": {
-        "secao": "Hero",
-        "inicio": false,
-        "grupo": {
-          "id": "g6",
-          "tipo": "Item"
-        },
-        "papel": "Texto"
-      },
-      "page-t514": {
-        "secao": "Hero",
-        "inicio": false,
-        "grupo": {
-          "id": "g6",
-          "tipo": "Item"
-        },
         "papel": "Texto"
       },
       "page-t9": {
         "secao": "Hero",
         "inicio": false,
         "grupo": {
-          "id": "g7",
+          "id": "g4",
           "tipo": "Item"
         },
         "papel": "Texto"
@@ -206,7 +140,7 @@
         "secao": "Hero",
         "inicio": false,
         "grupo": {
-          "id": "g7",
+          "id": "g4",
           "tipo": "Item"
         },
         "papel": "Texto"
@@ -215,7 +149,7 @@
         "secao": "Hero",
         "inicio": false,
         "grupo": {
-          "id": "g8",
+          "id": "g5",
           "tipo": "Item"
         },
         "papel": "Texto"
@@ -224,7 +158,7 @@
         "secao": "Hero",
         "inicio": false,
         "grupo": {
-          "id": "g8",
+          "id": "g5",
           "tipo": "Item"
         },
         "papel": "Texto"
@@ -233,7 +167,7 @@
         "secao": "Hero",
         "inicio": false,
         "grupo": {
-          "id": "g9",
+          "id": "g6",
           "tipo": "Item"
         },
         "papel": "Texto"
@@ -242,7 +176,7 @@
         "secao": "Hero",
         "inicio": false,
         "grupo": {
-          "id": "g9",
+          "id": "g6",
           "tipo": "Item"
         },
         "papel": "Texto"
@@ -269,16 +203,16 @@
         "secao": "Hero",
         "inicio": false,
         "grupo": {
-          "id": "g10",
+          "id": "g7",
           "tipo": "Item"
         },
         "papel": "Texto"
       },
-      "page-t516": {
+      "page-t809": {
         "secao": "Hero",
         "inicio": false,
         "grupo": {
-          "id": "g10",
+          "id": "g7",
           "tipo": "Item"
         },
         "papel": "Texto"
@@ -287,16 +221,16 @@
         "secao": "Hero",
         "inicio": false,
         "grupo": {
-          "id": "g11",
+          "id": "g8",
           "tipo": "Item"
         },
         "papel": "Texto"
       },
-      "page-t517": {
+      "page-t810": {
         "secao": "Hero",
         "inicio": false,
         "grupo": {
-          "id": "g11",
+          "id": "g8",
           "tipo": "Item"
         },
         "papel": "Texto"
@@ -305,16 +239,16 @@
         "secao": "Hero",
         "inicio": false,
         "grupo": {
-          "id": "g12",
+          "id": "g9",
           "tipo": "Item"
         },
         "papel": "Texto"
       },
-      "page-t518": {
+      "page-t811": {
         "secao": "Hero",
         "inicio": false,
         "grupo": {
-          "id": "g12",
+          "id": "g9",
           "tipo": "Item"
         },
         "papel": "Texto"
@@ -323,7 +257,7 @@
         "secao": "Hero",
         "inicio": false,
         "grupo": {
-          "id": "g13",
+          "id": "g10",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -332,7 +266,7 @@
         "secao": "Hero",
         "inicio": false,
         "grupo": {
-          "id": "g13",
+          "id": "g10",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -341,7 +275,7 @@
         "secao": "Hero",
         "inicio": false,
         "grupo": {
-          "id": "g14",
+          "id": "g11",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -350,7 +284,7 @@
         "secao": "Hero",
         "inicio": false,
         "grupo": {
-          "id": "g14",
+          "id": "g11",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -361,17 +295,103 @@
         "papel": "Botão",
         "nota": "Este botão executa uma ação do site (filtrar, trocar, abrir), por isso não tem link."
       },
-      "page-t616": {
+      "page-t812": {
         "secao": "Gargalos",
         "inicio": true,
+        "papel": "Texto"
+      },
+      "page-t813": {
+        "secao": "Gargalos",
+        "inicio": false,
         "papel": "Título"
       },
-      "page-t617": {
+      "page-t814": {
         "secao": "Gargalos",
         "inicio": false,
         "papel": "Subtítulo"
       },
-      "page-t618": {
+      "page-t815": {
+        "secao": "Gargalos",
+        "inicio": false,
+        "grupo": {
+          "id": "g12",
+          "tipo": "Card"
+        },
+        "papel": "Item da lista"
+      },
+      "page-t816": {
+        "secao": "Gargalos",
+        "inicio": false,
+        "grupo": {
+          "id": "g12",
+          "tipo": "Card"
+        },
+        "papel": "Título"
+      },
+      "page-t817": {
+        "secao": "Gargalos",
+        "inicio": false,
+        "grupo": {
+          "id": "g12",
+          "tipo": "Card"
+        },
+        "papel": "Item da lista"
+      },
+      "page-t818": {
+        "secao": "Gargalos",
+        "inicio": false,
+        "grupo": {
+          "id": "g13",
+          "tipo": "Card"
+        },
+        "papel": "Item da lista"
+      },
+      "page-t819": {
+        "secao": "Gargalos",
+        "inicio": false,
+        "grupo": {
+          "id": "g13",
+          "tipo": "Card"
+        },
+        "papel": "Título"
+      },
+      "page-t820": {
+        "secao": "Gargalos",
+        "inicio": false,
+        "grupo": {
+          "id": "g13",
+          "tipo": "Card"
+        },
+        "papel": "Item da lista"
+      },
+      "page-t821": {
+        "secao": "Gargalos",
+        "inicio": false,
+        "grupo": {
+          "id": "g14",
+          "tipo": "Card"
+        },
+        "papel": "Item da lista"
+      },
+      "page-t822": {
+        "secao": "Gargalos",
+        "inicio": false,
+        "grupo": {
+          "id": "g14",
+          "tipo": "Card"
+        },
+        "papel": "Título"
+      },
+      "page-t823": {
+        "secao": "Gargalos",
+        "inicio": false,
+        "grupo": {
+          "id": "g14",
+          "tipo": "Card"
+        },
+        "papel": "Item da lista"
+      },
+      "page-t824": {
         "secao": "Gargalos",
         "inicio": false,
         "grupo": {
@@ -380,7 +400,7 @@
         },
         "papel": "Item da lista"
       },
-      "page-t619": {
+      "page-t825": {
         "secao": "Gargalos",
         "inicio": false,
         "grupo": {
@@ -389,7 +409,7 @@
         },
         "papel": "Título"
       },
-      "page-t620": {
+      "page-t826": {
         "secao": "Gargalos",
         "inicio": false,
         "grupo": {
@@ -398,97 +418,30 @@
         },
         "papel": "Item da lista"
       },
-      "page-t621": {
-        "secao": "Gargalos",
-        "inicio": false,
-        "grupo": {
-          "id": "g16",
-          "tipo": "Card"
-        },
-        "papel": "Item da lista"
-      },
-      "page-t622": {
-        "secao": "Gargalos",
-        "inicio": false,
-        "grupo": {
-          "id": "g16",
-          "tipo": "Card"
-        },
-        "papel": "Título"
-      },
-      "page-t623": {
-        "secao": "Gargalos",
-        "inicio": false,
-        "grupo": {
-          "id": "g16",
-          "tipo": "Card"
-        },
-        "papel": "Item da lista"
-      },
-      "page-t624": {
-        "secao": "Gargalos",
-        "inicio": false,
-        "grupo": {
-          "id": "g17",
-          "tipo": "Card"
-        },
-        "papel": "Item da lista"
-      },
-      "page-t625": {
-        "secao": "Gargalos",
-        "inicio": false,
-        "grupo": {
-          "id": "g17",
-          "tipo": "Card"
-        },
-        "papel": "Título"
-      },
-      "page-t626": {
-        "secao": "Gargalos",
-        "inicio": false,
-        "grupo": {
-          "id": "g17",
-          "tipo": "Card"
-        },
-        "papel": "Item da lista"
-      },
-      "page-t627": {
-        "secao": "Gargalos",
-        "inicio": false,
-        "grupo": {
-          "id": "g18",
-          "tipo": "Card"
-        },
-        "papel": "Item da lista"
-      },
-      "page-t628": {
-        "secao": "Gargalos",
-        "inicio": false,
-        "grupo": {
-          "id": "g18",
-          "tipo": "Card"
-        },
-        "papel": "Título"
-      },
-      "page-t629": {
-        "secao": "Gargalos",
-        "inicio": false,
-        "grupo": {
-          "id": "g18",
-          "tipo": "Card"
-        },
-        "papel": "Item da lista"
-      },
-      "page-t630": {
+      "page-t827": {
         "secao": "Gargalos",
         "inicio": false,
         "papel": "Texto"
+      },
+      "page-l40": {
+        "secao": "Gargalos",
+        "inicio": true,
+        "papel": "Link",
+        "textos": [
+          "page-t828"
+        ]
+      },
+      "page-t828": {
+        "secao": "Gargalos",
+        "inicio": false,
+        "papel": "Texto do link",
+        "link": "page-l40"
       },
       "page-t42": {
         "secao": "Soluções",
         "inicio": true,
         "grupo": {
-          "id": "g19",
+          "id": "g16",
           "tipo": "Item"
         },
         "papel": "Título"
@@ -497,151 +450,79 @@
         "secao": "Soluções",
         "inicio": false,
         "grupo": {
-          "id": "g19",
+          "id": "g16",
           "tipo": "Item"
         },
         "papel": "Subtítulo"
       },
-      "page-t50": {
+      "page-t829": {
         "secao": "Cards de soluções",
         "inicio": true,
         "grupo": {
+          "id": "g17",
+          "tipo": "Card"
+        },
+        "papel": "Título"
+      },
+      "page-t830": {
+        "secao": "Cards de soluções",
+        "inicio": false,
+        "grupo": {
+          "id": "g17",
+          "tipo": "Card"
+        },
+        "papel": "Item da lista"
+      },
+      "page-t831": {
+        "secao": "Cards de soluções",
+        "inicio": false,
+        "grupo": {
+          "id": "g18",
+          "tipo": "Card"
+        },
+        "papel": "Título"
+      },
+      "page-t832": {
+        "secao": "Cards de soluções",
+        "inicio": false,
+        "grupo": {
+          "id": "g18",
+          "tipo": "Card"
+        },
+        "papel": "Item da lista"
+      },
+      "page-t833": {
+        "secao": "Cards de soluções",
+        "inicio": false,
+        "grupo": {
+          "id": "g19",
+          "tipo": "Card"
+        },
+        "papel": "Título"
+      },
+      "page-t834": {
+        "secao": "Cards de soluções",
+        "inicio": false,
+        "grupo": {
+          "id": "g19",
+          "tipo": "Card"
+        },
+        "papel": "Item da lista"
+      },
+      "page-t835": {
+        "secao": "Cards de soluções",
+        "inicio": false,
+        "grupo": {
           "id": "g20",
           "tipo": "Card"
         },
         "papel": "Título"
       },
-      "page-t51": {
+      "page-t836": {
         "secao": "Cards de soluções",
         "inicio": false,
         "grupo": {
           "id": "g20",
-          "tipo": "Card"
-        },
-        "papel": "Item da lista"
-      },
-      "page-t523": {
-        "secao": "Cards de soluções",
-        "inicio": false,
-        "grupo": {
-          "id": "g20",
-          "tipo": "Card"
-        },
-        "papel": "Item da lista"
-      },
-      "page-t524": {
-        "secao": "Cards de soluções",
-        "inicio": false,
-        "grupo": {
-          "id": "g20",
-          "tipo": "Card"
-        },
-        "papel": "Item da lista"
-      },
-      "page-t44": {
-        "secao": "Cards de soluções",
-        "inicio": false,
-        "grupo": {
-          "id": "g21",
-          "tipo": "Card"
-        },
-        "papel": "Título"
-      },
-      "page-t45": {
-        "secao": "Cards de soluções",
-        "inicio": false,
-        "grupo": {
-          "id": "g21",
-          "tipo": "Card"
-        },
-        "papel": "Item da lista"
-      },
-      "page-t525": {
-        "secao": "Cards de soluções",
-        "inicio": false,
-        "grupo": {
-          "id": "g21",
-          "tipo": "Card"
-        },
-        "papel": "Item da lista"
-      },
-      "page-t526": {
-        "secao": "Cards de soluções",
-        "inicio": false,
-        "grupo": {
-          "id": "g21",
-          "tipo": "Card"
-        },
-        "papel": "Item da lista"
-      },
-      "page-t480": {
-        "secao": "Cards de soluções",
-        "inicio": false,
-        "grupo": {
-          "id": "g22",
-          "tipo": "Card"
-        },
-        "papel": "Título"
-      },
-      "page-t47": {
-        "secao": "Cards de soluções",
-        "inicio": false,
-        "grupo": {
-          "id": "g22",
-          "tipo": "Card"
-        },
-        "papel": "Item da lista"
-      },
-      "page-t527": {
-        "secao": "Cards de soluções",
-        "inicio": false,
-        "grupo": {
-          "id": "g22",
-          "tipo": "Card"
-        },
-        "papel": "Item da lista"
-      },
-      "page-t528": {
-        "secao": "Cards de soluções",
-        "inicio": false,
-        "grupo": {
-          "id": "g22",
-          "tipo": "Card"
-        },
-        "papel": "Item da lista"
-      },
-      "page-t54": {
-        "secao": "Cards de soluções",
-        "inicio": false,
-        "grupo": {
-          "id": "g23",
-          "tipo": "Card"
-        },
-        "papel": "Título"
-      },
-      "page-t56": {
-        "secao": "Cards de soluções",
-        "inicio": false,
-        "grupo": {
-          "id": "g23",
-          "tipo": "Card"
-        },
-        "papel": "Item da lista"
-      },
-      "page-t529": {
-        "secao": "Cards de soluções",
-        "inicio": false,
-        "grupo": {
-          "id": "g23",
-          "tipo": "Card"
-        },
-        "papel": "Item da lista"
-      },
-      "page-t530": {
-        "secao": "Cards de soluções",
-        "inicio": false,
-        "grupo": {
-          "id": "g23",
           "tipo": "Card"
         },
         "papel": "Item da lista"
@@ -655,16 +536,16 @@
         "secao": "Em toda solução",
         "inicio": false,
         "grupo": {
-          "id": "g25",
+          "id": "g22",
           "tipo": "Item"
         },
         "papel": "Título"
       },
-      "page-t531": {
+      "page-t837": {
         "secao": "Em toda solução",
         "inicio": false,
         "grupo": {
-          "id": "g25",
+          "id": "g22",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -673,16 +554,16 @@
         "secao": "Em toda solução",
         "inicio": false,
         "grupo": {
-          "id": "g26",
+          "id": "g23",
           "tipo": "Item"
         },
         "papel": "Título"
       },
-      "page-t532": {
+      "page-t838": {
         "secao": "Em toda solução",
         "inicio": false,
         "grupo": {
-          "id": "g26",
+          "id": "g23",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -691,16 +572,16 @@
         "secao": "Em toda solução",
         "inicio": false,
         "grupo": {
-          "id": "g27",
+          "id": "g24",
           "tipo": "Item"
         },
         "papel": "Título"
       },
-      "page-t533": {
+      "page-t839": {
         "secao": "Em toda solução",
         "inicio": false,
         "grupo": {
-          "id": "g27",
+          "id": "g24",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -709,16 +590,16 @@
         "secao": "Em toda solução",
         "inicio": false,
         "grupo": {
-          "id": "g28",
+          "id": "g25",
           "tipo": "Item"
         },
         "papel": "Título"
       },
-      "page-t534": {
+      "page-t840": {
         "secao": "Em toda solução",
         "inicio": false,
         "grupo": {
-          "id": "g28",
+          "id": "g25",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -727,16 +608,16 @@
         "secao": "Em toda solução",
         "inicio": false,
         "grupo": {
-          "id": "g29",
+          "id": "g26",
           "tipo": "Item"
         },
         "papel": "Título"
       },
-      "page-t535": {
+      "page-t841": {
         "secao": "Em toda solução",
         "inicio": false,
         "grupo": {
-          "id": "g29",
+          "id": "g26",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -745,16 +626,16 @@
         "secao": "Em toda solução",
         "inicio": false,
         "grupo": {
-          "id": "g30",
+          "id": "g27",
           "tipo": "Item"
         },
         "papel": "Título"
       },
-      "page-t536": {
+      "page-t842": {
         "secao": "Em toda solução",
         "inicio": false,
         "grupo": {
-          "id": "g30",
+          "id": "g27",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -809,7 +690,7 @@
         "secao": "Solução · Agentes de IA no WhatsApp",
         "inicio": false,
         "grupo": {
-          "id": "g32",
+          "id": "g29",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -818,7 +699,7 @@
         "secao": "Solução · Agentes de IA no WhatsApp",
         "inicio": false,
         "grupo": {
-          "id": "g32",
+          "id": "g29",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -827,7 +708,7 @@
         "secao": "Solução · Agentes de IA no WhatsApp",
         "inicio": false,
         "grupo": {
-          "id": "g32",
+          "id": "g29",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -841,7 +722,7 @@
         "secao": "Solução · Agentes de IA no WhatsApp",
         "inicio": false,
         "grupo": {
-          "id": "g33",
+          "id": "g30",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -850,7 +731,7 @@
         "secao": "Solução · Agentes de IA no WhatsApp",
         "inicio": false,
         "grupo": {
-          "id": "g33",
+          "id": "g30",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -859,7 +740,7 @@
         "secao": "Solução · Agentes de IA no WhatsApp",
         "inicio": false,
         "grupo": {
-          "id": "g33",
+          "id": "g30",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -952,7 +833,7 @@
         "secao": "Solução · Agentes internos",
         "inicio": false,
         "grupo": {
-          "id": "g35",
+          "id": "g32",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -961,7 +842,7 @@
         "secao": "Solução · Agentes internos",
         "inicio": false,
         "grupo": {
-          "id": "g35",
+          "id": "g32",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -970,7 +851,7 @@
         "secao": "Solução · Agentes internos",
         "inicio": false,
         "grupo": {
-          "id": "g35",
+          "id": "g32",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -984,7 +865,7 @@
         "secao": "Solução · Agentes internos",
         "inicio": false,
         "grupo": {
-          "id": "g36",
+          "id": "g33",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -993,7 +874,7 @@
         "secao": "Solução · Agentes internos",
         "inicio": false,
         "grupo": {
-          "id": "g36",
+          "id": "g33",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -1002,7 +883,7 @@
         "secao": "Solução · Agentes internos",
         "inicio": false,
         "grupo": {
-          "id": "g36",
+          "id": "g33",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -1095,7 +976,7 @@
         "secao": "Solução · Sistemas e painéis",
         "inicio": false,
         "grupo": {
-          "id": "g38",
+          "id": "g35",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -1104,7 +985,7 @@
         "secao": "Solução · Sistemas e painéis",
         "inicio": false,
         "grupo": {
-          "id": "g38",
+          "id": "g35",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -1113,7 +994,7 @@
         "secao": "Solução · Sistemas e painéis",
         "inicio": false,
         "grupo": {
-          "id": "g38",
+          "id": "g35",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -1127,7 +1008,7 @@
         "secao": "Solução · Sistemas e painéis",
         "inicio": false,
         "grupo": {
-          "id": "g39",
+          "id": "g36",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -1136,7 +1017,7 @@
         "secao": "Solução · Sistemas e painéis",
         "inicio": false,
         "grupo": {
-          "id": "g39",
+          "id": "g36",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -1145,7 +1026,7 @@
         "secao": "Solução · Sistemas e painéis",
         "inicio": false,
         "grupo": {
-          "id": "g39",
+          "id": "g36",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -1238,7 +1119,7 @@
         "secao": "Solução · Sites e páginas",
         "inicio": false,
         "grupo": {
-          "id": "g41",
+          "id": "g38",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -1247,7 +1128,7 @@
         "secao": "Solução · Sites e páginas",
         "inicio": false,
         "grupo": {
-          "id": "g41",
+          "id": "g38",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -1261,7 +1142,7 @@
         "secao": "Solução · Sites e páginas",
         "inicio": false,
         "grupo": {
-          "id": "g42",
+          "id": "g39",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -1270,7 +1151,7 @@
         "secao": "Solução · Sites e páginas",
         "inicio": false,
         "grupo": {
-          "id": "g42",
+          "id": "g39",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -1279,7 +1160,7 @@
         "secao": "Solução · Sites e páginas",
         "inicio": false,
         "grupo": {
-          "id": "g42",
+          "id": "g39",
           "tipo": "Item"
         },
         "papel": "Item da lista"
@@ -1322,115 +1203,130 @@
         "papel": "Botão",
         "link": "page-l27"
       },
-      "page-t631": {
+      "page-t843": {
         "secao": "Como funciona",
         "inicio": true,
+        "papel": "Texto"
+      },
+      "page-t844": {
+        "secao": "Como funciona",
+        "inicio": false,
         "papel": "Título"
       },
-      "page-t632": {
+      "page-t845": {
         "secao": "Como funciona",
         "inicio": false,
         "papel": "Subtítulo"
       },
-      "page-t633": {
+      "page-t846": {
         "secao": "Como funciona",
         "inicio": false,
         "grupo": {
-          "id": "g43",
+          "id": "g40",
           "tipo": "Card"
         },
         "papel": "Item da lista"
       },
-      "page-t634": {
+      "page-t847": {
         "secao": "Como funciona",
         "inicio": false,
         "grupo": {
-          "id": "g43",
+          "id": "g40",
           "tipo": "Card"
         },
         "papel": "Título"
       },
-      "page-t635": {
+      "page-t848": {
         "secao": "Como funciona",
         "inicio": false,
         "grupo": {
-          "id": "g43",
+          "id": "g40",
           "tipo": "Card"
         },
         "papel": "Item da lista"
       },
-      "page-t636": {
+      "page-t849": {
         "secao": "Como funciona",
         "inicio": false,
         "grupo": {
-          "id": "g44",
+          "id": "g41",
           "tipo": "Card"
         },
         "papel": "Item da lista"
       },
-      "page-t637": {
+      "page-t850": {
         "secao": "Como funciona",
         "inicio": false,
         "grupo": {
-          "id": "g44",
+          "id": "g41",
           "tipo": "Card"
         },
         "papel": "Título"
       },
-      "page-t638": {
+      "page-t851": {
         "secao": "Como funciona",
         "inicio": false,
         "grupo": {
-          "id": "g44",
+          "id": "g41",
           "tipo": "Card"
         },
         "papel": "Item da lista"
       },
-      "page-t639": {
+      "page-t852": {
         "secao": "Como funciona",
         "inicio": false,
         "grupo": {
-          "id": "g45",
+          "id": "g42",
           "tipo": "Card"
         },
         "papel": "Item da lista"
       },
-      "page-t640": {
+      "page-t853": {
         "secao": "Como funciona",
         "inicio": false,
         "grupo": {
-          "id": "g45",
+          "id": "g42",
           "tipo": "Card"
         },
         "papel": "Título"
       },
-      "page-t641": {
+      "page-t854": {
         "secao": "Como funciona",
         "inicio": false,
         "grupo": {
-          "id": "g45",
+          "id": "g42",
           "tipo": "Card"
         },
         "papel": "Item da lista"
       },
-      "page-t642": {
+      "page-t855": {
         "secao": "Como funciona",
         "inicio": false,
         "papel": "Texto"
       },
-      "page-l28": {
+      "page-t856": {
+        "secao": "Como funciona",
+        "inicio": false,
+        "papel": "Texto"
+      },
+      "page-t857": {
+        "secao": "Como funciona",
+        "inicio": false,
+        "papel": "Texto"
+      },
+      "page-l41": {
         "secao": "Como funciona",
         "inicio": true,
         "papel": "Link do botão",
         "textos": [
-          "page-t643"
+          "page-t858"
         ]
       },
-      "page-t643": {
+      "page-t858": {
         "secao": "Como funciona",
         "inicio": false,
         "papel": "Botão",
-        "link": "page-l28"
+        "link": "page-l41"
       },
       "page-t195": {
         "secao": "Na prática",
@@ -1442,83 +1338,83 @@
         "inicio": false,
         "papel": "Subtítulo"
       },
-      "page-t644": {
+      "page-t859": {
         "secao": "Na prática",
         "inicio": false,
         "grupo": {
-          "id": "g46",
+          "id": "g43",
           "tipo": "Item"
         },
         "papel": "Texto"
       },
-      "page-t645": {
+      "page-t860": {
         "secao": "Na prática",
         "inicio": false,
         "grupo": {
-          "id": "g46",
+          "id": "g43",
           "tipo": "Item"
         },
         "papel": "Título"
       },
-      "page-t646": {
+      "page-t861": {
         "secao": "Na prática",
         "inicio": false,
         "grupo": {
-          "id": "g46",
+          "id": "g43",
           "tipo": "Item"
         },
         "papel": "Texto"
       },
-      "page-t647": {
+      "page-t862": {
         "secao": "Na prática",
         "inicio": false,
         "grupo": {
-          "id": "g47",
+          "id": "g44",
           "tipo": "Item"
         },
         "papel": "Texto"
       },
-      "page-t648": {
+      "page-t863": {
         "secao": "Na prática",
         "inicio": false,
         "grupo": {
-          "id": "g47",
+          "id": "g44",
           "tipo": "Item"
         },
         "papel": "Título"
       },
-      "page-t649": {
+      "page-t864": {
         "secao": "Na prática",
         "inicio": false,
         "grupo": {
-          "id": "g47",
+          "id": "g44",
           "tipo": "Item"
         },
         "papel": "Texto"
       },
-      "page-t650": {
+      "page-t865": {
         "secao": "Na prática",
         "inicio": false,
         "grupo": {
-          "id": "g48",
+          "id": "g45",
           "tipo": "Item"
         },
         "papel": "Texto"
       },
-      "page-t651": {
+      "page-t866": {
         "secao": "Na prática",
         "inicio": false,
         "grupo": {
-          "id": "g48",
+          "id": "g45",
           "tipo": "Item"
         },
         "papel": "Título"
       },
-      "page-t652": {
+      "page-t867": {
         "secao": "Na prática",
         "inicio": false,
         "grupo": {
-          "id": "g48",
+          "id": "g45",
           "tipo": "Item"
         },
         "papel": "Texto"
@@ -1691,7 +1587,7 @@
         "secao": "Sobre",
         "inicio": false,
         "grupo": {
-          "id": "g49",
+          "id": "g46",
           "tipo": "Item"
         },
         "papel": "Texto"
@@ -1700,7 +1596,7 @@
         "secao": "Sobre",
         "inicio": false,
         "grupo": {
-          "id": "g49",
+          "id": "g46",
           "tipo": "Item"
         },
         "papel": "Texto"
@@ -1709,7 +1605,7 @@
         "secao": "Sobre",
         "inicio": false,
         "grupo": {
-          "id": "g49",
+          "id": "g46",
           "tipo": "Item"
         },
         "papel": "Texto"
@@ -1756,7 +1652,7 @@
         "secao": "Sobre",
         "inicio": false,
         "grupo": {
-          "id": "g50",
+          "id": "g47",
           "tipo": "Card"
         },
         "papel": "Item da lista"
@@ -1765,7 +1661,7 @@
         "secao": "Sobre",
         "inicio": false,
         "grupo": {
-          "id": "g50",
+          "id": "g47",
           "tipo": "Card"
         },
         "papel": "Título"
@@ -1774,7 +1670,7 @@
         "secao": "Sobre",
         "inicio": false,
         "grupo": {
-          "id": "g50",
+          "id": "g47",
           "tipo": "Card"
         },
         "papel": "Item da lista"
@@ -1783,7 +1679,7 @@
         "secao": "Sobre",
         "inicio": false,
         "grupo": {
-          "id": "g51",
+          "id": "g48",
           "tipo": "Card"
         },
         "papel": "Item da lista"
@@ -1792,7 +1688,7 @@
         "secao": "Sobre",
         "inicio": false,
         "grupo": {
-          "id": "g51",
+          "id": "g48",
           "tipo": "Card"
         },
         "papel": "Título"
@@ -1801,7 +1697,7 @@
         "secao": "Sobre",
         "inicio": false,
         "grupo": {
-          "id": "g51",
+          "id": "g48",
           "tipo": "Card"
         },
         "papel": "Item da lista"
@@ -1810,7 +1706,7 @@
         "secao": "Sobre",
         "inicio": false,
         "grupo": {
-          "id": "g52",
+          "id": "g49",
           "tipo": "Card"
         },
         "papel": "Item da lista"
@@ -1819,7 +1715,7 @@
         "secao": "Sobre",
         "inicio": false,
         "grupo": {
-          "id": "g52",
+          "id": "g49",
           "tipo": "Card"
         },
         "papel": "Título"
@@ -1828,17 +1724,100 @@
         "secao": "Sobre",
         "inicio": false,
         "grupo": {
-          "id": "g52",
+          "id": "g49",
           "tipo": "Card"
         },
         "papel": "Item da lista"
       },
-      "page-t654": {
+      "page-t868": {
         "secao": "Perguntas frequentes",
         "inicio": true,
+        "papel": "Texto"
+      },
+      "page-t869": {
+        "secao": "Perguntas frequentes",
+        "inicio": false,
         "papel": "Título"
       },
-      "page-t655": {
+      "page-t870": {
+        "secao": "Perguntas frequentes",
+        "inicio": false,
+        "papel": "Texto"
+      },
+      "page-t871": {
+        "secao": "Perguntas frequentes",
+        "inicio": false,
+        "papel": "Texto"
+      },
+      "page-l42": {
+        "secao": "Perguntas frequentes",
+        "inicio": true,
+        "papel": "Link",
+        "textos": [
+          "page-t872"
+        ]
+      },
+      "page-t872": {
+        "secao": "Perguntas frequentes",
+        "inicio": false,
+        "papel": "Texto do link",
+        "link": "page-l42"
+      },
+      "page-t873": {
+        "secao": "Perguntas frequentes",
+        "inicio": false,
+        "grupo": {
+          "id": "g50",
+          "tipo": "Pergunta"
+        },
+        "papel": "Pergunta"
+      },
+      "page-t874": {
+        "secao": "Perguntas frequentes",
+        "inicio": false,
+        "grupo": {
+          "id": "g50",
+          "tipo": "Pergunta"
+        },
+        "papel": "Resposta"
+      },
+      "page-t875": {
+        "secao": "Perguntas frequentes",
+        "inicio": false,
+        "grupo": {
+          "id": "g51",
+          "tipo": "Pergunta"
+        },
+        "papel": "Pergunta"
+      },
+      "page-t876": {
+        "secao": "Perguntas frequentes",
+        "inicio": false,
+        "grupo": {
+          "id": "g51",
+          "tipo": "Pergunta"
+        },
+        "papel": "Resposta"
+      },
+      "page-t877": {
+        "secao": "Perguntas frequentes",
+        "inicio": false,
+        "grupo": {
+          "id": "g52",
+          "tipo": "Pergunta"
+        },
+        "papel": "Pergunta"
+      },
+      "page-t878": {
+        "secao": "Perguntas frequentes",
+        "inicio": false,
+        "grupo": {
+          "id": "g52",
+          "tipo": "Pergunta"
+        },
+        "papel": "Resposta"
+      },
+      "page-t879": {
         "secao": "Perguntas frequentes",
         "inicio": false,
         "grupo": {
@@ -1847,7 +1826,7 @@
         },
         "papel": "Pergunta"
       },
-      "page-t656": {
+      "page-t880": {
         "secao": "Perguntas frequentes",
         "inicio": false,
         "grupo": {
@@ -1856,7 +1835,7 @@
         },
         "papel": "Resposta"
       },
-      "page-t657": {
+      "page-t881": {
         "secao": "Perguntas frequentes",
         "inicio": false,
         "grupo": {
@@ -1865,7 +1844,7 @@
         },
         "papel": "Pergunta"
       },
-      "page-t658": {
+      "page-t882": {
         "secao": "Perguntas frequentes",
         "inicio": false,
         "grupo": {
@@ -1874,7 +1853,7 @@
         },
         "papel": "Resposta"
       },
-      "page-t659": {
+      "page-t883": {
         "secao": "Perguntas frequentes",
         "inicio": false,
         "grupo": {
@@ -1883,7 +1862,7 @@
         },
         "papel": "Pergunta"
       },
-      "page-t660": {
+      "page-t884": {
         "secao": "Perguntas frequentes",
         "inicio": false,
         "grupo": {
@@ -1892,7 +1871,7 @@
         },
         "papel": "Resposta"
       },
-      "page-t661": {
+      "page-t885": {
         "secao": "Perguntas frequentes",
         "inicio": false,
         "grupo": {
@@ -1901,65 +1880,11 @@
         },
         "papel": "Pergunta"
       },
-      "page-t662": {
+      "page-t886": {
         "secao": "Perguntas frequentes",
         "inicio": false,
         "grupo": {
           "id": "g56",
-          "tipo": "Pergunta"
-        },
-        "papel": "Resposta"
-      },
-      "page-t663": {
-        "secao": "Perguntas frequentes",
-        "inicio": false,
-        "grupo": {
-          "id": "g57",
-          "tipo": "Pergunta"
-        },
-        "papel": "Pergunta"
-      },
-      "page-t664": {
-        "secao": "Perguntas frequentes",
-        "inicio": false,
-        "grupo": {
-          "id": "g57",
-          "tipo": "Pergunta"
-        },
-        "papel": "Resposta"
-      },
-      "page-t665": {
-        "secao": "Perguntas frequentes",
-        "inicio": false,
-        "grupo": {
-          "id": "g58",
-          "tipo": "Pergunta"
-        },
-        "papel": "Pergunta"
-      },
-      "page-t666": {
-        "secao": "Perguntas frequentes",
-        "inicio": false,
-        "grupo": {
-          "id": "g58",
-          "tipo": "Pergunta"
-        },
-        "papel": "Resposta"
-      },
-      "page-t667": {
-        "secao": "Perguntas frequentes",
-        "inicio": false,
-        "grupo": {
-          "id": "g59",
-          "tipo": "Pergunta"
-        },
-        "papel": "Pergunta"
-      },
-      "page-t668": {
-        "secao": "Perguntas frequentes",
-        "inicio": false,
-        "grupo": {
-          "id": "g59",
           "tipo": "Pergunta"
         },
         "papel": "Resposta"
@@ -2027,7 +1952,7 @@
         "secao": "Diagnóstico",
         "inicio": false,
         "grupo": {
-          "id": "g60",
+          "id": "g57",
           "tipo": "Campo"
         },
         "papel": "Campo do formulário"
@@ -2036,7 +1961,7 @@
         "secao": "Diagnóstico",
         "inicio": false,
         "grupo": {
-          "id": "g60",
+          "id": "g57",
           "tipo": "Campo"
         },
         "papel": "Campo do formulário"
@@ -2045,7 +1970,7 @@
         "secao": "Diagnóstico",
         "inicio": false,
         "grupo": {
-          "id": "g61",
+          "id": "g58",
           "tipo": "Campo"
         },
         "papel": "Campo do formulário"
@@ -2054,7 +1979,7 @@
         "secao": "Diagnóstico",
         "inicio": false,
         "grupo": {
-          "id": "g61",
+          "id": "g58",
           "tipo": "Campo"
         },
         "papel": "Campo do formulário"
@@ -2063,7 +1988,7 @@
         "secao": "Diagnóstico",
         "inicio": false,
         "grupo": {
-          "id": "g61",
+          "id": "g58",
           "tipo": "Campo"
         },
         "papel": "Campo do formulário"
@@ -2072,7 +1997,7 @@
         "secao": "Diagnóstico",
         "inicio": false,
         "grupo": {
-          "id": "g61",
+          "id": "g58",
           "tipo": "Campo"
         },
         "papel": "Campo do formulário"
@@ -2081,7 +2006,7 @@
         "secao": "Diagnóstico",
         "inicio": false,
         "grupo": {
-          "id": "g61",
+          "id": "g58",
           "tipo": "Campo"
         },
         "papel": "Campo do formulário"
@@ -2090,7 +2015,7 @@
         "secao": "Diagnóstico",
         "inicio": false,
         "grupo": {
-          "id": "g61",
+          "id": "g58",
           "tipo": "Campo"
         },
         "papel": "Campo do formulário"
@@ -2099,7 +2024,7 @@
         "secao": "Diagnóstico",
         "inicio": false,
         "grupo": {
-          "id": "g61",
+          "id": "g58",
           "tipo": "Campo"
         },
         "papel": "Campo do formulário"
@@ -2108,7 +2033,7 @@
         "secao": "Diagnóstico",
         "inicio": false,
         "grupo": {
-          "id": "g62",
+          "id": "g59",
           "tipo": "Campo"
         },
         "papel": "Campo do formulário"
@@ -2117,7 +2042,7 @@
         "secao": "Diagnóstico",
         "inicio": false,
         "grupo": {
-          "id": "g62",
+          "id": "g59",
           "tipo": "Campo"
         },
         "papel": "Texto"

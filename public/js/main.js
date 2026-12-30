@@ -193,7 +193,7 @@ seg.classList.add('is-ready');segThumb(false);buildTl();activate(0);observe();
 var scenesBox=$('.scenes',proc),wait=function(ms){return new Promise(function(r){setTimeout(r,motion.allowed()?ms:0)})};
 function runChecks(scene,btn){var items=$$('.sc-checks li',scene);if(btn.disabled)return;var done=items.every(function(li){return li.classList.contains('ok')});
 if(done){items.forEach(function(li){li.classList.remove('ok')});btn.textContent=btn.getAttribute('data-label');return}
-btn.setAttribute('data-label',btn.getAttribute('data-label')||btn.textContent);btn.disabled=true;btn.textContent='Verificando…';
+btn.setAttribute('data-label',btn.getAttribute('data-label')||btn.textContent);btn.disabled=true;btn.textContent='Verificando';
 items.reduce(function(pr,li){return pr.then(function(){return wait(380).then(function(){li.classList.add('ok')})})},Promise.resolve()).then(function(){btn.disabled=false;btn.textContent='Tudo certo ✓'})}
 scenesBox.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;var scene=t.closest('.scene');
 if(t.hasAttribute('data-ref')){t.setAttribute('aria-pressed',String(t.getAttribute('aria-pressed')!=='true'));$('[data-refs-n]',scene).textContent=$$('[data-ref][aria-pressed=true]',scene).length}
@@ -206,9 +206,9 @@ else if(t.hasAttribute('data-page')){var pages=$$('.sc-mini',scene),order=['k1',
 pages.forEach(function(pg){var r=rank(pg),nr=pg===t?0:(r<tr?r+1:r);order.forEach(function(k){pg.classList.remove(k)});pg.classList.add(order[nr]);var nm=$('span',pg).textContent;pg.setAttribute('aria-label',nr===0?'Página '+nm+', em primeiro plano':'Trazer a página '+nm+' para frente')})}
 else if(t.hasAttribute('data-add-product')){var g=$('[data-grid]',scene),n=$$('span',g).length;if(n>=9){$$('span',g).slice(3).forEach(function(x){x.remove()});n=3}else{g.appendChild(d.createElement('span'));n++}$('[data-prod-n]',scene).textContent=n}
 else if(t.hasAttribute('data-run'))runChecks(scene,t);
-else if(t.hasAttribute('data-publish')){var br=t.closest('.sc-browser');if(br.getAttribute('data-live')==='true')return;t.disabled=true;t.textContent='Publicando…';br.classList.add('publishing');wait(1250).then(function(){br.setAttribute('data-live','true');br.classList.remove('publishing');$('.sc-live',scene).hidden=false;$('.sc-bar span',br).textContent='🔒 suaempresa.com.br'})}
+else if(t.hasAttribute('data-publish')){var br=t.closest('.sc-browser');if(br.getAttribute('data-live')==='true')return;t.disabled=true;t.textContent='Publicando';br.classList.add('publishing');wait(1250).then(function(){br.setAttribute('data-live','true');br.classList.remove('publishing');$('.sc-live',scene).hidden=false;$('.sc-bar span',br).textContent='🔒 suaempresa.com.br'})}
 else if(t.hasAttribute('data-play')){var v=t.closest('.sc-video'),pl=t.getAttribute('aria-pressed')!=='true';t.setAttribute('aria-pressed',String(pl));t.setAttribute('aria-label',pl?'Pausar o treinamento':'Assistir ao treinamento');
-if(pl&&!v.classList.contains('playing')){v.classList.add('playing');$('[data-play-t]',v).textContent='Assistindo…';$('.sc-vbar i',v).addEventListener('animationend',function(){v.classList.remove('playing','paused');t.setAttribute('aria-pressed','false');t.setAttribute('aria-label','Assistir de novo');$('[data-play-t]',v).textContent='Treinamento concluído ✓'},{once:true})}else v.classList.toggle('paused',!pl)}});
+if(pl&&!v.classList.contains('playing')){v.classList.add('playing');$('[data-play-t]',v).textContent='Assistindo';$('.sc-vbar i',v).addEventListener('animationend',function(){v.classList.remove('playing','paused');t.setAttribute('aria-pressed','false');t.setAttribute('aria-label','Assistir de novo');$('[data-play-t]',v).textContent='Treinamento concluído ✓'},{once:true})}else v.classList.toggle('paused',!pl)}});
 window.__procPick=function(key){var i=segTabs.indexOf(d.getElementById('pt-'+key));if(i>-1)pick(i)};
 if('ResizeObserver'in window)new ResizeObserver(function(){segThumb(false)}).observe(seg);if(d.fonts&&d.fonts.ready)d.fonts.ready.then(function(){segThumb(false)})}
 
@@ -252,12 +252,12 @@ else if(dev==='mobile'){var ph=Math.min(844,H-48);sc=Math.min(1,ph/844,(W-48)/vw
 else{sc=W<vw?W/vw:1;w=sc<1?vw:W;h=Math.round(H/sc)}
 cScreen.style.width=w+'px';cScreen.style.height=h+'px';cScreen.style.transform='translate('+x+'px,'+y+'px) scale('+sc+')'}
 /* progresso "percebido": anda rápido no começo e desacelera sem parar; completa quando o site termina de carregar */
-function progress(h){clearInterval(ldTick);var v=0,last=-1,steps=['Conectando a '+h+'…','Montando o layout…','Buscando imagens e fontes…','Quase lá…'];
+function progress(h){clearInterval(ldTick);var v=0,last=-1,steps=['Conectando a '+h,'Montando o layout','Buscando imagens e fontes','Quase lá'];
 function set(i){if(i===last)return;last=i;ldStep.classList.add('is-swap');setTimeout(function(){ldStep.textContent=steps[i];ldStep.classList.remove('is-swap')},180)}
 ldBar.style.setProperty('--p',0);ldStep.textContent=steps[0];last=0;
 ldTick=setInterval(function(){v+=(.94-v)*.045;ldBar.style.setProperty('--p',v.toFixed(3));set(v<.3?0:v<.55?1:v<.8?2:3)},120)}
 function loadLive(p){clearTimeout(liveTimer);clearInterval(ldTick);cView.classList.remove('is-ready','show-hint','is-slow');cFail.hidden=true;live.onload=null;live.src='about:blank';if(!p.url)return;
-var h=host(p.url);$('#ld-url').textContent=h;$('#ld-host').textContent=h;$('#case-status').textContent='Carregando '+h+'…';progress(h);
+var h=host(p.url);$('#ld-url').textContent=h;$('#ld-host').textContent=h;$('#case-status').textContent='Carregando '+h;progress(h);
 var go=function(){live.onload=function(){if(live.getAttribute('src')==='about:blank')return;clearTimeout(liveTimer);clearInterval(ldTick);ldBar.style.setProperty('--p',1);cFail.hidden=true;cView.classList.remove('is-slow');$('#case-status').textContent=h+' carregado.';
 setTimeout(function(){cView.classList.add('is-ready');void cView.offsetWidth;cView.classList.add('show-hint')},motion.allowed()?380:0)};live.src=p.url};
 requestAnimationFrame(go);liveTimer=setTimeout(function(){if(!cView.classList.contains('is-ready')){cFail.hidden=false;cView.classList.add('is-slow')}},12000)}
@@ -322,7 +322,7 @@ function maskPhone(){var raw=tel.value,caret=tel.selectionStart==null?raw.length
 function parts(){var r=$('input[name=tipo]:checked',f);return{n:nome.value.trim(),e:empresa&&empresa.value.trim(),f:phone(),t:r?TIPO[r.value]:'',o:ORIGEM[origem.value]||'',m:msg.value.trim()}}
 function outro(){return origem.value==='outro'}
 function text(p){var who=p.n+(p.e?' da '+p.e:'');var head=outro()?'Olá, sou '+who+', gostaria de conversar sobre '+p.t+'.':'Olá, Thiago! Sou '+who+'. Quero conversar sobre '+p.t+'. Conheci o seu trabalho '+p.o+'.';return head+'\n\nSobre a operação: '+p.m}
-function draw(){var p=parts(),ph=function(t){return'<span class="ph">'+t+'</span>'},nome=p.n?esc(p.n):ph('seu nome'),who=nome+(p.e?' da '+esc(p.e):''),proj=p.t?esc(p.t):ph('o que você quer resolver'),msg=p.m?esc(p.m):ph('conte onde a equipe perde mais tempo…');
+function draw(){var p=parts(),ph=function(t){return'<span class="ph">'+t+'</span>'},nome=p.n?esc(p.n):ph('seu nome'),who=nome+(p.e?' da '+esc(p.e):''),proj=p.t?esc(p.t):ph('o que você quer resolver'),msg=p.m?esc(p.m):ph('conte onde a equipe perde mais tempo');
 bubble.innerHTML=(outro()?'Olá, sou '+who+', gostaria de conversar sobre '+proj+'.':'Olá, Thiago! Sou '+who+'. Quero conversar sobre '+proj+'. Conheci o seu trabalho '+(p.o?esc(p.o):ph('pelo canal que vou selecionar'))+'.')+'\n\nSobre a operação: '+msg}
 var now=new Date();bubble.setAttribute('data-time',('0'+now.getHours()).slice(-2)+':'+('0'+now.getMinutes()).slice(-2));
 function setErr(el,help,msgTxt,orig){var bad=!!msgTxt;el.setAttribute('aria-invalid',String(bad));help.textContent=bad?msgTxt:orig;help.classList.toggle('is-error',bad);return bad}
@@ -337,7 +337,7 @@ f.addEventListener('change',function(e){draw();if(e.target.name==='tipo'&&tipo.g
 f.addEventListener('submit',function(e){e.preventDefault();var badType=checkType(),badName=check(nome),badTel=check(tel),badOrigin=check(origem),badMsg=check(msg);
 if(badType||badName||badTel||badOrigin||badMsg){(badType?$('input[name=tipo]',f):badName?nome:badTel?tel:badOrigin?origem:msg).focus();st.textContent='Revise os campos destacados.';return}
 tel.value=phone();draw();var url=WA+encodeURIComponent(text(parts()));window.open(url,'_blank','noopener');lead('completo');
-st.innerHTML='Abrindo o WhatsApp… Se não abriu, <a href="'+esc(url)+'" target="_blank" rel="noopener">toque aqui</a>.';setTimeout(function(){st.innerHTML=stTxt},12000)});
+st.innerHTML='Abrindo o WhatsApp. Se não abriu, <a href="'+esc(url)+'" target="_blank" rel="noopener">toque aqui</a>.';setTimeout(function(){st.innerHTML=stTxt},12000)});
 /* lead parcial: grava na planilha o que já foi digitado (basta o nome), sempre na mesma linha pelo id da sessão; no envio vira "completo" e não volta a parcial */
 var LEAD='/api/leads-parciais',leadTimer,leadLast='';function leadId(){var k='ct-lead-id',v;try{v=sessionStorage.getItem(k)}catch(_){}if(!v){v=window.crypto&&crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,12);try{sessionStorage.setItem(k,v)}catch(_){}}return v}
 function leadData(status){var r=$('input[name=tipo]:checked',f),chip=r&&r.closest('label'),o=origem.options[origem.selectedIndex];return{id:leadId(),status:status,nome:nome.value.trim(),telefone:tel.value.trim()?phone():'',empresa:empresa?empresa.value.trim():'',tipo:chip?chip.textContent.replace(/\s+/g,' ').trim():'',origem:ORIGEM[origem.value]&&o?o.textContent.trim():'',resumo:msg.value.trim()}}

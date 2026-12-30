@@ -1,5 +1,6 @@
 import prototype from '../generated/prototype.json'
 import legacy from '../generated/legacy-copy.json'
+import preview from '../generated/preview-copy.json'
 import type { Content } from './types'
 
 type PageDoc = Content & { title?: string; description?: string; slug?: string }
@@ -8,6 +9,8 @@ type LegacyPage = { title: string; description: string; copy: Record<string, str
 const pages = prototype.pages as { slug: string; title: string; description: string; content: Content }[]
 const legacyPages = legacy.pages as Record<string, LegacyPage>
 const legacySite = legacy.site as { copy: Record<string, string>; links: Record<string, string> }
+/** Textos da prévia antes da repaginada da home: também contam como texto anterior, não como edição. */
+const previewPages = preview.pages as Record<string, { copy: Record<string, string>; links: Record<string, string> }>
 
 const OLD_SEO: Record<string, { title: string[]; description: string[] }> = {
   index: {
@@ -39,14 +42,14 @@ const NEW_SEO: Record<string, { title: string; description: string }> = {
   },
 }
 
-function overlayList<T extends { key: string }>(saved: T[] | undefined, next: T[] | undefined, previous: Record<string, string>, field: keyof T) {
+function overlayList<T extends { key: string }>(saved: T[] | undefined, next: T[] | undefined, previous: Record<string, string>[], field: keyof T) {
   const current = new Map((saved || []).map((entry) => [entry.key, entry]))
   return (next || []).map((entry) => {
     const old = current.get(entry.key)
     if (!old) return entry
-    const before = previous[entry.key]
+    const before = previous.map((map) => map[entry.key]).filter((value) => value !== undefined)
     const value = String(old[field] ?? '')
-    if (!before || value === before || value === String(entry[field] ?? '')) return { ...old, ...entry }
+    if (!before.length || before.includes(value) || value === String(entry[field] ?? '')) return { ...old, ...entry }
     return old
   })
 }
@@ -65,8 +68,8 @@ export function applyRebrand<T extends PageDoc>(slug: string, doc: T | undefined
     ...doc,
     title,
     description,
-    copy: overlayList(doc.copy, layout.content.copy, previous.copy, 'value'),
-    links: overlayList(doc.links, layout.content.links, previous.links, 'href'),
+    copy: overlayList(doc.copy, layout.content.copy, [previous.copy, previewPages[slug]?.copy || {}], 'value'),
+    links: overlayList(doc.links, layout.content.links, [previous.links, previewPages[slug]?.links || {}], 'href'),
     images: doc.images?.length ? doc.images : layout.content.images,
   }
 }
@@ -75,8 +78,8 @@ export function applySiteRebrand<T extends Content>(doc: T): T {
   const layout = (prototype.site as { content: Content }).content
   return {
     ...doc,
-    copy: overlayList(doc.copy, layout.copy, legacySite.copy, 'value'),
-    links: overlayList(doc.links, layout.links, legacySite.links, 'href'),
+    copy: overlayList(doc.copy, layout.copy, [legacySite.copy], 'value'),
+    links: overlayList(doc.links, layout.links, [legacySite.links], 'href'),
   }
 }
 
